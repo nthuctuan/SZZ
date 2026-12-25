@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SZZ 2027</title>
+<meta name="description" content="85 zpracovaných otázek ke státní závěrečné zkoušce oboru Podnikání a management. Čtení, kartičky, kvíz a zkouška nanečisto.">
+<link rel="icon" href="assets/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styl.css">
+<script>try{var t=JSON.parse(localStorage.getItem('szz2027')||'{}').tema;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skok" href="#obsah">Přeskočit na obsah</a>
+<header class="lista">
+  <a class="znak" href="#/">SZZ 2027</a>
+  <nav aria-label="Hlavní" id="nav">
+    <a href="#/" data-r="">Otázky</a>
+    <a href="#/karticky" data-r="karticky">Kartičky</a>
+    <a href="#/kviz" data-r="kviz">Kvíz</a>
+    <a href="#/zkouska" data-r="zkouska">Zkouška</a>
+    <a href="#/pokrok" data-r="pokrok">Pokrok</a>
+  </nav>
+  <button id="tema" type="button" class="tichy">Tmavý režim</button>
+</header>
+<main id="obsah" tabindex="-1"><p class="obal">Načítám otázky…</p></main>
+<noscript><p class="obal">Aplikace potřebuje JavaScript. Texty otázek si můžete přečíst i bez něj ve složce <a href="textbank/">textbank</a>.</p></noscript>
+<div id="hlas" class="skryte" aria-live="polite"></div>
+<script src="data/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+# SZZ 2027: Podnikání a management
+
+Zpracované otázky ke státní závěrečné zkoušce bakalářského programu Podnikání a management na PEUNI (akademický rok 2026/27). Všech 85 otázek ze tří okruhů, 90 grafů a aplikace, ve které se z nich dá učit a zkoušet nanečisto.
+
+**Aplikace:** https://nthuctuan.github.io/SZZ/
+
+| Okruh | Otázek | Číst zde | Stáhnout pro Word |
+|---|---:|---|---|
+| Podnikání a finance | 30 | [textbank](textbank/podnikani-a-finance/README.md) | [DOCX](ke-stazeni/SZZ-2027-Podnikani-a-finance.docx) |
+| Ekonomie | 25 | [textbank](textbank/ekonomie/README.md) | [DOCX](ke-stazeni/SZZ-2027-Ekonomie.docx) |
+| Management a marketing | 30 | [textbank](textbank/management-a-marketing/README.md) | [DOCX](ke-stazeni/SZZ-2027-Management-a-marketing.docx) |
+
+## Jak je otázka postavená
+
+Každá otázka má stejné pořadí částí, takže po třetí už víte, kde co hledat.
+
+- **Shrnutí** projde celé zadání za minutu až dvě. Je psané tak, aby se dalo říct nahlas.
+- **Osnova** drží pořadí odpovědi. Když si u zkoušky zapamatujete jen ji, máte se čeho chytit.
+- **Výklad** jde po bodech zadání. Pojem je nejdřív vysvětlený obyčejnou větou, pak přesně.
+- **Rámečky** říkají, na co se díváte: *Příklad* a *Výpočet* pracují s vymyšlenou firmou, *Z praxe* se skutečnou událostí a rokem, *Poznámka* upozorní na dvojí význam pojmu nebo na rozdíl mezi autory.
+- **Častá chyba** a **Na co se komise může zeptat** ukážou, kde se u zkoušky ztrácejí body.
+- **Zdroje** jsou pod každou otázkou, u údajů z webu s odkazem.
+
+Otázkami procházejí dvě modelové firmy. Truhlárna Dub s.r.o. má svého majitele Tomáše, osm lidí a tržby 6 milionů. Kolo s.r.o. vyrábí nákladní elektrokola. Jejich čísla spolu souvisejí napříč okruhy, a proto si je stačí zapamatovat jednou.
+
+## Jak se s tím učit
+
+1. **Přečtěte otázku** a zavřete ji. Zkuste říct shrnutí vlastními slovy. Poprvé to nepůjde a je to v pořádku.
+2. **Označte si ji** v aplikaci jako *umím*, *opakovat*, nebo *neumím*. Podle toho vám připraví plán do dne zkoušky.
+3. **Kartičky a kvíz** projděte další den, ne hned po čtení. Teprve když si na odpověď musíte vzpomenout, zjistíte, jestli ji znáte.
+4. **Zkoušku nanečisto** mluvte nahlas, nejlépe před někým. Aplikace vylosuje otázky, měří čas a pak se zeptá za komisi.
+
+Učit se text nazpaměť nemá smysl. Komise se zeptá na příklad a ten je lepší mít vlastní: z práce, z brigády nebo z obchodu, kam chodíte.
+
+## Aplikace bez internetu
+
+Stáhněte celý repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a otevřete soubor `index.html` v prohlížeči. Pokrok se ukládá jen ve vašem prohlížeči a nikam se neposílá. Když měníte zařízení, vyexportujte si ho v části *Pokrok*.
+
+## Co je dobré vědět
+
+Jde o studentský materiál, ne o oficiální text školy. Zákony, sazby a statistiky odpovídají stavu z prosince 2026. Údaje, které se mění každý rok (daňové limity, sazby ČNB, statistiky ČSÚ), si před zkouškou ověřte podle odkazů u otázky. Když vyučující na přednášce řekl něco jinak, má přednost jeho verze.
+
+Našli jste chybu? Napište ji do [Issues](https://github.com/nthuctuan/SZZ/issues) s číslem otázky. Pomůže to všem, kdo se učí po vás.
