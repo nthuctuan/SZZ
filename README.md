@@ -26,7 +26,7 @@ Otázkami procházejí dvě modelové firmy. Truhlárna Dub s.r.o. má svého ma
 ## Jak se s tím učit
 
 1. **Přečtěte otázku** a zavřete ji. Zkuste říct shrnutí vlastními slovy. Poprvé to nepůjde a je to v pořádku.
-2. **Označte si ji** v aplikaci jako *umím*, *opakovat*, nebo *neumím*. Podle toho vám připraví plán do dne zkoušky.
+2. **Označte si ji** v aplikaci jako *umím*, *opakovat*, nebo *neumím*. Podle toho vám připraví plán do dne zkoušky. Ten je přednastavený na 24. 5. 2027 a na úvodní stránce si ho změníte.
 3. **Kartičky a kvíz** projděte další den, ne hned po čtení. Teprve když si na odpověď musíte vzpomenout, zjistíte, jestli ji znáte.
 4. **Zkoušku nanečisto** mluvte nahlas, nejlépe před někým. Aplikace vylosuje otázky, měří čas a pak se zeptá za komisi.
 
@@ -34,10 +34,10 @@ Učit se text nazpaměť nemá smysl. Komise se zeptá na příklad a ten je lep
 
 ## Aplikace bez internetu
 
-Stáhněte celý repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a otevřete soubor `index.html` v prohlížeči. Pokrok se ukládá jen ve vašem prohlížeči a nikam se neposílá. Když měníte zařízení, vyexportujte si ho v části *Pokrok*.
+Stáhněte celý repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a otevřete soubor `index.html` v prohlížeči. Progress i nastavení se ukládají jen ve vašem prohlížeči a nikam se neposílají. Když měníte zařízení, stáhněte si je v části *Progress* a na druhém je nahrajte. Internet potřebuje jen formulář pro zprávy.
 
 ## Co je dobré vědět
 
 Jde o studentský materiál, ne o oficiální text školy. Zákony, sazby a statistiky odpovídají stavu z prosince 2026. Údaje, které se mění každý rok (daňové limity, sazby ČNB, statistiky ČSÚ), si před zkouškou ověřte podle odkazů u otázky. Když vyučující na přednášce řekl něco jinak, má přednost jeho verze.
 
-Našli jste chybu? Napište ji do [Issues](https://github.com/nthuctuan/SZZ/issues) s číslem otázky. Pomůže to všem, kdo se učí po vás.
+Našli jste chybu nebo vám něco chybí? V aplikaci klikněte na ikonu zprávy vpravo nahoře, nebo pod otázkou na *Nahlásit chybu v této otázce*. Zprávu mi doručí služba Web3Forms. Kdo má účet na GitHubu, může použít i [Issues](https://github.com/nthuctuan/SZZ/issues). Pomůže to všem, kdo se učí po vás.
