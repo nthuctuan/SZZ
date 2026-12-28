@@ -14,9 +14,16 @@ const dni = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00'
 const cz = d => { const [r, m, x] = d.split('-').map(Number); return `${x}. ${m}. ${r}`; };
 
 /* ---------- uložený pokrok (jen v tomto prohlížeči) ---------- */
-const KLIC = 'szz2027', PRAZDNY = () => ({ s: {}, k: {}, q: {}, z: [], pz: {}, dt: '', nast: {} });
+const KLIC = 'szz2027', PRAZDNY = () => ({ s: {}, k: {}, q: {}, z: [], pz: {}, dt: '2027-05-24', nast: {}, v: {} });
 let S = PRAZDNY(), uklada = true;
 try { S = Object.assign(PRAZDNY(), JSON.parse(localStorage.getItem(KLIC) || '{}')); } catch (e) { uklada = false; }
+const TERMIN = '2027-05-24', DISK = 'https://drive.google.com/drive/folders/1IwhnG3OHh18PssVrekQS8YcbHvA6LWD3?usp=sharing';
+S.dt ||= TERMIN;
+/* předvolby: jed = jednotka odpočtu, zob = zobrazení otázek, pis = velikost textu, okr = okruhy */
+const VOLBY = { jed: ['dny', 'tydny', 'sekundy'], zob: ['zadani', 'nazvy', 'cisla'], pis: ['mensi', 'bezna', 'vetsi'] };
+const pf = k => S.v[k] || { jed: 'dny', zob: 'zadani', pis: 'bezna' }[k];
+const moje = () => { const v = OK.filter(k => (S.v.okr || OK).includes(k)); return v.length ? v : OK; };
+const nastavPf = (k, v) => { S.v[k] = v; uloz(); if (k === 'pis') document.documentElement.dataset.pis = v; };
 const uloz = () => { try { localStorage.setItem(KLIC, JSON.stringify(S)); } catch (e) { uklada = false; } };
 const st = id => S.s[id]?.v || 0;
 const nastavStav = (id, v) => { if (st(id) === v) delete S.s[id]; else S.s[id] = { v, d: den() }; uloz(); };
@@ -33,18 +40,67 @@ const popisStavu = o => STAV[st(o.id)] ? `<span class="skryte">, označeno: ${ST
 
 /* ---------- plán do zkoušky ---------- */
 function plan() {
-  const dnes = den(), zb = S.dt ? dni(dnes, S.dt) : null;
-  const nove = OK.map(ok => D.ot.filter(o => o.o === ok && !st(o.id)));
+  const dnes = den(), zb = dni(dnes, S.dt), mo = moje(), OTM = D.ot.filter(o => mo.includes(o.o));
+  const nove = mo.map(ok => OTM.filter(o => o.o === ok && !st(o.id)));
   const prokl = []; for (let i = 0; i < 30; i++) for (const a of nove) if (a[i]) prokl.push(a[i]);
-  const starsi = v => D.ot.filter(o => st(o.id) === v && S.s[o.id].d < dnes).sort((a, b) => S.s[a.id].d < S.s[b.id].d ? -1 : 1);
-  const zbyva = D.ot.filter(o => st(o.id) < 3).length;
-  const naDen = zb > 0 ? Math.max(1, Math.ceil(zbyva / Math.max(1, zb - Math.min(7, Math.floor(zb / 4))))) : 3;
+  const starsi = v => OTM.filter(o => st(o.id) === v && S.s[o.id].d < dnes).sort((a, b) => S.s[a.id].d < S.s[b.id].d ? -1 : 1);
+  const zbyva = OTM.filter(o => st(o.id) < 3).length, volno = zb > 0 ? Math.min(7, Math.floor(zb / 4)) : 0;
+  const naDen = zb > 0 ? Math.max(1, Math.ceil(zbyva / Math.max(1, zb - volno))) : 3;
   const a = starsi(1), b = starsi(2), dl = [];
   // střídá nové otázky s těmi, které minule nešly
   for (let i = 0; dl.length < naDen && i < 90; i++) for (const zdroj of [a, prokl, b]) if (zdroj[i] && dl.length < naDen) dl.push(zdroj[i]);
   if (dl.length < naDen) dl.push(...starsi(3).filter(o => dni(S.s[o.id].d, dnes) >= 14).slice(0, naDen - dl.length));
-  return { zb, zbyva, naDen, dnes: dl };
+  return { zb, zbyva, naDen, volno, dnes: dl };
 }
+
+/* ---------- Úvod: odpočet, dnešek, nastavení ---------- */
+const MES = ['leden', 'únor', 'březen', 'duben', 'květen', 'červen', 'červenec', 'srpen', 'září', 'říjen', 'listopad', 'prosinec'];
+const tis = n => String(n).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
+const plus = (d, n) => { const x = new Date(d + 'T12:00'); x.setDate(x.getDate() + n); return x; };
+function carky(p) {  // jedna čárka = jeden den, u vzdáleného termínu týden
+  const krok = p.zb > 240 ? 7 : 1, n = Math.ceil(p.zb / krok), sk = [];
+  for (let i = 0; i <= n; i++) {
+    const d = plus(den(), Math.min(i * krok, p.zb)), m = d.getMonth(), kl = d.getFullYear() * 12 + m;
+    if (!sk.length || sk[sk.length - 1].kl !== kl) sk.push({ kl, m, t: '' });
+    const g = sk[sk.length - 1]; g.n = (g.n || 0) + 1;
+    g.t += `<i class="${i === n ? 'cil' : i === 0 ? 'dnesek' : p.zb - i * krok <= p.volno ? 'op' : ''}${krok === 1 && d.getDay() === 1 ? ' po' : ''}"></i>`;
+  }
+  return `<div class="cary${krok > 1 ? ' tydne' : ''}" role="img" aria-label="Od dneška do ${cz(S.dt)} ${sklon(p.zb, 'zbývá', 'zbývají', 'zbývá')} ${p.zb} ${sklon(p.zb, 'den', 'dny', 'dní')}">${sk.map(g => `<div style="--n:${g.n}"${g.n < 8 && sk.length > 1 ? ' class="kratky"' : ''}><div>${g.t}</div><span>${MES[g.m]}</span></div>`).join('')}</div>
+    <p class="maly">Jedna čárka je jeden ${krok > 1 ? 'týden' : 'den'}. Červená je den zkoušky${p.volno ? '. Slabší dny před ní si nechte na opakování' : ''}.</p>`;
+}
+function vUvod() {
+  const p = plan(), cil = +new Date(S.dt + 'T00:00'), minut = Math.round(D.ot.reduce((a, o) => a + o.min, 0) / D.ot.length);
+  const cislice = () => {
+    const s = Math.max(0, Math.floor((cil - Date.now()) / 1000)), t = Math.floor(p.zb / 7), z = p.zb % 7;
+    return pf('jed') === 'sekundy' ? [tis(s), s === 1 ? 'sekunda' : s > 1 && s < 5 ? 'sekundy' : 'sekund'] : pf('jed') === 'tydny' && t ? [t, sklon(t, 'týden', 'týdny', 'týdnů') + (z ? ` a ${z} ${sklon(z, 'den', 'dny', 'dní')}` : '')] : [p.zb, sklon(p.zb, 'den', 'dny', 'dní')];
+  };
+  const termin = `<label class="pole termin" for="datum"><span>Termín zkoušky</span><input type="date" id="datum" value="${esc(S.dt)}" min="${den()}"></label>`;
+  const hlava = p.zb > 0 ? `<h1><span class="do" id="slo">Do státnic zbývá</span> <span class="cifra" data-j="${pf('jed')}"><b id="cif"></b> <small id="jed"></small></span></h1>
+      <div class="rada ovladani"><div class="volby segment" role="radiogroup" aria-label="Odpočet zobrazit v">${[['dny', 'Dny'], ['tydny', 'Týdny'], ['sekundy', 'Sekundy']].map(([h, t]) => `<label><input type="radio" name="jed" value="${h}"${pf('jed') === h ? ' checked' : ''}><span>${t}</span></label>`).join('')}</div>${termin}</div>${carky(p)}`
+    : `<h1><span class="cifra slovo"><b>${p.zb === 0 ? 'Dnes' : 'Hotovo'}</b></span></h1><p>${p.zb === 0 ? 'Státnice jsou dnes. Nové věci už se neučte, projděte si shrnutí. Hodně štěstí.' : 'Termín už minul. Pokud vás ještě něco čeká, nastavte si nový.'}</p><div class="rada ovladani">${termin}</div>`;
+  ukaz(`<div class="obal uvodni"><section class="odpocet">${hlava}</section>
+    <section class="denik"><p>Den má 86 400 sekund. Dnes jich zbývá <strong id="zbs"></strong>. Přečíst jednu otázku jich zabere asi ${tis(minut * 60)}.</p><div class="postup" aria-hidden="true"><i id="zbd"></i></div></section>
+    <div class="dva-sl"><section><h2>Na dnešek</h2>
+      <p>${p.zbyva === 0 ? 'Umíte všechno, co jste si vybrali. Zkuste <a href="#/zkouska">zkoušku nanečisto</a>.' : p.zb > 0 ? `Ještě neumíte ${pocet(p.zbyva).replace(/^1 otázka/, '1 otázku')}. Do termínu to vychází na ${pocet(p.naDen).replace(/^1 otázka/, '1 otázku')} denně.` : `Ještě neumíte ${pocet(p.zbyva).replace(/^1 otázka/, '1 otázku')}.`}</p>
+      ${p.dnes.length ? `<ul class="check">${p.dnes.slice(0, 5).map(o => `<li data-o="${o.o}"><a class="radek" href="${odkaz(o)}">${cislo(o)}<span>${o.t}${popisStavu(o)}</span></a></li>`).join('')}</ul>` : ''}
+      <div class="rada" style="margin-top:20px">${p.dnes.length ? `<a class="tl" href="${odkaz(p.dnes[0])}">Začít první otázkou</a>` : ''}<a class="tl dva" href="#/otazky">Všechny otázky</a></div></section>
+    <section id="nastav"><h2>Nastavení</h2>
+      ${volbaOkruhu(moje()).replace('Okruhy', 'Které okruhy se učím')}${volba('zob', 'Jak zobrazit seznam otázek', ZOB, pf('zob'))}${volba('pis', 'Velikost textu', [['mensi', 'Menší'], ['bezna', 'Běžná'], ['vetsi', 'Větší']], pf('pis'))}
+      <p class="maly" id="npz" role="status">Ukládá se samo v tomto prohlížeči.</p></section></div>
+    <div class="dva-sl spodek"><section><h2>Textbank</h2><p>Celé okruhy jsou i ve Wordu. Můžete si je stáhnout, vytisknout nebo si do nich dopisovat.</p><a class="tl dva" href="${DISK}" target="_blank" rel="noopener">Otevřít textbank na Disku</a></section>
+    <section><h2>Něco nesedí nebo chybí?</h2><p>Napište mi, co opravit nebo přidat. Pomůže to všem, kdo se z toho učí.</p><a class="tl dva" href="#/napsat">Napsat mi</a></section></div></div>`);
+  const kresli = () => {
+    if (den() !== dnesek) return vUvod();
+    if ($('#cif')) { const [c, j] = cislice(); $('#cif').textContent = c; $('#jed').textContent = j; $('#slo').textContent = 'Do státnic ' + (c >= 2 && c <= 4 ? 'zbývají' : 'zbývá'); }
+    const pul = new Date(); pul.setHours(24, 0, 0, 0); const z = Math.min(86400, Math.round((pul - Date.now()) / 1000)); $('#zbs').textContent = tis(z); $('#zbd').style.width = z / 864 + '%';
+  }, dnesek = den();
+  kresli(); const t = setInterval(kresli, 1000); uklid = () => clearInterval(t);
+  $$('[name=jed]').forEach(i => i.onchange = () => { nastavPf('jed', i.value); $('.cifra').dataset.j = i.value; kresli(); });
+  $('#datum').onchange = e => { if (e.target.value < den()) return; S.dt = e.target.value; uloz(); vUvod(); $('#datum').focus({ preventScroll: true }); };
+  $$('[name=ok]').forEach(i => i.onchange = () => { const v = zvol('ok'); if (!v.length) { i.checked = true; $('#npz').textContent = 'Aspoň jeden okruh musí zůstat vybraný.'; return; } for (const k in S.nast) delete S.nast[k].ok; nastavPf('okr', v); const h = i.value; vUvod(); $(`[name=ok][value=${h}]`).focus({ preventScroll: true }); });
+  for (const k of ['zob', 'pis']) $$(`[name=${k}]`).forEach(i => i.onchange = () => { nastavPf(k, i.value); $('#npz').textContent = 'Uloženo.'; });
+}
+const ZOB = [['zadani', 'Název a plné zadání'], ['nazvy', 'Jen název'], ['cisla', 'Jen čísla']];
 
 /* ---------- Otázky ---------- */
 let filtr = { t: '', s: 'vse' }; const CACHE = {};
@@ -54,34 +110,33 @@ function uryvek(o, t) {
   const pl = i < 0 ? '' : cisty.slice(Math.max(0, i - 35), i + 65); return pl ? '…' + pl.replace(/&(\w*)$/, '') + '…' : '';
 }
 function seznamOkruhu() {
-  const t = bez(filtr.t.trim()); let celkem = 0;
-  const h = OK.map(ok => {
+  const t = bez(filtr.t.trim()), zob = t && pf('zob') === 'cisla' ? 'nazvy' : pf('zob'); let celkem = 0;
+  const h = moje().map(ok => {
     const vse = D.ot.filter(o => o.o === ok), um = vse.filter(o => st(o.id) === 3).length;
     const vid = vse.filter(o => (filtr.s === 'vse' || (filtr.s === '0' ? !st(o.id) : st(o.id) === +filtr.s)) && (!t || hledej(o).nadpis.includes(t) || hledej(o).text.includes(t)));
     celkem += vid.length; if (!vid.length && (t || filtr.s !== 'vse')) return '';
-    return `<section class="okruh" data-o="${ok}"><header><h2>${D.okruhy[ok]}</h2><p>Umíte ${um} z ${vse.length}</p><div class="mira"><i style="width:${um / vse.length * 100}%"></i></div></header><ol>` +
-      vid.map(o => `<li><a href="${odkaz(o)}">${cislo(o)}<span>${o.t}${popisStavu(o)}${t && !hledej(o).nadpis.includes(t) ? `<span class="nalez">${uryvek(o, t)}</span>` : ''}</span></a></li>`).join('') + '</ol></section>';
+    return `<section class="okruh" data-o="${ok}"><header><h2>${D.okruhy[ok]}</h2><p>Umíte ${um} z ${vse.length}</p><div class="mira"><i style="width:${um / vse.length * 100}%"></i></div></header><ol class="${zob}">` +
+      vid.map(o => zob === 'cisla' ? `<li><a href="${odkaz(o)}" title="${esc(o.t)}" aria-label="${o.n}. ${esc(o.t)}${STAV[st(o.id)] ? ', ' + STAV[st(o.id)] : ''}">${cislo(o)}</a></li>` : `<li><a href="${odkaz(o)}">${cislo(o)}<span><b>${o.t}</b>${popisStavu(o)}${zob === 'zadani' ? `<span class="zadani">${esc(o.to)}</span>` : ''}${t && !hledej(o).nadpis.includes(t) ? `<span class="nalez">${uryvek(o, t)}</span>` : ''}</span></a></li>`).join('') + '</ol></section>';
   }).join('');
   $('#okruhy').innerHTML = h || '<p class="prazdno">Nic takového tu není. Zkuste kratší slovo, stačí i část („elast“).</p>';
   $('.uvod').classList.toggle('hleda', !!t);
   if (t) rekni(`Nalezeno: ${pocet(celkem)}`);
 }
 function vOtazky() {
-  const p = plan(), umim = D.ot.filter(o => st(o.id) === 3).length;
+  const p = plan(), mo = moje();
   ukaz(`<div class="obal"><div class="uvod"><div><h1>85 otázek ke státnicím</h1>
-    <p>Otevřete otázku, přečtěte ji a pak ji zkuste říct nahlas. Podle toho ji označte. Zbytek vám aplikace naplánuje.</p></div>
-    <div class="dnes"><b>${p.zb === null ? 'Kdy jdete ke zkoušce?' : p.zb > 0 ? `Do zkoušky ${sklon(p.zb, 'zbývá', 'zbývají', 'zbývá')} ${p.zb} ${sklon(p.zb, 'den', 'dny', 'dní')}` : p.zb === 0 ? 'Zkouška je dnes. Hodně štěstí.' : 'Termín zkoušky už minul'}</b>
-    ${p.zb === null || p.zb < 0 ? `<p>Zadejte datum a uvidíte, kolik otázek denně vychází.</p><label class="skryte" for="datum">Datum zkoušky</label><input type="date" id="datum" min="${den()}">`
-      : p.dnes.length ? `<p>Dnes ${sklon(p.dnes.length, 'vychází', 'vycházejí', 'vychází')} ${pocet(p.dnes.length)}:</p><ol>${p.dnes.slice(0, 4).map(o => `<li data-o="${o.o}"><a href="${odkaz(o)}">${cislo(o)}<span>${o.t}</span></a></li>`).join('')}</ol>${p.dnes.length > 4 ? '<p style="margin-top:8px"><a href="#/pokrok">Celý dnešní plán</a></p>' : ''}`
-      : umim === 85 ? '<p>Umíte všechno. Zkuste <a href="#/zkouska">zkoušku nanečisto</a>.</p>' : '<p>Pro dnešek máte hotovo.</p>'}</div></div>
+    <p>Pořadí i znění odpovídá oficiálním tematickým okruhům školy. Otázku si přečtěte, zkuste ji říct nahlas a pak ji označte.</p></div>
+    ${p.dnes.length ? `<div class="dnes"><b>Na dnešek ${sklon(p.dnes.length, 'vychází', 'vycházejí', 'vychází')} ${pocet(p.dnes.length)}</b><ol>${p.dnes.slice(0, 3).map(o => `<li data-o="${o.o}"><a href="${odkaz(o)}">${cislo(o)}<span>${o.t}</span></a></li>`).join('')}</ol>${p.dnes.length > 3 ? '<p style="margin-top:8px"><a href="#/progress">Celý dnešní plán</a></p>' : ''}</div>` : ''}</div>
     <div class="hledani"><label class="skryte" for="hl">Hledat v otázkách</label><input type="search" id="hl" placeholder="Hledat: elasticita, SWOT, cash flow…" value="${esc(filtr.t)}">
-    <label class="skryte" for="fs">Zobrazit</label><select id="fs"><option value="vse">Všechny otázky</option><option value="0">Ještě neoznačené</option><option value="1">Neumím</option><option value="2">Opakovat</option><option value="3">Umím</option></select></div>
+    <label class="skryte" for="fs">Které otázky</label><select id="fs"><option value="vse">Všechny otázky</option><option value="0">Ještě neoznačené</option><option value="1">Neumím</option><option value="2">Opakovat</option><option value="3">Umím</option></select>
+    <label class="skryte" for="zo">Zobrazení</label><select id="zo">${ZOB.map(([h, t]) => `<option value="${h}">${t}</option>`).join('')}</select></div>
     <div class="vysv" aria-hidden="true"><span><i class="cis" data-s="0"></i>neoznačeno</span><span><i class="cis" data-s="1"></i>neumím</span><span><i class="cis" data-s="2"></i>opakovat</span><span><i class="cis" data-s="3"></i>umím</span></div>
-    <div class="okruhy" id="okruhy"></div></div>`);
-  $('#fs').value = filtr.s; seznamOkruhu(); let c;
+    ${mo.length < OK.length ? `<p class="maly">Vidíte jen okruhy, které máte zvolené v <a href="#/">nastavení</a>.</p>` : ''}
+    <div class="okruhy" id="okruhy"></div></div>`, 'Otázky');
+  $('#fs').value = filtr.s; $('#zo').value = pf('zob'); seznamOkruhu(); let c;
   $('#hl').oninput = e => { filtr.t = e.target.value; clearTimeout(c); c = setTimeout(() => $('#okruhy') && seznamOkruhu(), 120); };
   $('#fs').onchange = e => { filtr.s = e.target.value; seznamOkruhu(); };
-  if ($('#datum')) $('#datum').onchange = e => { if (e.target.value >= den()) { S.dt = e.target.value; uloz(); vOtazky(); } };
+  $('#zo').onchange = e => { nastavPf('zob', e.target.value); seznamOkruhu(); };
   klavesy = e => { if (e.key === '/') { e.preventDefault(); $('#hl').focus(); } };
 }
 
@@ -89,12 +144,12 @@ function vOtazky() {
 function vOtazka(ok, n) {
   const o = OT[`${ok}-${+n}`]; if (!o) return vNic();
   const pred = OT[`${ok}-${+n - 1}`], dal = OT[`${ok}-${+n + 1}`];
-  ukaz(`<div data-o="${ok}"><div class="pas"><div class="obal"><p class="cesta"><a href="#/">Otázky</a> / ${D.okruhy[ok]}, ${o.n}. otázka, asi ${o.min} ${sklon(o.min, 'minuta', 'minuty', 'minut')} čtení</p>
-    <h1>${o.t}</h1><details><summary>Přesné znění zadání</summary><p>${esc(o.to)}</p></details></div></div>
+  ukaz(`<div data-o="${ok}"><div class="pas"><div class="obal"><p class="cesta"><a href="#/otazky">Otázky</a> / <span class="barva">${D.okruhy[ok]}, ${o.n}. otázka</span>, asi ${o.min} ${sklon(o.min, 'minuta', 'minuty', 'minut')} čtení</p>
+    <h1>${o.t}</h1><p class="zneni"><strong>Oficiální zadání.</strong> ${esc(o.to)}</p></div></div>
     <div class="obal cteni"><article class="text"><div class="box shrnuti"><p><strong>Shrnutí.</strong> ${o.shr}</p></div>
     <ol class="osnova" aria-label="Osnova odpovědi">${o.osn.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${o.html}
     <div class="pozn"><h2>Můj vlastní příklad</h2><p><label for="pz">Komise se na příklad často zeptá. Napište si sem ten svůj: z práce, z brigády nebo z obchodu, kam chodíte.</label></p><textarea id="pz"></textarea><p class="maly" id="pzs">Ukládá se samo, jen ve vašem prohlížeči.</p></div>
-    <div class="zdroje"><strong>Zdroje a odkazy</strong><ul>${o.zdr.map(z => `<li>${z}</li>`).join('')}</ul></div>
+    <div class="zdroje"><strong>Zdroje a odkazy</strong><ul>${o.zdr.map(z => `<li>${z}</li>`).join('')}</ul><p><a href="#/napsat/${o.id}">Nahlásit chybu v této otázce</a></p></div>
     <div class="dalsi">${pred ? `<a class="tl dva" href="${odkaz(pred)}">← ${pred.n}. otázka</a>` : '<span></span>'}${dal ? `<a class="tl dva" href="${odkaz(dal)}">${dal.n}. otázka →</a>` : ''}</div></article>
     <aside class="bok"><div><div class="stav" role="group" aria-label="Jak otázku umíte">${[1, 2, 3].map(v => `<button type="button" data-v="${v}">${STAV[v][0].toUpperCase() + STAV[v].slice(1)} <kbd>${v}</kbd></button>`).join('')}</div>
     <div class="rada" style="margin-bottom:26px"><button type="button" class="tl" id="pam">Zkusit zpaměti</button><a class="tl dva" href="#/karticky/${o.id}">Kartičky k otázce</a></div>
@@ -128,7 +183,7 @@ const zvol = jm => $$(`input[name=${jm}]:checked`).map(i => i.value);
 const INTERVAL = [0, 2, 5, 10, 20, 30];
 const KARTY = D.ot.flatMap(o => [...o.kom.map((k, i) => ({ id: `${o.id}k${i}`, o, typ: 'kom', p: k.q, v: k.a, c: '' })), ...o.poj.map(k => ({ id: `${o.id}p:${k.p}`, o, typ: 'poj', p: esc(k.p), v: k.v, c: k.c }))]);
 function vKarticky(id) {
-  const o = OT[id], n = Object.assign({ ok: OK, typ: 'kom', jen: 'vse', poc: 20 }, S.nast.k), dnes = den();
+  const o = OT[id], n = Object.assign({ ok: moje(), typ: 'kom', jen: 'vse', poc: 20 }, S.nast.k), dnes = den();
   const kOpak = KARTY.filter(k => S.k[k.id] && S.k[k.id].d <= dnes).length;
   if (o) return karty(mich(KARTY.filter(k => k.o === o && k.typ === 'kom')).concat(mich(KARTY.filter(k => k.o === o && k.typ === 'poj'))), odkaz(o));
   ukaz(`<div class="obal uzky"><h1>Kartičky</h1><p style="margin:12px 0 26px">Na kartičce je otázka komise nebo pojem. Řekněte odpověď dřív, než ji otočíte. Co nevíte, vrátí se ještě dnes, co víte, přijde za pár dní znovu.${kOpak ? ` <strong>K opakování ${sklon(kOpak, 'čeká', 'čekají', 'čeká')} ${kOpak} ${sklon(kOpak, 'kartička', 'kartičky', 'kartiček')}.</strong>` : ''}</p>
@@ -146,7 +201,7 @@ function karty(bal, zpet) {
   let i = 0, ot = false; const vys = { 1: 0, 2: 0, 3: 0 }, puvodne = bal.length, videt = new Set();
   const kresli = () => {
     if (i >= bal.length) {
-      ukaz(`<div class="obal uzky"><h1>Hotovo</h1><p style="margin:14px 0 22px">Prošli jste ${puvodne} ${sklon(puvodne, 'kartičku', 'kartičky', 'kartiček')}. Na první pokus jste jich věděli ${vys[3]}, napůl ${vys[2]} a ${vys[1]} se vám vrátilo.</p><div class="rada"><button class="tl" id="zn" type="button">Další kartičky</button><a class="tl dva" href="#/pokrok">Pokrok</a></div></div>`, 'Kartičky');
+      ukaz(`<div class="obal uzky"><h1>Hotovo</h1><p style="margin:14px 0 22px">Prošli jste ${puvodne} ${sklon(puvodne, 'kartičku', 'kartičky', 'kartiček')}. Na první pokus jste jich věděli ${vys[3]}, napůl ${vys[2]} a ${vys[1]} se vám vrátilo.</p><div class="rada"><button class="tl" id="zn" type="button">Další kartičky</button><a class="tl dva" href="#/progress">Progress</a></div></div>`, 'Kartičky');
       $('#zn').onclick = () => { location.hash === zpet || zpet !== '#/karticky' ? (location.hash = zpet, zpet === '#/karticky' && vKarticky()) : location.hash = zpet; }; $('#zn').focus(); return;
     }
     const k = bal[i];
@@ -168,7 +223,7 @@ function karty(bal, zpet) {
 
 /* ---------- Kvíz ---------- */
 function vKviz() {
-  const n = Object.assign({ ok: OK, poc: 10, jen: 'vse' }, S.nast.q);
+  const n = Object.assign({ ok: moje(), poc: 10, jen: 'vse' }, S.nast.q);
   if (!D.kviz.length) return ukaz('<div class="obal uzky"><h1>Kvíz</h1><p class="prazdno" style="margin-top:20px">Kvízové otázky se teprve připravují. Zatím zkuste <a href="#/karticky">kartičky</a>.</p></div>', 'Kvíz');
   ukaz(`<div class="obal uzky"><h1>Kvíz</h1><p style="margin:12px 0 26px">Jedna odpověď je správně. Po každé uvidíte proč, i když se trefíte.</p>${volbaOkruhu(n.ok)}${volba('jen', 'Které otázky', [['vse', 'Všechny'], ['chyby', 'Jen ty, kde byla minule chyba'], ['nove', 'Jen nové']], n.jen)}${volba('poc', 'Kolik otázek', [[5, 5], [10, 10], [20, 20]], n.poc)}<button class="tl" id="start" type="button">Začít</button><p id="chyb" role="alert" style="margin-top:14px"></p></div>`, 'Kvíz');
   $('#start').onclick = () => {
@@ -204,7 +259,7 @@ function kviz(bal) {
 
 /* ---------- Zkouška nanečisto ---------- */
 function vZkouska() {
-  const n = Object.assign({ ok: OK, prip: 15, mluv: 10, jen: 'vse' }, S.nast.z);
+  const n = Object.assign({ ok: moje(), prip: 15, mluv: 10, jen: 'vse' }, S.nast.z);
   ukaz(`<div class="obal uzky"><h1>Zkouška nanečisto</h1><p style="margin:12px 0 26px">Vylosujete si z každého okruhu jednu otázku, připravíte se, odpovíte nahlas a projdete dotazy komise. Nejvíc to pomůže, když vás někdo poslouchá.</p>
     ${volbaOkruhu(n.ok)}${volba('jen', 'Z čeho losovat', [['vse', 'Ze všech otázek'], ['ucim', 'Jen z těch, které mám označené']], n.jen)}
     <div class="rada" style="align-items:end;gap:20px;margin-bottom:8px"><label class="pole">Příprava v minutách<input type="number" id="prip" min="1" max="60" value="${n.prip}" style="width:150px"></label><label class="pole">Odpověď v minutách<input type="number" id="mluv" min="1" max="60" value="${n.mluv}" style="width:150px"></label></div><p class="maly" style="margin-bottom:24px">Časy nastavte podle pokynů, které dostanete od školy.</p><button class="tl" id="start" type="button">Losovat otázky</button><p id="chyb" role="alert" style="margin-top:14px"></p></div>`, 'Zkouška nanečisto');
@@ -228,7 +283,7 @@ function hodiny(min, el, hotovo) {
 }
 function faze(z, f) {
   const o = z.los[z.i], kr = ['Příprava', 'Odpověď', 'Komise a hodnocení'];
-  const hl = `<div class="pas"><div class="obal"><p class="cesta">${D.okruhy[o.o]}, ${o.n}. otázka (${z.i + 1} z ${z.los.length})</p><h1 id="zh" tabindex="-1">${o.t}</h1><p style="margin:14px 0 0;max-width:75ch">${esc(o.to)}</p></div></div>`;
+  const hl = `<div class="pas"><div class="obal"><p class="cesta"><span class="barva">${D.okruhy[o.o]}, ${o.n}. otázka</span> (${z.i + 1} z ${z.los.length})</p><h1 id="zh" tabindex="-1">${o.t}</h1><p class="zneni">${esc(o.to)}</p></div></div>`;
   const kroky = `<ol class="kroky">${kr.map((k, j) => `<li${j === f ? ' aria-current="step"' : ''}>${j + 1}. ${k}</li>`).join('')}</ol>`;
   if (f < 2) {
     ukaz(`<div data-o="${o.o}">${hl}<div class="obal">${kroky}<div class="dva-sl"><div><div class="hodiny" id="cas" role="timer"></div><p style="margin:14px 0 20px">${f ? 'Mluvte nahlas a nepřerušujte se. Začněte definicí, pak jděte po bodech zadání a ke každému řekněte příklad.' : 'Napište si jen body, ne celé věty. K dispozici máte zadání, nic víc.'}</p><button class="tl" id="dal" type="button">${f ? 'Mám domluveno' : 'Jsem připraven/a, začít mluvit'}</button></div>
@@ -251,29 +306,29 @@ const ZN = ['', 'A až B', 'C až D', 'E', 'F'];
 const radekVys = v => { const o = OT[v.id]; return o ? `<li data-o="${o.o}"><a href="${odkaz(o)}" style="display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:12px;padding:10px 0;align-items:center;border-bottom:1px solid var(--line);text-decoration:none">${cislo(o)}<span>${o.t}<span class="nalez">Z osnovy zaznělo ${v.b | 0} z ${v.c | 0} bodů</span></span><strong>${ZN[v.zn] || ''}</strong></a></li>` : ''; };
 function vysledek(vys) {
   const nej = [...vys].sort((a, b) => a.b / a.c - b.b / b.c)[0];
-  ukaz(`<div class="obal uzky"><h1>Máte to za sebou</h1><p style="margin:14px 0 20px">Nejvíc bodů osnovy vypadlo u otázky <a href="${odkaz(OT[nej.id])}">${OT[nej.id].t}</a>. Přečtěte si ji dnes, dokud víte, kde jste se zasekli.</p><ul class="check">${vys.map(radekVys).join('')}</ul><div class="rada" style="margin-top:26px"><a class="tl" href="#/pokrok">Zobrazit pokrok</a><button class="tl dva" id="zn" type="button">Další zkouška</button></div></div>`, 'Výsledek'); $('#zn').onclick = vZkouska;
+  ukaz(`<div class="obal uzky"><h1>Máte to za sebou</h1><p style="margin:14px 0 20px">Nejvíc bodů osnovy vypadlo u otázky <a href="${odkaz(OT[nej.id])}">${OT[nej.id].t}</a>. Přečtěte si ji dnes, dokud víte, kde jste se zasekli.</p><ul class="check">${vys.map(radekVys).join('')}</ul><div class="rada" style="margin-top:26px"><a class="tl" href="#/progress">Zobrazit progress</a><button class="tl dva" id="zn" type="button">Další zkouška</button></div></div>`, 'Výsledek'); $('#zn').onclick = vZkouska;
 }
 
-/* ---------- Pokrok ---------- */
+/* ---------- Progress ---------- */
 function vPokrok() {
   const p = plan(), n = v => D.ot.filter(o => st(o.id) === v).length, kv = Object.values(S.q), dobre = kv.filter(x => x === 1).length;
   ukaz(`<div class="obal"><h1>${n(3) ? `Umíte ${n(3)} z 85 otázek` : 'Zatím nemáte označenou žádnou otázku jako umím'}</h1>
-    ${uklada ? '' : '<p class="chyba">Prohlížeč ukládání nepovolil, nejspíš kvůli anonymnímu oknu. Pokrok po zavření zmizí.</p>'}
+    ${uklada ? '' : '<p class="chyba">Prohlížeč ukládání nepovolil, nejspíš kvůli anonymnímu oknu. Progress po zavření zmizí.</p>'}
     <div class="prehled">${OK.map(k => { const v = D.ot.filter(o => o.o === k), u = v.filter(o => st(o.id) === 3).length; return `<div data-o="${k}"><div class="velke">${u} / ${v.length}</div><h3 style="margin-top:6px">${D.okruhy[k]}</h3><div class="mapa">${v.map(o => `<a href="${odkaz(o)}" title="${esc(o.t)}" aria-label="${o.n}. ${esc(o.t)}${STAV[st(o.id)] ? ', ' + STAV[st(o.id)] : ''}">${cislo(o)}</a>`).join('')}</div></div>`; }).join('')}</div>
     <div class="dva-sl"><section class="cast" style="margin-top:0"><h2>Plán do zkoušky</h2><label class="pole" for="datum" style="max-width:220px">Datum zkoušky<input type="date" id="datum" value="${esc(S.dt)}"></label>
-      <p style="margin-top:14px">${p.zb === null ? 'Zadejte datum a plán se spočítá.' : p.zb < 0 ? 'Termín už minul. Zadejte nový, pokud vás ještě něco čeká.' : p.zb === 0 ? 'Zkouška je dnes. Nové věci už se neučte, projděte si shrnutí.' : `Zbývá ${p.zb} ${sklon(p.zb, 'den', 'dny', 'dní')} a ${pocet(p.zbyva)}, které ještě neumíte. Vychází to na ${pocet(p.naDen).replace(/^1 otázka/, '1 otázku')} denně. Poslední dny nechává plán volné na opakování.`}</p>
+      <p style="margin-top:14px">${p.zb < 0 ? 'Termín už minul. Zadejte nový, pokud vás ještě něco čeká.' : p.zb === 0 ? 'Zkouška je dnes. Nové věci už se neučte, projděte si shrnutí.' : `Zbývá ${p.zb} ${sklon(p.zb, 'den', 'dny', 'dní')} a ${pocet(p.zbyva)}, které ještě neumíte. Vychází to na ${pocet(p.naDen).replace(/^1 otázka/, '1 otázku')} denně. Poslední dny nechává plán volné na opakování.`}</p>
       ${p.dnes.length ? `<h3 style="margin:18px 0 6px">Na dnešek</h3><ul class="check">${p.dnes.map(o => `<li data-o="${o.o}"><a href="${odkaz(o)}" style="display:flex;gap:12px;padding:8px 0;align-items:center;text-decoration:none">${cislo(o)}<span>${o.t}</span></a></li>`).join('')}</ul>` : ''}</section>
     <section class="cast" style="margin-top:0"><h2>Zkoušky nanečisto</h2>${S.z.length ? S.z.slice(0, 5).map(z => `<h3 style="margin:14px 0 2px">${cz(String(z.d))}</h3><ul class="check">${(z.v || []).map(radekVys).join('')}</ul>`).join('') : '<p>Ještě jste žádnou nezkusili. <a href="#/zkouska">Začít první</a></p>'}
       ${kv.length ? `<p style="margin-top:18px">V kvízu máte naposledy správně ${dobre} z ${kv.length} zodpovězených otázek.</p>` : ''}</section></div>
-    <section class="cast"><h2>Přenést do jiného zařízení</h2><p style="max-width:65ch">Pokrok je uložený jen v tomto prohlížeči. Stáhněte si ho do souboru a na druhém zařízení ho nahrajte.</p><div class="rada"><button class="tl dva" id="exp" type="button">Stáhnout pokrok</button><button class="tl dva" id="impb" type="button">Nahrát pokrok</button><input type="file" id="imp" accept="application/json,.json" hidden><button class="tl dva" id="smaz" type="button">Smazat vše</button></div><p id="zpr" role="status" style="margin-top:12px"></p></section></div>`, 'Pokrok');
-  $('#datum').onchange = e => { S.dt = e.target.value; uloz(); vPokrok(); };
-  $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' })); a.download = `szz-pokrok-${den()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); $('#zpr').textContent = 'Soubor je ve stažených.'; };
+    <section class="cast"><h2>Přenést do jiného zařízení</h2><p style="max-width:65ch">Progress je uložený jen v tomto prohlížeči. Stáhněte si ho do souboru a na druhém zařízení ho nahrajte.</p><div class="rada"><button class="tl dva" id="exp" type="button">Stáhnout progress</button><button class="tl dva" id="impb" type="button">Nahrát progress</button><input type="file" id="imp" accept="application/json,.json" hidden><button class="tl dva" id="smaz" type="button">Smazat vše</button></div><p id="zpr" role="status" style="margin-top:12px"></p></section></div>`, 'Progress');
+  $('#datum').onchange = e => { S.dt = e.target.value || TERMIN; uloz(); vPokrok(); $('#datum').focus({ preventScroll: true }); };
+  $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' })); a.download = `szz-progress-${den()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); $('#zpr').textContent = 'Soubor je ve stažených.'; };
   $('#impb').onclick = () => $('#imp').click();
   $('#imp').onchange = async e => {
-    try { const x = JSON.parse(await e.target.files[0].text()); if (!x || typeof x.s !== 'object') throw 0; S = vycisti(x); uloz(); vPokrok(); $('#zpr').textContent = 'Pokrok je nahraný.'; }
-    catch (_) { $('#zpr').textContent = 'Tenhle soubor nejde přečíst. Vyberte soubor szz-pokrok, který jste stáhli z této aplikace.'; }
+    try { const x = JSON.parse(await e.target.files[0].text()); if (!x || typeof x.s !== 'object') throw 0; S = vycisti(x); uloz(); if (S.tema) document.documentElement.dataset.theme = S.tema; document.documentElement.dataset.pis = pf('pis'); tt(); vPokrok(); $('#zpr').textContent = 'Progress je nahraný.'; }
+    catch (_) { $('#zpr').textContent = 'Tenhle soubor nejde přečíst. Vyberte soubor szz-progress, který jste stáhli z této aplikace.'; }
   };
-  $('#smaz').onclick = () => { if ($('#smaz').dataset.j) { S = PRAZDNY(); uloz(); vPokrok(); $('#zpr').textContent = 'Pokrok je smazaný.'; } else { $('#smaz').dataset.j = 1; $('#smaz').textContent = 'Opravdu smazat vše?'; $('#zpr').textContent = 'Smažou se označené otázky, kartičky, vlastní příklady i výsledky. Vrátit to nejde.'; } };
+  $('#smaz').onclick = () => { if ($('#smaz').dataset.j) { S = Object.assign(PRAZDNY(), { v: S.v, tema: S.tema, dt: S.dt }); uloz(); vPokrok(); $('#zpr').textContent = 'Progress je smazaný.'; } else { $('#smaz').dataset.j = 1; $('#smaz').textContent = 'Opravdu smazat vše?'; $('#zpr').textContent = 'Smažou se označené otázky, kartičky, vlastní příklady i výsledky. Vrátit to nejde.'; } };
 }
 function vycisti(x) {  // z nahraného souboru převezme jen známé hodnoty
   const c = PRAZDNY(), dat = d => /^\d{4}-\d\d-\d\d$/.test(d) ? d : '';
@@ -282,24 +337,61 @@ function vycisti(x) {  // z nahraného souboru převezme jen známé hodnoty
   for (const [k, v] of Object.entries(x.q || {})) if (v === 0 || v === 1) c.q[k] = v;
   for (const [k, v] of Object.entries(x.pz || {})) if (OT[k] && typeof v === 'string') c.pz[k] = v;
   c.z = (Array.isArray(x.z) ? x.z : []).filter(z => dat(z?.d) && Array.isArray(z.v)).map(z => ({ d: z.d, v: z.v.filter(v => OT[v?.id]).map(v => ({ id: v.id, zn: v.zn | 0, b: v.b | 0, c: v.c | 0 })) })).slice(0, 50);
-  c.dt = dat(x.dt); if (['light', 'dark'].includes(x.tema)) c.tema = x.tema; return c;
+  c.dt = dat(x.dt) || TERMIN; for (const k in VOLBY) if (VOLBY[k].includes(x.v?.[k])) c.v[k] = x.v[k];
+  if (Array.isArray(x.v?.okr)) c.v.okr = OK.filter(k => x.v.okr.includes(k));
+  if (['light', 'dark'].includes(x.tema)) c.tema = x.tema; return c;
 }
 
-const vNic = () => ukaz('<div class="obal uzky"><h1>Tahle stránka tu není</h1><p style="margin:14px 0"><a href="#/">Zpět na otázky</a></p></div>', 'Nenalezeno');
+/* ---------- Napsat autorovi (Web3Forms, klíč je určený pro veřejnou stránku) ---------- */
+const FORM = { url: 'https://api.web3forms.com/submit', klic: '9ac4f145-9a85-4e76-8728-2211702e79d8' };
+let koncept = { typ: 'Oprava', id: '', zprava: '', email: '' };
+function vNapsat(id) {
+  if (OT[id]) koncept.id = id; const k = koncept;
+  ukaz(`<div class="obal uzky"><h1>Napište mi</h1><p style="margin:12px 0 26px">Našli jste chybu, chybí vám něco, nebo by šlo něco udělat líp? U opravy pomůže, když napíšete, co v textu je a jak to má být.</p>
+    <form id="fo" novalidate>${volba('typ', 'O co jde', [['Oprava', 'Oprava'], ['Zlepšení', 'Zlepšení'], ['Nový nápad', 'Nový nápad']], k.typ)}
+    <label class="pole" for="foo">Čeho se to týká<select id="foo"><option value="">Celé aplikace</option>${OK.map(ok => `<optgroup label="${D.okruhy[ok]}">${D.ot.filter(o => o.o === ok).map(o => `<option value="${o.id}">${o.n}. ${esc(o.t)}</option>`).join('')}</optgroup>`).join('')}</select></label>
+    <label class="pole" for="foz">Zpráva<textarea id="foz" required maxlength="5000" aria-describedby="foch"></textarea></label>
+    <label class="pole" for="foe">Váš e-mail <small>Nepovinný. Vyplňte ho, jen když chcete odpověď.</small><input type="email" id="foe" autocomplete="email" aria-describedby="foch"></label>
+    <input type="checkbox" id="fob" name="botcheck" tabindex="-1" aria-hidden="true" hidden>
+    <p id="foch" role="alert"></p><button class="tl" id="fos" type="submit">Odeslat zprávu</button>
+    <p class="maly" style="margin-top:16px">Odešle se jen to, co je v tomto formuláři. Zprávu mi do e-mailu doručí služba Web3Forms.</p></form></div>`, 'Napište mi');
+  $('#foo').value = k.id; $('#foz').value = k.zprava; $('#foe').value = k.email;
+  const cti = () => Object.assign(k, { typ: zvol('typ')[0], id: $('#foo').value, zprava: $('#foz').value, email: $('#foe').value.trim() }); $('#fo').oninput = cti;
+  $('#fo').onsubmit = async e => {
+    e.preventDefault(); cti(); const ch = $('#foch'), b = $('#fos'), chyba = (t, pole) => { ch.textContent = t; pole?.focus(); }; ch.textContent = '';
+    if (k.zprava.trim().length < 5) return chyba('Napište prosím, o co jde.', $('#foz'));
+    if (k.email && !$('#foe').checkValidity()) return chyba('E-mail nevypadá správně. Opravte ho, nebo pole nechte prázdné.', $('#foe'));
+    if (!navigator.onLine) return chyba('Jste bez internetu. Text tu zůstane, odešlete ho, až budete online.');
+    const o = OT[k.id], data = { access_key: FORM.klic, subject: `SZZ 2027: ${k.typ}${o ? `, ${D.okruhy[o.o]} ${o.n}` : ''}`, from_name: 'Aplikace SZZ 2027', Typ: k.typ, Otázka: o ? `${D.okruhy[o.o]}, ${o.n}. ${o.t}` : 'Celá aplikace', Zpráva: k.zprava.trim() };
+    if (k.email) data.email = k.email; if ($('#fob').checked) data.botcheck = true;
+    b.disabled = true; b.textContent = 'Odesílám…';
+    try {
+      const x = await fetch(FORM.url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), signal: AbortSignal.timeout?.(20000) });
+      const j = await x.json().catch(() => ({})); if (!x.ok || !j.success) throw x.status;
+      koncept = { typ: 'Oprava', id: '', zprava: '', email: k.email };
+      if ($('#fo')) { ukaz(`<div class="obal uzky"><h1 id="dik" tabindex="-1">Zpráva je odeslaná</h1><p style="margin:14px 0 22px">Děkuju. ${k.email ? 'Když bude potřeba něco upřesnit, ozvu se vám na e-mail.' : 'Podívám se na to.'}</p><div class="rada"><a class="tl" href="${o ? odkaz(o) : '#/otazky'}">${o ? 'Zpět k otázce' : 'Zpět na otázky'}</a><button class="tl dva" id="zn" type="button">Napsat další</button></div></div>`, 'Odesláno'); $('#zn').onclick = () => vNapsat(); $('#dik').focus({ preventScroll: true }); }
+    } catch (err) {
+      if (!$('#fo')) return; b.disabled = false; b.textContent = 'Odeslat zprávu';
+      chyba(err === 429 ? 'Teď přišlo moc zpráv najednou. Zkuste to za chvíli, text tu zůstane.' : 'Zprávu se nepodařilo odeslat. Zkuste to prosím znovu, text tu zůstane.');
+    }
+  };
+}
+
+const vNic = () => ukaz('<div class="obal uzky"><h1>Tahle stránka tu není</h1><p style="margin:14px 0"><a href="#/otazky">Zpět na otázky</a></p></div>', 'Nenalezeno');
 
 /* ---------- směrování, klávesy, vzhled ---------- */
 let prvni = true;
 function jdi() {
   if (location.hash === '#obsah') { main.focus(); return; }
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
-  ({ '': vOtazky, otazka: vOtazka, karticky: vKarticky, kviz: vKviz, zkouska: vZkouska, pokrok: vPokrok }[r] || vNic)(a, b);
-  $$('#nav a').forEach(l => l.dataset.r === r || (r === 'otazka' && !l.dataset.r) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
+  ({ '': vUvod, otazky: vOtazky, otazka: vOtazka, karticky: vKarticky, kviz: vKviz, zkouska: vZkouska, progress: vPokrok, pokrok: vPokrok, napsat: vNapsat }[r] || vNic)(a, b);
+  $$('.lista [data-r]').forEach(l => l.dataset.r === ({ otazka: 'otazky', pokrok: 'progress' }[r] ?? r) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
   if (!prvni) { window.scrollTo(0, 0); if (!main.contains(document.activeElement)) main.focus({ preventScroll: true }); } prvni = false;
 }
 addEventListener('hashchange', jdi);
 addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; klavesy?.(e); });
-const tmavy = () => (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')) === 'dark';
-const tt = () => $('#tema').textContent = tmavy() ? 'Světlý režim' : 'Tmavý režim';
+const tmavy = () => document.documentElement.dataset.theme !== 'light';
+function tt() { const t = tmavy() ? 'Zapnout světlý režim' : 'Zapnout tmavý režim'; $('#tema').setAttribute('aria-label', t); $('#tema').title = t; }
 $('#tema').onclick = () => { S.tema = document.documentElement.dataset.theme = tmavy() ? 'light' : 'dark'; uloz(); tt(); }; tt();
 jdi();
 }
