@@ -2,7 +2,7 @@
 
 Zpracované otázky ke státní závěrečné zkoušce bakalářského programu Podnikání a management na PEUNI (akademický rok 2026/27). Všech 85 otázek ze tří okruhů, 90 grafů a aplikace, ve které se z nich dá učit a zkoušet nanečisto.
 
-**Aplikace:** https://nthuctuan.github.io/SZZ/
+**Aplikace:** https://86400.cz/
 
 | Okruh | Otázek | Číst zde | Stáhnout pro Word |
 |---|---:|---|---|
