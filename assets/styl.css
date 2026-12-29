@@ -95,6 +95,10 @@ span.zadani{display:block;margin-top:5px;font-size:14px;line-height:1.5;color:va
 .radek{display:flex;gap:12px;padding:10px 0;align-items:center;text-decoration:none;border-bottom:1px solid var(--line)}
 .ovladani{gap:14px 28px}label.termin{display:flex;align-items:center;gap:12px;font-weight:400;color:var(--ink2);font-size:15px}.termin input{color:var(--ink)}.spodek p{max-width:46ch}
 #fo>.pole{margin-bottom:22px}#fo select{width:100%}#foch{color:var(--spatne);font-weight:600;min-height:1.55em;margin-bottom:10px}
+/* streak a účet */
+.denik .streak{font-size:clamp(16px,1.5vw,18px);margin:18px 0 0;color:var(--ink2)}.streak strong{color:var(--ink)}
+.kal{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,14px);grid-auto-columns:14px;gap:4px}.kal i{border-radius:3px;background:var(--plocha)}.kal .ano{background:var(--ok)}.kal .bude{visibility:hidden}.kal .dnes-je{outline:1.5px solid var(--ink);outline-offset:1px}
+.ucet p{max-width:62ch}.ucet h2{margin:36px 0 10px;font-size:20px}.ucet ul{max-width:62ch;padding-left:1.2em}.ucet li{margin:.35em 0}#uzp{color:var(--spatne);font-weight:600;margin-top:14px}
 /* otázka */
 .pas .obal{padding-block:30px 0}.pas h1{max-width:24ch}
 .barva{color:var(--ct);font-weight:600}

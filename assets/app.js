@@ -13,10 +13,13 @@ const zaDni = n => { const d = new Date(); d.setDate(d.getDate() + n); return de
 const dni = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / 864e5);
 const cz = d => { const [r, m, x] = d.split('-').map(Number); return `${x}. ${m}. ${r}`; };
 
-/* ---------- uložený pokrok (jen v tomto prohlížeči) ---------- */
-const KLIC = 'szz2027', PRAZDNY = () => ({ s: {}, k: {}, q: {}, z: [], pz: {}, dt: '2027-05-24', nast: {}, v: {} });
+/* ---------- uložený pokrok (v prohlížeči, po přihlášení i v účtu) ---------- */
+const KLIC = 'szz2027', PRAZDNY = () => ({ s: {}, k: {}, q: {}, z: [], pz: {}, dt: '2027-05-24', nast: {}, v: {}, a: {} });
+/* a = dny, kdy se člověk učil. Starší uložená data je nemají, odvodí se z označených otázek a zkoušek. */
+const dnyUceni = x => x.a || Object.fromEntries([...Object.values(x.s || {}), ...(Array.isArray(x.z) ? x.z : [])].map(v => [v?.d, 1]));
+const nactiS = () => { const x = JSON.parse(localStorage.getItem(KLIC) || '{}'); return Object.assign(PRAZDNY(), x, { a: dnyUceni(x) }); };
 let S = PRAZDNY(), uklada = true;
-try { S = Object.assign(PRAZDNY(), JSON.parse(localStorage.getItem(KLIC) || '{}')); } catch (e) { uklada = false; }
+try { S = nactiS(); } catch (e) { uklada = false; }
 const TERMIN = '2027-05-24', DISK = 'https://drive.google.com/drive/folders/1IwhnG3OHh18PssVrekQS8YcbHvA6LWD3?usp=sharing';
 S.dt ||= TERMIN;
 /* předvolby: jed = jednotka odpočtu, zob = zobrazení otázek, pis = velikost textu, okr = okruhy */
@@ -24,14 +27,16 @@ const VOLBY = { jed: ['dny', 'tydny', 'sekundy'], zob: ['zadani', 'nazvy', 'cisl
 const pf = k => S.v[k] || { jed: 'dny', zob: 'zadani', pis: 'bezna' }[k];
 const moje = () => { const v = OK.filter(k => (S.v.okr || OK).includes(k)); return v.length ? v : OK; };
 const nastavPf = (k, v) => { S.v[k] = v; uloz(); if (k === 'pis') document.documentElement.dataset.pis = v; };
-const uloz = () => { try { localStorage.setItem(KLIC, JSON.stringify(S)); } catch (e) { uklada = false; } };
+const zapis = () => { try { localStorage.setItem(KLIC, JSON.stringify(S)); } catch (e) { uklada = false; } };
+const uloz = () => { zapis(); naplanuj(); };
+const uceni = () => { S.a[den()] = 1; };
 const st = id => S.s[id]?.v || 0;
-const nastavStav = (id, v) => { if (st(id) === v) delete S.s[id]; else S.s[id] = { v, d: den() }; uloz(); };
+const nastavStav = (id, v) => { if (st(id) === v) delete S.s[id]; else { S.s[id] = { v, d: den() }; uceni(); } uloz(); };
 
 const rekni = t => { $('#hlas').textContent = ''; setTimeout(() => $('#hlas').textContent = t, 30); };
-let klavesy = null, uklid = null;
+let klavesy = null, uklid = null, obnov = null;  // obnov = jak překreslit stránku, když přijdou změny z jiného zařízení
 function ukaz(html, titul) {
-  uklid?.(); uklid = null; klavesy = null; main.innerHTML = html;
+  uklid?.(); uklid = null; klavesy = null; obnov = null; main.innerHTML = html;
   document.title = titul ? titul + ' | SZZ 2027' : 'SZZ 2027';
 }
 const cislo = (o, extra = '') => `<span class="cis" data-s="${st(o.id)}"${extra}><em>${o.n}</em></span>`;
@@ -51,6 +56,24 @@ function plan() {
   for (let i = 0; dl.length < naDen && i < 90; i++) for (const zdroj of [a, prokl, b]) if (zdroj[i] && dl.length < naDen) dl.push(zdroj[i]);
   if (dl.length < naDen) dl.push(...starsi(3).filter(o => dni(S.s[o.id].d, dnes) >= 14).slice(0, naDen - dl.length));
   return { zb, zbyva, naDen, volno, dnes: dl };
+}
+
+/* ---------- streak ---------- */
+function streak() {
+  const pred = d => den(plus(d, -1)), dnes = den(), ma = !!S.a[dnes]; let n = 0, nej = 0;
+  for (let d = ma ? dnes : pred(dnes); S.a[d]; d = pred(d)) n++;
+  for (const d of Object.keys(S.a)) if (!S.a[pred(d)]) { let k = 0; for (let x = d; S.a[x]; x = den(plus(x, 1))) k++; nej = Math.max(nej, k); }
+  return { n, nej, ma };
+}
+const dnu = n => `${n} ${sklon(n, 'den', 'dny', 'dní')}`;
+function streakVeta() {
+  const { n, ma } = streak();
+  return !n ? 'Streak začne první označenou otázkou, kartičkou nebo kvízem.' : ma ? `Streak: <strong>${dnu(n)} v řadě</strong>. Dnešek už máte.` : `Streak: <strong>${dnu(n)} v řadě</strong>. Dnes ještě chybí, stačí jedna otázka nebo kartička.`;
+}
+function kalendar() {  // posledních 12 týdnů, sloupec = týden od pondělí
+  const dnes = den(), po = plus(dnes, -((plus(dnes, 0).getDay() + 6) % 7) - 77), t = []; let k = 0;
+  for (let i = 0; i < 84; i++) { const d = den(plus(den(po), i)); if (S.a[d]) k++; t.push(`<i class="${S.a[d] ? 'ano' : ''}${d === dnes ? ' dnes-je' : ''}${d > dnes ? ' bude' : ''}" title="${cz(d)}"></i>`); }
+  return `<div class="kal" role="img" aria-label="Za posledních 12 týdnů jste se učili ${k} ${sklon(k, 'den', 'dny', 'dní')}">${t.join('')}</div>`;
 }
 
 /* ---------- Úvod: odpočet, dnešek, nastavení ---------- */
@@ -79,14 +102,14 @@ function vUvod() {
       <div class="rada ovladani"><div class="volby segment" role="radiogroup" aria-label="Odpočet zobrazit v">${[['dny', 'Dny'], ['tydny', 'Týdny'], ['sekundy', 'Sekundy']].map(([h, t]) => `<label><input type="radio" name="jed" value="${h}"${pf('jed') === h ? ' checked' : ''}><span>${t}</span></label>`).join('')}</div>${termin}</div>${carky(p)}`
     : `<h1><span class="cifra slovo"><b>${p.zb === 0 ? 'Dnes' : 'Hotovo'}</b></span></h1><p>${p.zb === 0 ? 'Státnice jsou dnes. Nové věci už se neučte, projděte si shrnutí. Hodně štěstí.' : 'Termín už minul. Pokud vás ještě něco čeká, nastavte si nový.'}</p><div class="rada ovladani">${termin}</div>`;
   ukaz(`<div class="obal uvodni"><section class="odpocet">${hlava}</section>
-    <section class="denik"><p>Den má 86 400 sekund. Dnes jich zbývá <strong id="zbs"></strong>. Přečíst jednu otázku jich zabere asi ${tis(minut * 60)}.</p><div class="postup" aria-hidden="true"><i id="zbd"></i></div></section>
+    <section class="denik"><p>Den má 86 400 sekund. Dnes jich zbývá <strong id="zbs"></strong>. Přečíst jednu otázku jich zabere asi ${tis(minut * 60)}.</p><div class="postup" aria-hidden="true"><i id="zbd"></i></div><p class="streak">${streakVeta()}</p></section>
     <div class="dva-sl"><section><h2>Na dnešek</h2>
       <p>${p.zbyva === 0 ? 'Umíte všechno, co jste si vybrali. Zkuste <a href="#/zkouska">zkoušku nanečisto</a>.' : p.zb > 0 ? `Ještě neumíte ${pocet(p.zbyva).replace(/^1 otázka/, '1 otázku')}. Do termínu to vychází na ${pocet(p.naDen).replace(/^1 otázka/, '1 otázku')} denně.` : `Ještě neumíte ${pocet(p.zbyva).replace(/^1 otázka/, '1 otázku')}.`}</p>
       ${p.dnes.length ? `<ul class="check">${p.dnes.slice(0, 5).map(o => `<li data-o="${o.o}"><a class="radek" href="${odkaz(o)}">${cislo(o)}<span>${o.t}${popisStavu(o)}</span></a></li>`).join('')}</ul>` : ''}
       <div class="rada" style="margin-top:20px">${p.dnes.length ? `<a class="tl" href="${odkaz(p.dnes[0])}">Začít první otázkou</a>` : ''}<a class="tl dva" href="#/otazky">Všechny otázky</a></div></section>
     <section id="nastav"><h2>Nastavení</h2>
       ${volbaOkruhu(moje()).replace('Okruhy', 'Které okruhy se učím')}${volba('zob', 'Jak zobrazit seznam otázek', ZOB, pf('zob'))}${volba('pis', 'Velikost textu', [['mensi', 'Menší'], ['bezna', 'Běžná'], ['vetsi', 'Větší']], pf('pis'))}
-      <p class="maly" id="npz" role="status">Ukládá se samo v tomto prohlížeči.</p></section></div>
+      <p class="maly" id="npz" role="status">${U.rt ? 'Ukládá se samo, v prohlížeči i ve vašem <a href="#/ucet">účtu</a>.' : 'Ukládá se samo v tomto prohlížeči. Když se <a href="#/ucet">přihlásíte</a>, budete ho mít i v mobilu.'}</p></section></div>
     <div class="dva-sl spodek"><section><h2>Textbank</h2><p>Celé okruhy jsou i ve Wordu. Můžete si je stáhnout, vytisknout nebo si do nich dopisovat.</p><a class="tl dva" href="${DISK}" target="_blank" rel="noopener">Otevřít textbank na Disku</a></section>
     <section><h2>Něco nesedí nebo chybí?</h2><p>Napište mi, co opravit nebo přidat. Pomůže to všem, kdo se z toho učí.</p><a class="tl dva" href="#/napsat">Napsat mi</a></section></div></div>`);
   const kresli = () => {
@@ -94,7 +117,7 @@ function vUvod() {
     if ($('#cif')) { const [c, j] = cislice(); $('#cif').textContent = c; $('#jed').textContent = j; $('#slo').textContent = 'Do státnic ' + (c >= 2 && c <= 4 ? 'zbývají' : 'zbývá'); }
     const pul = new Date(); pul.setHours(24, 0, 0, 0); const z = Math.min(86400, Math.round((pul - Date.now()) / 1000)); $('#zbs').textContent = tis(z); $('#zbd').style.width = z / 864 + '%';
   }, dnesek = den();
-  kresli(); const t = setInterval(kresli, 1000); uklid = () => clearInterval(t);
+  kresli(); const t = setInterval(kresli, 1000); uklid = () => clearInterval(t); obnov = vUvod;
   $$('[name=jed]').forEach(i => i.onchange = () => { nastavPf('jed', i.value); $('.cifra').dataset.j = i.value; kresli(); });
   $('#datum').onchange = e => { if (e.target.value < den()) return; S.dt = e.target.value; uloz(); vUvod(); $('#datum').focus({ preventScroll: true }); };
   $$('[name=ok]').forEach(i => i.onchange = () => { const v = zvol('ok'); if (!v.length) { i.checked = true; $('#npz').textContent = 'Aspoň jeden okruh musí zůstat vybraný.'; return; } for (const k in S.nast) delete S.nast[k].ok; nastavPf('okr', v); const h = i.value; vUvod(); $(`[name=ok][value=${h}]`).focus({ preventScroll: true }); });
@@ -133,7 +156,7 @@ function vOtazky() {
     <div class="vysv" aria-hidden="true"><span><i class="cis" data-s="0"></i>neoznačeno</span><span><i class="cis" data-s="1"></i>neumím</span><span><i class="cis" data-s="2"></i>opakovat</span><span><i class="cis" data-s="3"></i>umím</span></div>
     ${mo.length < OK.length ? `<p class="maly">Vidíte jen okruhy, které máte zvolené v <a href="#/">nastavení</a>.</p>` : ''}
     <div class="okruhy" id="okruhy"></div></div>`, 'Otázky');
-  $('#fs').value = filtr.s; $('#zo').value = pf('zob'); seznamOkruhu(); let c;
+  $('#fs').value = filtr.s; $('#zo').value = pf('zob'); seznamOkruhu(); obnov = vOtazky; let c;
   $('#hl').oninput = e => { filtr.t = e.target.value; clearTimeout(c); c = setTimeout(() => $('#okruhy') && seznamOkruhu(), 120); };
   $('#fs').onchange = e => { filtr.s = e.target.value; seznamOkruhu(); };
   $('#zo').onchange = e => { nastavPf('zob', e.target.value); seznamOkruhu(); };
@@ -148,7 +171,7 @@ function vOtazka(ok, n) {
     <h1>${o.t}</h1><p class="zneni"><strong>Oficiální zadání.</strong> ${esc(o.to)}</p></div></div>
     <div class="obal cteni"><article class="text"><div class="box shrnuti"><p><strong>Shrnutí.</strong> ${o.shr}</p></div>
     <ol class="osnova" aria-label="Osnova odpovědi">${o.osn.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${o.html}
-    <div class="pozn"><h2>Můj vlastní příklad</h2><p><label for="pz">Komise se na příklad často zeptá. Napište si sem ten svůj: z práce, z brigády nebo z obchodu, kam chodíte.</label></p><textarea id="pz"></textarea><p class="maly" id="pzs">Ukládá se samo, jen ve vašem prohlížeči.</p></div>
+    <div class="pozn"><h2>Můj vlastní příklad</h2><p><label for="pz">Komise se na příklad často zeptá. Napište si sem ten svůj: z práce, z brigády nebo z obchodu, kam chodíte.</label></p><textarea id="pz" maxlength="5000"></textarea><p class="maly" id="pzs">${U.rt ? 'Ukládá se samo, v prohlížeči i ve vašem účtu.' : 'Ukládá se samo, jen ve vašem prohlížeči.'}</p></div>
     <div class="zdroje"><strong>Zdroje a odkazy</strong><ul>${o.zdr.map(z => `<li>${z}</li>`).join('')}</ul><p><a href="#/napsat/${o.id}">Nahlásit chybu v této otázce</a></p></div>
     <div class="dalsi">${pred ? `<a class="tl dva" href="${odkaz(pred)}">← ${pred.n}. otázka</a>` : '<span></span>'}${dal ? `<a class="tl dva" href="${odkaz(dal)}">${dal.n}. otázka →</a>` : ''}</div></article>
     <aside class="bok"><div><div class="stav" role="group" aria-label="Jak otázku umíte">${[1, 2, 3].map(v => `<button type="button" data-v="${v}">${STAV[v][0].toUpperCase() + STAV[v].slice(1)} <kbd>${v}</kbd></button>`).join('')}</div>
@@ -161,6 +184,7 @@ function vOtazka(ok, n) {
   $$('[data-k]').forEach(a => a.onclick = e => { e.preventDefault(); const c = document.getElementById(a.dataset.k); c.scrollIntoView(); c.tabIndex = -1; c.focus({ preventScroll: true }); });
   const pz = $('#pz'); pz.value = S.pz[o.id] || '';
   pz.oninput = () => { if (pz.value.trim()) S.pz[o.id] = pz.value; else delete S.pz[o.id]; uloz(); if (!uklada) $('#pzs').textContent = 'Prohlížeč ukládání nepovolil. Poznámka po zavření zmizí.'; };
+  obnov = () => { stavy(); const t = S.pz[o.id] || ''; if (pz.value.trim() !== t.trim()) { const zk = pz.value.length - pz.selectionEnd; pz.value = t; pz.selectionStart = pz.selectionEnd = Math.max(0, t.length - zk); } };
   $('#pam').onclick = () => zpameti(o);
   klavesy = e => { if ('123'.includes(e.key)) klik(+e.key); else if (e.key === 'ArrowLeft' && pred) location.hash = odkaz(pred); else if (e.key === 'ArrowRight' && dal) location.hash = odkaz(dal); };
 }
@@ -210,7 +234,7 @@ function karty(bal, zpet) {
       ${ot ? `<div class="trojka"><button class="tl dva" data-h="1" type="button">Nevím <small>znovu dnes</small></button><button class="tl dva" data-h="2" type="button">Napůl <small>zítra</small></button><button class="tl" data-h="3" type="button">Vím <small>za ${INTERVAL[Math.min(5, (S.k[k.id]?.b || 0) + 1)] || 1} ${sklon(INTERVAL[Math.min(5, (S.k[k.id]?.b || 0) + 1)], 'den', 'dny', 'dní')}</small></button></div><p class="maly" style="margin-top:14px"><a href="${odkaz(k.o)}">Přečíst celou otázku</a></p>` : `<button class="tl" id="oto" type="button" style="width:100%">Ukázat odpověď <kbd>mezerník</kbd></button>`}</div>`, 'Kartičky');
     const hod = h => {
       const b = S.k[k.id]?.b || 0, nb = h === 3 ? Math.min(5, b + 1) : h === 2 ? Math.max(1, b - 1) : 0;
-      S.k[k.id] = { b: nb, d: zaDni(h === 1 ? 0 : h === 2 ? 1 : INTERVAL[nb]) }; uloz();
+      S.k[k.id] = { b: nb, d: zaDni(h === 1 ? 0 : h === 2 ? 1 : INTERVAL[nb]) }; uceni(); uloz();
       if (!videt.has(k.id)) { vys[h]++; videt.add(k.id); } if (h === 1) bal.push(k); i++; ot = false; kresli();
     };
     const otoc = () => { ot = true; kresli(); $('[data-h="3"]').focus({ preventScroll: true }); };
@@ -246,7 +270,7 @@ function kviz(bal) {
     ukaz(`<div class="obal uzky" data-o="${q.o}"><div class="rada" style="justify-content:space-between;margin-bottom:12px"><span class="maly">${i + 1} z ${bal.length}</span><button class="tichy" id="kon" type="button">Ukončit</button></div><div class="postup"><i style="width:${i / bal.length * 100}%;background:var(--ct)"></i></div>
       <p class="maly" style="margin:22px 0 8px">${D.okruhy[q.o]}, ${q.n}. otázka</p><h1 style="font-size:clamp(23px,3.2vw,31px)" id="qq" tabindex="-1">${q.q}</h1><div class="moz">${por.map((x, j) => `<button type="button" data-x="${x}"><span>${'abcd'[j]})</span><span>${q.m[x]}</span></button>`).join('')}</div><div id="vysv" aria-live="polite"></div></div>`, 'Kvíz');
     const odp = b => {
-      if (hot || !b) return; hot = true; const x = +b.dataset.x, d = x === q.s; S.q[kid(q)] = d ? 1 : 0; uloz(); if (!d) zle.push(q);
+      if (hot || !b) return; hot = true; const x = +b.dataset.x, d = x === q.s; S.q[kid(q)] = d ? 1 : 0; uceni(); uloz(); if (!d) zle.push(q);
       $$('.moz button').forEach(c => { c.disabled = true; if (+c.dataset.x === q.s) c.classList.add('dobre'); else if (c === b) c.classList.add('zle'); });
       $('#vysv').innerHTML = `<div class="box poznamka"><p><strong>${d ? 'Správně.' : 'Chyba.'}</strong> ${q.v}</p><p class="maly"><a href="#/otazka/${q.o}/${q.n}">Přečíst v otázce ${q.n}</a></p></div><button class="tl" id="dal" type="button">${i + 1 < bal.length ? 'Další otázka' : 'Výsledek'}</button>`;
       $('#dal').onclick = () => { i++; kresli(); }; $('#dal').focus();
@@ -296,7 +320,7 @@ function faze(z, f) {
       <section class="cast"><h2>Jakou známku byste si dali?</h2><div class="rada">${[['1', 'A až B'], ['2', 'C až D'], ['3', 'E'], ['4', 'F']].map(([v, t]) => `<button class="tl dva" type="button" data-z="${v}">${t}</button>`).join('')}</div><p class="maly" style="margin-top:12px">Podle známky se otázka sama označí jako umím, opakovat, nebo neumím. <a href="${odkaz(o)}" target="_blank">Otevřít celou otázku vedle</a></p></section></div></div>`, kr[2]);
     $$('[data-z]').forEach(b => b.onclick = () => {
       const zn = +b.dataset.z, body = $$('.bod:checked').length; z.vys.push({ id: o.id, zn, b: body, c: o.osn.length });
-      S.s[o.id] = { v: zn === 1 ? 3 : zn === 4 ? 1 : 2, d: den() }; uloz(); z.i++; z.pozn = '';
+      S.s[o.id] = { v: zn === 1 ? 3 : zn === 4 ? 1 : 2, d: den() }; uceni(); uloz(); z.i++; z.pozn = '';
       if (z.i < z.los.length) faze(z, 0); else { S.z.unshift({ d: den(), v: z.vys }); S.z = S.z.slice(0, 50); uloz(); vysledek(z.vys); }
     });
   }
@@ -311,7 +335,7 @@ function vysledek(vys) {
 
 /* ---------- Progress ---------- */
 function vPokrok() {
-  const p = plan(), n = v => D.ot.filter(o => st(o.id) === v).length, kv = Object.values(S.q), dobre = kv.filter(x => x === 1).length;
+  const p = plan(), n = v => D.ot.filter(o => st(o.id) === v).length, kv = Object.values(S.q), dobre = kv.filter(x => x === 1).length, sr = streak();
   ukaz(`<div class="obal"><h1>${n(3) ? `Umíte ${n(3)} z 85 otázek` : 'Zatím nemáte označenou žádnou otázku jako umím'}</h1>
     ${uklada ? '' : '<p class="chyba">Prohlížeč ukládání nepovolil, nejspíš kvůli anonymnímu oknu. Progress po zavření zmizí.</p>'}
     <div class="prehled">${OK.map(k => { const v = D.ot.filter(o => o.o === k), u = v.filter(o => st(o.id) === 3).length; return `<div data-o="${k}"><div class="velke">${u} / ${v.length}</div><h3 style="margin-top:6px">${D.okruhy[k]}</h3><div class="mapa">${v.map(o => `<a href="${odkaz(o)}" title="${esc(o.t)}" aria-label="${o.n}. ${esc(o.t)}${STAV[st(o.id)] ? ', ' + STAV[st(o.id)] : ''}">${cislo(o)}</a>`).join('')}</div></div>`; }).join('')}</div>
@@ -320,26 +344,182 @@ function vPokrok() {
       ${p.dnes.length ? `<h3 style="margin:18px 0 6px">Na dnešek</h3><ul class="check">${p.dnes.map(o => `<li data-o="${o.o}"><a href="${odkaz(o)}" style="display:flex;gap:12px;padding:8px 0;align-items:center;text-decoration:none">${cislo(o)}<span>${o.t}</span></a></li>`).join('')}</ul>` : ''}</section>
     <section class="cast" style="margin-top:0"><h2>Zkoušky nanečisto</h2>${S.z.length ? S.z.slice(0, 5).map(z => `<h3 style="margin:14px 0 2px">${cz(String(z.d))}</h3><ul class="check">${(z.v || []).map(radekVys).join('')}</ul>`).join('') : '<p>Ještě jste žádnou nezkusili. <a href="#/zkouska">Začít první</a></p>'}
       ${kv.length ? `<p style="margin-top:18px">V kvízu máte naposledy správně ${dobre} z ${kv.length} zodpovězených otázek.</p>` : ''}</section></div>
-    <section class="cast"><h2>Přenést do jiného zařízení</h2><p style="max-width:65ch">Progress je uložený jen v tomto prohlížeči. Stáhněte si ho do souboru a na druhém zařízení ho nahrajte.</p><div class="rada"><button class="tl dva" id="exp" type="button">Stáhnout progress</button><button class="tl dva" id="impb" type="button">Nahrát progress</button><input type="file" id="imp" accept="application/json,.json" hidden><button class="tl dva" id="smaz" type="button">Smazat vše</button></div><p id="zpr" role="status" style="margin-top:12px"></p></section></div>`, 'Progress');
+    <section class="cast dva-sl"><div><h2>Streak</h2><div class="velke">${dnu(sr.n)}</div><p style="margin-top:12px">${sr.n && !sr.ma ? 'Dnes ještě chybí. ' : ''}${sr.nej > sr.n ? `Nejdelší jste měli ${dnu(sr.nej)}. ` : ''}Den se počítá, když označíte otázku, otočíte kartičku, odpovíte v kvízu nebo dokončíte zkoušku.</p></div><div><h3 style="margin-bottom:12px">Posledních 12 týdnů</h3>${kalendar()}</div></section>
+    <section class="cast"><h2>Přenést do jiného zařízení</h2><p style="max-width:65ch">${U.rt ? 'Progress máte i v <a href="#/ucet">účtu</a>, takže na druhém zařízení se stačí přihlásit. Soubor se hodí jako záloha.' : 'Progress je uložený jen v tomto prohlížeči. Nejjednodušší je <a href="#/ucet">přihlásit se</a> na obou zařízeních. Bez účtu si ho stáhněte do souboru a na druhém zařízení ho nahrajte.'}</p><div class="rada"><button class="tl dva" id="exp" type="button">Stáhnout progress</button><button class="tl dva" id="impb" type="button">Nahrát progress</button><input type="file" id="imp" accept="application/json,.json" hidden><button class="tl dva" id="smaz" type="button">Smazat vše</button></div><p id="zpr" role="status" style="margin-top:12px"></p></section></div>`, 'Progress');
+  obnov = vPokrok;
   $('#datum').onchange = e => { S.dt = e.target.value || TERMIN; uloz(); vPokrok(); $('#datum').focus({ preventScroll: true }); };
   $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' })); a.download = `szz-progress-${den()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); $('#zpr').textContent = 'Soubor je ve stažených.'; };
   $('#impb').onclick = () => $('#imp').click();
   $('#imp').onchange = async e => {
-    try { const x = JSON.parse(await e.target.files[0].text()); if (!x || typeof x.s !== 'object') throw 0; S = vycisti(x); uloz(); if (S.tema) document.documentElement.dataset.theme = S.tema; document.documentElement.dataset.pis = pf('pis'); tt(); vPokrok(); $('#zpr').textContent = 'Progress je nahraný.'; }
+    try { const x = JSON.parse(await e.target.files[0].text()); if (!x || typeof x.s !== 'object') throw 0; S = vycisti(x); uloz(); vzhled(); vPokrok(); $('#zpr').textContent = 'Progress je nahraný.'; }
     catch (_) { $('#zpr').textContent = 'Tenhle soubor nejde přečíst. Vyberte soubor szz-progress, který jste stáhli z této aplikace.'; }
   };
-  $('#smaz').onclick = () => { if ($('#smaz').dataset.j) { S = Object.assign(PRAZDNY(), { v: S.v, tema: S.tema, dt: S.dt }); uloz(); vPokrok(); $('#zpr').textContent = 'Progress je smazaný.'; } else { $('#smaz').dataset.j = 1; $('#smaz').textContent = 'Opravdu smazat vše?'; $('#zpr').textContent = 'Smažou se označené otázky, kartičky, vlastní příklady i výsledky. Vrátit to nejde.'; } };
+  $('#smaz').onclick = () => { if ($('#smaz').dataset.j) { S = Object.assign(PRAZDNY(), { v: S.v, tema: S.tema, dt: S.dt }); uloz(); vPokrok(); $('#zpr').textContent = 'Progress je smazaný.'; } else { $('#smaz').dataset.j = 1; $('#smaz').textContent = 'Opravdu smazat vše?'; $('#zpr').textContent = 'Smažou se označené otázky, kartičky, streak, vlastní příklady i výsledky' + (U.rt ? ', tady i v účtu' : '') + '. Vrátit to nejde.'; } };
 }
-function vycisti(x) {  // z nahraného souboru převezme jen známé hodnoty
+function vycisti(x) {  // z nahraného souboru nebo z účtu převezme jen známé hodnoty
   const c = PRAZDNY(), dat = d => /^\d{4}-\d\d-\d\d$/.test(d) ? d : '';
   for (const [k, v] of Object.entries(x.s || {})) if (OT[k] && [1, 2, 3].includes(v?.v)) c.s[k] = { v: v.v, d: dat(v.d) || den() };
   for (const [k, v] of Object.entries(x.k || {})) if (/^\w+-\d+(k\d+|p:.+)$/.test(k) && OT[k.split(/[kp](?=\d|:)/)[0]] && dat(v?.d)) c.k[k] = { b: Math.min(5, Math.max(0, v.b | 0)), d: v.d };
   for (const [k, v] of Object.entries(x.q || {})) if (v === 0 || v === 1) c.q[k] = v;
-  for (const [k, v] of Object.entries(x.pz || {})) if (OT[k] && typeof v === 'string') c.pz[k] = v;
+  for (const [k, v] of Object.entries(x.pz || {})) if (OT[k] && typeof v === 'string' && v.trim()) c.pz[k] = v.slice(0, 12000);
+  for (const k of Object.keys(dnyUceni(x)).filter(dat).sort().slice(-800)) c.a[k] = 1;
   c.z = (Array.isArray(x.z) ? x.z : []).filter(z => dat(z?.d) && Array.isArray(z.v)).map(z => ({ d: z.d, v: z.v.filter(v => OT[v?.id]).map(v => ({ id: v.id, zn: v.zn | 0, b: v.b | 0, c: v.c | 0 })) })).slice(0, 50);
   c.dt = dat(x.dt) || TERMIN; for (const k in VOLBY) if (VOLBY[k].includes(x.v?.[k])) c.v[k] = x.v[k];
   if (Array.isArray(x.v?.okr)) c.v.okr = OK.filter(k => x.v.okr.includes(k));
+  for (const k of ['k', 'q', 'z']) { const v = x.nast?.[k], t = c.nast[k] = {}; if (!v || typeof v !== 'object') { delete c.nast[k]; continue; } if (Array.isArray(v.ok)) t.ok = OK.filter(o => v.ok.includes(o)); for (const h of ['typ', 'jen']) if (/^[a-z]{1,10}$/.test(v[h])) t[h] = v[h]; for (const h of ['poc', 'prip', 'mluv']) if (v[h] > 0) t[h] = Math.min(60, v[h] | 0); }
   if (['light', 'dark'].includes(x.tema)) c.tema = x.tema; return c;
+}
+
+/* ---------- účet a synchronizace (Supabase, klíč je určený pro veřejnou stránku, data chrání pravidla v databázi) ---------- */
+const SB = { url: 'https://dbjyekiqkozpnbzfnvtv.supabase.co', klic: 'sb_publishable_H5pGHDbG56KGBS2gIjT5Eg_RUD1cN71' };
+/* U: uid, email, at + exp + rt = přihlášení, b = stav při poslední synchronizaci, cas = kdy proběhla */
+const UK = 'szz2027-ucet', nactiU = () => { try { return JSON.parse(localStorage.getItem(UK)) || {}; } catch (e) { return {}; } };
+const zapisU = () => localStorage.setItem(UK, JSON.stringify(U));
+var U = nactiU(), stavU = '', casovac = 0;
+const zamek = f => navigator.locks ? navigator.locks.request('szz2027', f) : f();
+const naWebu = /^https?:$/.test(location.protocol) && !!window.crypto?.subtle;
+
+async function sb(cesta, { m = 'POST', telo, at, pref } = {}) {
+  const r = await fetch(SB.url + cesta, { method: m, headers: { apikey: SB.klic, 'Content-Type': 'application/json', ...(at && { Authorization: 'Bearer ' + at }), ...(pref && { Prefer: pref }) }, body: telo && JSON.stringify(telo), signal: AbortSignal.timeout?.(20000) });
+  const j = await r.json().catch(() => null); if (!r.ok) throw Object.assign(new Error('sb'), { kod: r.status }); return j;
+}
+const relace = t => Object.assign(U, { uid: t.user.id, email: t.user.email || '', at: t.access_token, rt: t.refresh_token, exp: Date.now() / 1000 + t.expires_in });
+const odhlas = () => { for (const k of ['at', 'rt', 'exp', 'email']) delete U[k]; };
+async function token() {
+  if (U.exp - 60 > Date.now() / 1000) return U.at;
+  try { relace(await sb('/auth/v1/token?grant_type=refresh_token', { telo: { refresh_token: U.rt } })); }
+  catch (e) { if (e.kod >= 400 && e.kod < 500 && e.kod !== 429) { odhlas(); zapisU(); e.konec = true; } throw e; }
+  zapisU(); return U.at;
+}
+
+/* Trojcestné sloučení: b = minulá synchronizace, l = tento prohlížeč, r = účet. Kdo hodnotu od minula změnil, ten platí. */
+const kanon = x => JSON.stringify(x, (k, v) => v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort((a, b) => a[0] < b[0] ? -1 : 1)) : v);
+function slouc(b, l, r) {
+  const prvni = !b, v = PRAZDNY(); b ||= PRAZDNY();
+  const jedna = (b, l, r, spor) => { const [B, L, R] = [b, l, r].map(kanon); return L === B || L === R ? r : R === B ? l : l === undefined ? r : r === undefined ? l : spor(l, r); };
+  const novejsi = (l, r) => prvni ? r : l;
+  const spory = {
+    s: (l, r) => r.d > l.d ? r : l, k: (l, r) => r.b < l.b ? r : l, q: Math.min, a: () => 1, v: novejsi, nast: novejsi,
+    pz: (l, r) => l.includes(r) ? l : r.includes(l) ? r : r + '\n\n' + l
+  };
+  for (const c in spory) for (const i of new Set([...Object.keys(l[c]), ...Object.keys(r[c])])) { const x = jedna(b[c][i], l[c][i], r[c][i], spory[c]); if (x !== undefined) v[c][i] = x; }
+  v.dt = jedna(b.dt, l.dt, r.dt, novejsi); const t = jedna(b.tema, l.tema, r.tema, novejsi); if (t) v.tema = t;
+  const [B, L, R] = [b.z, l.z, r.z].map(z => new Map(z.map(x => [kanon(x), x])));
+  v.z = [...new Map([...L, ...R])].filter(([i]) => L.has(i) && R.has(i) || !B.has(i)).map(x => x[1]).sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0).slice(0, 50);
+  return v;
+}
+function prevezmi(n) {  // nový stav do aplikace a do prohlížeče; překreslí se jen to, co se dá bez vyrušení
+  if (kanon(n) === kanon(vycisti(S))) return;
+  S = n; zapis(); vzhled(); prekresli();
+}
+function prekresli() { if (!obnov || /INPUT|SELECT/.test(document.activeElement?.tagName) && main.contains(document.activeElement)) return; const y = scrollY; obnov(); scrollTo(0, y); }
+
+async function sync() {  // volat jen uvnitř zámku
+  U = nactiU(); if (!U.rt) return; try { S = nactiS(); } catch (e) { /* jede se z paměti */ }
+  for (let i = 0; i < 4; i++) {
+    const at = await token(), kde = '/rest/v1/progress?user_id=eq.' + U.uid, [v] = await sb(kde + '&select=data,verze', { m: 'GET', at });
+    const r = v ? vycisti(v.data) : PRAZDNY(), n = slouc(v ? U.b : null, vycisti(S), r);
+    prevezmi(n); U.b = r;
+    if (!v || kanon(n) !== kanon(r)) {
+      let ok; try { ok = v ? await sb(`${kde}&verze=eq.${v.verze}&select=verze`, { m: 'PATCH', telo: { data: n }, at, pref: 'return=representation' }) : await sb('/rest/v1/progress?select=verze', { telo: { data: n }, at, pref: 'return=representation' }); }
+      catch (e) { if (e.kod !== 409) throw e; }
+      if (!ok?.length) { zapisU(); continue; }  // mezitím zapsalo jiné zařízení, načte se znovu
+      U.b = n;
+    }
+    U.cas = Date.now(); zapisU(); return;
+  }
+  throw new Error('spor');
+}
+async function synchronizuj() {
+  clearTimeout(casovac); casovac = 0; if (!U.rt) return true;
+  if (!navigator.onLine) { ukazStav('offline'); return false; }
+  ukazStav('bezi');
+  try { await zamek(sync); ukazStav(''); return true; }
+  catch (e) { ukazStav(e.konec ? 'odhlaseno' : 'chyba'); if (U.rt) casovac = setTimeout(synchronizuj, 6e4); return false; }
+}
+function naplanuj() { if (U.rt) { clearTimeout(casovac); casovac = setTimeout(synchronizuj, 3000); } }
+function ukazStav(s) {
+  stavU = s; if (s === 'odhlaseno' && $('#ucet')) return vUcet(); const e = $('#ust'); if (!e) return;
+  e.textContent = s === 'bezi' ? 'Ukládám…' : s === 'offline' ? 'Jste bez internetu. Změny jsou v prohlížeči a do účtu se uloží, až se připojíte.' : s === 'chyba' ? 'Účet teď neodpovídá. Změny jsou v prohlížeči, zkusím to znovu.' : U.cas ? `Uloženo ${den(new Date(U.cas)) === den() ? 'dnes' : cz(den(new Date(U.cas)))} v ${new Date(U.cas).toLocaleTimeString('cs', { hour: 'numeric', minute: '2-digit' })}.` : '';
+}
+addEventListener('online', synchronizuj);
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') { if (casovac) synchronizuj(); return; }
+  try { S = nactiS(); U = nactiU(); } catch (e) { return; } if (Date.now() - (U.cas || 0) > 6e4) synchronizuj();
+});
+addEventListener('storage', e => {  // změna v jiné kartě téhož prohlížeče
+  if (e.key === KLIC && e.newValue) { try { S = nactiS(); } catch (x) { return; } vzhled(); prekresli(); }
+  if (e.key === UK) { const byl = !!U.rt; U = nactiU(); if (byl !== !!U.rt && $('#ucet')) vUcet(); else ukazStav(''); }
+});
+
+/* Přihlášení přes Google (PKCE): do adresy se vrátí jednorázový kód, který jde vyměnit jen s tajemstvím z téhle karty. */
+const PK = 'szz2027-pkce', b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+async function prihlas() {
+  const v = b64(crypto.getRandomValues(new Uint8Array(48))), c = b64(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(v)));
+  sessionStorage.setItem(PK, v);
+  location.href = `${SB.url}/auth/v1/authorize?provider=google&prompt=select_account&code_challenge_method=s256&code_challenge=${c}&redirect_to=${encodeURIComponent(location.origin + location.pathname)}`;
+}
+let zpravaU = '';
+function navrat() {
+  const q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.replace(/^#(?!\/)/, '')), kod = q.get('code'), chyba = q.get('error') || h.get('error'); if (!kod && !chyba) return;
+  let v = null; try { v = sessionStorage.getItem(PK); sessionStorage.removeItem(PK); } catch (e) { /* bez tajemství se nepřihlásí */ }
+  history.replaceState(null, '', location.pathname + '#/ucet');
+  if (!kod || !v) { zpravaU = chyba === 'access_denied' ? 'Přihlášení jste zrušili.' : 'Přihlášení se nepovedlo. Zkuste to prosím znovu.'; return; }
+  zpravaU = 'Přihlašuji…';
+  zamek(async () => {
+    const t = await sb('/auth/v1/token?grant_type=pkce', { telo: { auth_code: kod, code_verifier: v } }); U = nactiU();
+    if (U.uid && U.uid !== t.user.id) {  // v prohlížeči je progress jiného účtu: odloží se stranou a vrátí se s jeho přihlášením
+      localStorage.setItem(`${UK}-${U.uid}`, JSON.stringify({ s: S, b: U.b })); const o = JSON.parse(localStorage.getItem(`${UK}-${t.user.id}`) || '{}');
+      S = Object.assign(PRAZDNY(), o.s || { tema: S.tema }); zapis(); U = { b: o.b }; localStorage.removeItem(`${UK}-${t.user.id}`);
+    }
+    relace(t); zapisU();
+  }).then(() => { zpravaU = ''; if ($('#ucet')) vUcet(); vzhled(); return synchronizuj(); }, () => { zpravaU = 'Přihlášení se nepovedlo. Zkuste to prosím znovu.'; if ($('#ucet')) vUcet(); });
+}
+const G = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.5 5.5 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/></svg>';
+function vUcet() {
+  const po = (id, f) => { const e = $(id); if (e) e.onclick = f; }, zprava = t => { zpravaU = ''; $('#uzp').textContent = t; };
+  if (!U.rt) {
+    ukaz(`<div class="obal uzky ucet" id="ucet"><h1>Účet</h1><p style="margin:12px 0 22px">Bez přihlášení funguje všechno, jen progress zůstane v tomto prohlížeči. Když se přihlásíte, uloží se i do účtu a najdete ho v mobilu i v počítači. To, co už tu máte, se k účtu přidá.</p>
+      ${naWebu ? `<button class="tl dva" id="goo" type="button">${G} Přihlásit se přes Google</button>` : '<p class="prazdno">Přihlášení funguje jen na <a href="https://86400.cz/#/ucet">86400.cz</a>. Tady máte aplikaci otevřenou ze souboru.</p>'}<p id="uzp" role="alert">${esc(zpravaU || (stavU === 'odhlaseno' ? 'Přihlášení vypršelo. Progress v prohlížeči zůstal, přihlaste se prosím znovu.' : ''))}</p>
+      <p class="maly">Heslo ke Googlu se sem nedostane. Uložím e-mail, jméno a adresu fotky, které předá Google, a to, co v aplikaci děláte. Podrobnosti jsou v části <a href="#/soukromi">Co se o vás ukládá</a>.</p></div>`, 'Účet');
+    if (zpravaU !== 'Přihlašuji…') zpravaU = ''; else $('#goo').disabled = true;
+    po('#goo', async () => {
+      const b = $('#goo'); b.disabled = true; zprava('');
+      try { const n = await sb('/auth/v1/settings', { m: 'GET' }); if (!n.external?.google) throw 0; await prihlas(); }
+      catch (e) { b.disabled = false; zprava(e === 0 ? 'Přihlášení zatím není zapnuté.' : 'Přihlášení teď neodpovídá. Zkuste to později, progress v prohlížeči zůstává.'); }
+    });
+    return;
+  }
+  ukaz(`<div class="obal uzky ucet" id="ucet"><h1>Účet</h1><p style="margin:12px 0 4px">Jste přihlášeni jako <strong>${esc(U.email)}</strong>.</p><p class="maly" id="ust" role="status"></p>
+    <div class="rada" style="margin-top:20px"><button class="tl dva" id="ted" type="button">Uložit hned</button><button class="tl dva" id="odh" type="button">Odhlásit se</button></div><p id="uzp" role="alert"></p>
+    <h2>Půjčený nebo školní počítač</h2><p>Po obyčejném odhlášení progress v prohlížeči zůstane. Pokud počítač používá i někdo jiný, odhlaste se takhle. V účtu o nic nepřijdete.</p><button class="tl dva" id="ods" type="button">Odhlásit a vymazat z tohoto prohlížeče</button>
+    <h2>Smazat účet</h2><p>Smaže se váš e-mail i všechno, co máte v účtu uložené. Progress v tomto prohlížeči zůstane.</p><button class="tl dva" id="usm" type="button">Smazat účet</button>
+    <p class="maly" style="margin-top:36px"><a href="#/soukromi">Co se o vás ukládá</a></p></div>`, 'Účet');
+  ukazStav(stavU);
+  const konec = async () => { try { await sb('/auth/v1/logout?scope=local', { at: U.at }); } catch (e) { /* relace vyprší sama */ } };
+  const smazU = () => { U = {}; zapisU(); stavU = ''; };
+  po('#ted', synchronizuj);
+  po('#odh', async () => { await synchronizuj(); await zamek(async () => { U = nactiU(); await konec(); odhlas(); zapisU(); }); stavU = ''; vUcet(); $('#goo')?.focus(); });
+  po('#ods', async () => {
+    if (!await synchronizuj()) { if ($('#uzp') && U.rt) zprava('Poslední změny se nepodařilo uložit do účtu, proto jsem nic nesmazal. Zkuste to, až budete online.'); return; }
+    await zamek(async () => { await konec(); S = PRAZDNY(); zapis(); smazU(); }); document.documentElement.dataset.theme = 'dark'; vzhled(); vUcet(); zprava('Hotovo. V tomto prohlížeči už po vás nic není.');
+  });
+  po('#usm', async () => {
+    const b = $('#usm'); if (!b.dataset.j) { b.dataset.j = 1; b.textContent = 'Opravdu smazat účet?'; return; }
+    b.disabled = true;
+    try { await zamek(async () => { U = nactiU(); await sb('/rest/v1/rpc/smaz_ucet', { at: await token() }); smazU(); }); vUcet(); zprava('Účet je smazaný. Progress v tomto prohlížeči zůstal.'); }
+    catch (e) { if (!$('#usm')) return vUcet(); b.disabled = false; zprava('Účet se nepodařilo smazat. Zkuste to prosím znovu, nebo mi napište.'); }
+  });
+}
+function vSoukromi() {
+  ukaz(`<div class="obal uzky ucet"><h1>Co se o vás ukládá</h1>
+    <p style="margin-top:14px">Dokud se nepřihlásíte, neukládám o vás nic. Progress, nastavení i poznámky jsou jen ve vašem prohlížeči a já je nevidím. Aplikace nemá reklamy ani měření návštěvnosti.</p>
+    <h2>Když se přihlásíte</h2><p>Do databáze se uloží:</p><ul><li>e-mail, jméno a adresa profilové fotky, které předá Google,</li><li>označené otázky, výsledky kartiček, kvízů a zkoušek, dny, kdy jste se učili,</li><li>nastavení, termín zkoušky a vlastní příklady, které si k otázkám napíšete.</li></ul>
+    <p>Používá se to jen k tomu, abyste měli stejný progress na všech zařízeních. Právním základem je poskytnutí služby, o kterou si přihlášením řeknete. Do vlastních příkladů nepište nic důvěrného o svém zaměstnavateli ani o jiných lidech.</p>
+    <h2>Kde data jsou a kdo je vidí</h2><p>Databázi provozuje firma Supabase na serverech ve Frankfurtu. Ostatní uživatelé se k vašim údajům nedostanou. Já se k nim jako správce technicky dostat můžu, ale otevřu je, jen když budete chtít s něčím pomoct nebo když bude potřeba opravit chybu. Nikomu je neprodávám ani nepředávám.</p>
+    <p>Supabase a GitHub, kde web běží, si vedou technické záznamy o přístupech včetně IP adresy. Zprávy z formuláře doručuje služba Web3Forms.</p>
+    <h2>Jak dlouho a jak je smazat</h2><p>Údaje zůstanou uložené, dokud si účet nesmažete. Jde to jedním tlačítkem v části <a href="#/ucet">Účet</a> a smaže se všechno najednou. Kopii svých dat si stáhnete v části <a href="#/progress">Progress</a>.</p>
+    <h2>Kdo za to odpovídá</h2><p>Správcem údajů je autor této aplikace Thuc Tuan Nguyen, na GitHubu <a href="https://github.com/nthuctuan" target="_blank" rel="noopener">nthuctuan</a>. S čímkoli kolem svých údajů, třeba když je chcete opravit, mi <a href="#/napsat">napište</a>. Pokud byste měli pocit, že s nimi zacházím špatně, můžete si stěžovat u <a href="https://uoou.gov.cz/" target="_blank" rel="noopener">Úřadu pro ochranu osobních údajů</a>.</p></div>`, 'Co se o vás ukládá');
 }
 
 /* ---------- Napsat autorovi (Web3Forms, klíč je určený pro veřejnou stránku) ---------- */
@@ -384,8 +564,8 @@ let prvni = true;
 function jdi() {
   if (location.hash === '#obsah') { main.focus(); return; }
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
-  ({ '': vUvod, otazky: vOtazky, otazka: vOtazka, karticky: vKarticky, kviz: vKviz, zkouska: vZkouska, progress: vPokrok, pokrok: vPokrok, napsat: vNapsat }[r] || vNic)(a, b);
-  $$('.lista [data-r]').forEach(l => l.dataset.r === ({ otazka: 'otazky', pokrok: 'progress' }[r] ?? r) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
+  ({ '': vUvod, otazky: vOtazky, otazka: vOtazka, karticky: vKarticky, kviz: vKviz, zkouska: vZkouska, progress: vPokrok, pokrok: vPokrok, napsat: vNapsat, ucet: vUcet, soukromi: vSoukromi }[r] || vNic)(a, b);
+  $$('.lista [data-r]').forEach(l => l.dataset.r === ({ otazka: 'otazky', pokrok: 'progress', soukromi: 'ucet' }[r] ?? r) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
   if (!prvni) { window.scrollTo(0, 0); if (!main.contains(document.activeElement)) main.focus({ preventScroll: true }); } prvni = false;
 }
 addEventListener('hashchange', jdi);
@@ -393,5 +573,6 @@ addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || /IN
 const tmavy = () => document.documentElement.dataset.theme !== 'light';
 function tt() { const t = tmavy() ? 'Zapnout světlý režim' : 'Zapnout tmavý režim'; $('#tema').setAttribute('aria-label', t); $('#tema').title = t; }
 $('#tema').onclick = () => { S.tema = document.documentElement.dataset.theme = tmavy() ? 'light' : 'dark'; uloz(); tt(); }; tt();
-jdi();
+function vzhled() { if (S.tema) document.documentElement.dataset.theme = S.tema; document.documentElement.dataset.pis = pf('pis'); tt(); }
+navrat(); jdi(); synchronizuj();
 }
