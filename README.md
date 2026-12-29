@@ -34,7 +34,11 @@ Učit se text nazpaměť nemá smysl. Komise se zeptá na příklad a ten je lep
 
 ## Aplikace bez internetu
 
-Stáhněte celý repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a otevřete soubor `index.html` v prohlížeči. Progress i nastavení se ukládají jen ve vašem prohlížeči a nikam se neposílají. Když měníte zařízení, stáhněte si je v části *Progress* a na druhém je nahrajte. Internet potřebuje jen formulář pro zprávy.
+Stáhněte celý repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a otevřete soubor `index.html` v prohlížeči. Progress i nastavení se ukládají ve vašem prohlížeči. Internet potřebuje jen přihlášení a formulář pro zprávy.
+
+## Účet
+
+Přihlašovat se nemusíte. Když se ale na https://86400.cz/ přihlásíte přes Google, uloží se progress, nastavení i streak také do účtu a najdete je v mobilu i v počítači. Účet se dá kdykoli jedním tlačítkem smazat. Co přesně se ukládá, je popsané [v aplikaci](https://86400.cz/#/soukromi). Bez účtu si progress stáhněte v části *Progress* a na druhém zařízení ho nahrajte.
 
 ## Co je dobré vědět
 
