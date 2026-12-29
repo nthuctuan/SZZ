@@ -112,7 +112,7 @@ function vUvod() {
       <p class="maly" id="npz" role="status">${U.rt ? 'Ukládá se samo, v prohlížeči i ve vašem <a href="#/ucet">účtu</a>.' : 'Ukládá se samo v tomto prohlížeči. Když se <a href="#/ucet">přihlásíte</a>, budete ho mít i v mobilu.'}</p></section></div>
     <div class="dva-sl spodek"><section><h2>Textbank</h2><p>Celé okruhy jsou i ve Wordu. Můžete si je stáhnout, vytisknout nebo si do nich dopisovat.</p><a class="tl dva" href="${DISK}" target="_blank" rel="noopener">Otevřít textbank na Disku</a></section>
     <section><h2>Něco nesedí nebo chybí?</h2><p>Napište mi, co opravit nebo přidat. Pomůže to všem, kdo se z toho učí.</p><a class="tl dva" href="#/napsat">Napsat mi</a></section></div>
-    <section class="oapl"><h2>Co je SZZ 2027</h2><p>SZZ 2027 je bezplatná aplikace pro studenty, kteří se připravují na státnice z podnikání a managementu. Najdete v ní 85 zpracovaných otázek, kartičky, kvíz a zkoušku nanečisto.</p><p>Přihlášení přes Google je nepovinné. Slouží jen k tomu, aby se váš progress uložil a našli jste ho i na jiném zařízení. Co přesně se ukládá, popisuje <a href="soukromi.html">Ochrana soukromí</a>.</p></section></div>`);
+    <section class="oapl"><h2>Co je SZZ 2027</h2><p>SZZ 2027 je bezplatná aplikace pro studenty, kteří se připravují na státnice z podnikání a managementu. Najdete v ní 85 zpracovaných otázek, kartičky, kvíz a zkoušku nanečisto.</p><p>Přihlásit se můžete přes Google nebo e-mailem, ale nemusíte. Účet slouží jen k tomu, aby se váš progress uložil a našli jste ho i na jiném zařízení. Co přesně se ukládá, popisuje <a href="soukromi.html">Ochrana soukromí</a>.</p></section></div>`);
   const kresli = () => {
     if (den() !== dnesek) return vUvod();
     if ($('#cif')) { const [c, j] = cislice(); $('#cif').textContent = c; $('#jed').textContent = j; $('#slo').textContent = 'Do státnic ' + (c >= 2 && c <= 4 ? 'zbývají' : 'zbývá'); }
@@ -382,10 +382,10 @@ const naWebu = /^https?:$/.test(location.protocol) && !!window.crypto?.subtle;
 
 async function sb(cesta, { m = 'POST', telo, at, pref } = {}) {
   const r = await fetch(SB.url + cesta, { method: m, headers: { apikey: SB.klic, 'Content-Type': 'application/json', ...(at && { Authorization: 'Bearer ' + at }), ...(pref && { Prefer: pref }) }, body: telo && JSON.stringify(telo), signal: AbortSignal.timeout?.(20000) });
-  const j = await r.json().catch(() => null); if (!r.ok) throw Object.assign(new Error('sb'), { kod: r.status }); return j;
+  const j = await r.json().catch(() => null); if (!r.ok) throw Object.assign(new Error('sb'), { kod: r.status, duvod: j?.error_code || (typeof j?.code === 'string' ? j.code : '') }); return j;
 }
-const relace = t => Object.assign(U, { uid: t.user.id, email: t.user.email || '', at: t.access_token, rt: t.refresh_token, exp: Date.now() / 1000 + t.expires_in });
-const odhlas = () => { for (const k of ['at', 'rt', 'exp', 'email']) delete U[k]; };
+const relace = t => Object.assign(U, { uid: t.user.id, email: t.user.email || '', prez: String(t.user.user_metadata?.prezdivka || '').slice(0, 30), at: t.access_token, rt: t.refresh_token, exp: Date.now() / 1000 + t.expires_in });
+const odhlas = () => { for (const k of ['at', 'rt', 'exp', 'email', 'prez']) delete U[k]; };
 async function token() {
   if (U.exp - 60 > Date.now() / 1000) return U.at;
   try { relace(await sb('/auth/v1/token?grant_type=refresh_token', { telo: { refresh_token: U.rt } })); }
@@ -463,6 +463,14 @@ async function prihlas() {
   location.href = 'https://accounts.google.com/o/oauth2/v2/auth?' + q;
 }
 let zpravaU = '';
+function prijmi(r) {
+  U = nactiU();
+  if (U.uid && U.uid !== r.user.id) {  // v prohlížeči je progress jiného účtu: odloží se stranou a vrátí se s jeho přihlášením
+    localStorage.setItem(`${UK}-${U.uid}`, JSON.stringify({ s: S, b: U.b })); const o = JSON.parse(localStorage.getItem(`${UK}-${r.user.id}`) || '{}');
+    S = Object.assign(PRAZDNY(), o.s || { tema: S.tema }); zapis(); U = { b: o.b }; localStorage.removeItem(`${UK}-${r.user.id}`);
+  }
+  relace(r); zapisU();
+}
 function navrat() {
   if (!location.hash || location.hash.startsWith('#/')) return;
   const h = new URLSearchParams(location.hash.slice(1)), doklad = h.get('id_token'), chyba = h.get('error'); if (!doklad && !chyba) return;
@@ -471,21 +479,63 @@ function navrat() {
   if (!doklad || !t || t.state !== h.get('state')) { zpravaU = chyba === 'access_denied' ? 'Přihlášení jste zrušili.' : 'Přihlášení se nepovedlo. Zkuste to prosím znovu.'; return; }
   zpravaU = 'Přihlašuji…';
   zamek(async () => {
-    const r = await sb('/auth/v1/token?grant_type=id_token', { telo: { provider: 'google', id_token: doklad, nonce: t.nonce } }); U = nactiU();
-    if (U.uid && U.uid !== r.user.id) {  // v prohlížeči je progress jiného účtu: odloží se stranou a vrátí se s jeho přihlášením
-      localStorage.setItem(`${UK}-${U.uid}`, JSON.stringify({ s: S, b: U.b })); const o = JSON.parse(localStorage.getItem(`${UK}-${r.user.id}`) || '{}');
-      S = Object.assign(PRAZDNY(), o.s || { tema: S.tema }); zapis(); U = { b: o.b }; localStorage.removeItem(`${UK}-${r.user.id}`);
-    }
-    relace(r); zapisU();
+    prijmi(await sb('/auth/v1/token?grant_type=id_token', { telo: { provider: 'google', id_token: doklad, nonce: t.nonce } }));
   }).then(() => { zpravaU = ''; if ($('#ucet')) vUcet(); vzhled(); return synchronizuj(); }, () => { zpravaU = 'Přihlášení se nepovedlo. Zkuste to prosím znovu.'; if ($('#ucet')) vUcet(); });
 }
 const G = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.5 5.5 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/></svg>';
+/* Účet na e-mail a heslo. Krok: prihlaseni, registrace, kod (potvrzení e-mailu), zapomenute, obnova (kód a nové heslo). */
+let krok = 'prihlaseni', udaj = { email: '', prez: '' }, obnovena = null;
+const CHYBY = { invalid_credentials: 'E-mail nebo heslo nesedí.', otp_expired: 'Kód nesedí, nebo už vypršel. Nechte si poslat nový.', weak_password: 'Heslo je moc jednoduché. Zkuste delší.', same_password: 'Nové heslo musí být jiné než to staré.', user_already_exists: 'S tímhle e-mailem už účet existuje. Přihlaste se.', over_email_send_rate_limit: 'Další e-mail teď poslat nejde. Zkuste to prosím za chvíli.', over_request_rate_limit: 'Zkoušíte to moc často. Počkejte prosím pár minut.', email_address_invalid: 'Zkontrolujte prosím e-mail.', validation_failed: 'Zkontrolujte prosím, co jste vyplnili.', email_provider_disabled: 'Přihlášení e-mailem zatím není zapnuté.', signup_disabled: 'Registrace zatím není zapnutá.', email_address_not_authorized: 'Na tuhle adresu e-mail poslat nejde.' };
+CHYBY.email_exists = CHYBY.user_already_exists;
+const chybaU = e => CHYBY[e?.duvod] || (e?.kod === 429 ? CHYBY.over_request_rate_limit : 'Přihlášení teď neodpovídá. Zkuste to později, progress v prohlížeči zůstává.');
+function formU() {
+  const pole = (id, popis, vlastnosti, pozn) => `<label class="pole" for="${id}">${popis}${pozn ? `<small id="${id}p">${pozn}</small>` : ''}<input id="${id}" required ${vlastnosti}${pozn ? ` aria-describedby="${id}p"` : ''}></label>`;
+  const mail = pole('ue', 'E-mail', `type="email" maxlength="200" autocomplete="username" value="${esc(udaj.email)}"`), nove = popis => pole('uh', popis, 'type="password" minlength="8" maxlength="72" autocomplete="new-password"', 'Aspoň 8 znaků.');
+  const kod = pole('uk', 'Kód z e-mailu', 'type="text" inputmode="numeric" pattern="\\s*(\\d\\s*){6,10}" maxlength="20" autocomplete="one-time-code" title="Kód má jen číslice"');
+  const F = {
+    prihlaseni: ['Přihlásit se e-mailem', '', mail + pole('uh', 'Heslo', 'type="password" maxlength="72" autocomplete="current-password"'), 'Přihlásit se', [['registrace', 'Zaregistrovat se'], ['zapomenute', 'Zapomenuté heslo']]],
+    registrace: ['Zaregistrovat se e-mailem', 'Na e-mail vám pak přijde kód, kterým účet potvrdíte.', pole('up', 'Přezdívka', `type="text" maxlength="30" autocomplete="nickname" value="${esc(udaj.prez)}"`, 'Jméno ani příjmení psát nemusíte. Přezdívku ostatní uživatelé neuvidí.') + mail + nove('Heslo'), 'Vytvořit účet', [['prihlaseni', 'Účet už mám']]],
+    kod: ['Potvrďte e-mail', `Na ${esc(udaj.email)} jsem poslal kód. Když nepřijde do pár minut, podívejte se i do spamu. Pokud už s tímhle e-mailem účet máte, kód nedostanete a stačí se přihlásit.`, kod, 'Potvrdit', [['znovu', 'Poslat kód znovu'], ['prihlaseni', 'Přihlásit se']]],
+    zapomenute: ['Zapomenuté heslo', 'Pošlu vám na e-mail kód a s ním si nastavíte nové. Funguje to i pro účet, do kterého jste zatím chodili přes Google.', mail, 'Poslat kód', [['prihlaseni', 'Zpět na přihlášení']]],
+    obnova: ['Nové heslo', `Pokud k adrese ${esc(udaj.email)} účet existuje, přijde na ni kód. Podívejte se i do spamu.`, (obnovena ? '' : kod) + nove('Nové heslo'), 'Uložit heslo', [...(obnovena ? [] : [['znovu', 'Poslat kód znovu']]), ['prihlaseni', U.rt ? 'Zrušit' : 'Zpět na přihlášení']]],
+  }[krok];
+  return `<form id="uf"><h2 id="ufn" tabindex="-1">${F[0]}</h2>${F[1] ? `<p>${F[1]}</p>` : ''}${F[2]}<div class="rada"><button class="tl" type="submit">${F[3]}</button>${F[4].map(([k, t]) => `<button class="tl dva" type="button" data-krok="${k}">${t}</button>`).join('')}</div><p id="ufz" class="hlaska" role="alert"></p></form>`;
+}
+function zapojForm() {
+  const f = $('#uf'); if (!f) return; const rekni = t => { const e = $('#ufz'); if (e) e.textContent = t; };
+  const cti = () => { if ($('#ue')) udaj.email = $('#ue').value.trim(); if ($('#up')) udaj.prez = $('#up').value.trim(); };
+  const jdiNa = k => { krok = k; if (k === 'prihlaseni') obnovena = null; if ($('#ucet')) { vUcet(); ($('#uf input') && k !== 'kod' ? $('#uf input') : $('#ufn') || $('#nhe'))?.focus(); } };
+  const posli = k => k === 'obnova' ? sb('/auth/v1/recover', { telo: { email: udaj.email } }) : sb('/auth/v1/resend', { telo: { type: 'signup', email: udaj.email } });
+  f.oninput = cti;
+  $$('[data-krok]', f).forEach(b => b.onclick = async () => {
+    cti(); if (b.dataset.krok !== 'znovu') return jdiNa(b.dataset.krok);
+    b.disabled = true; rekni(''); try { await posli(krok); rekni('Kód je na cestě.'); } catch (e) { rekni(chybaU(e)); } b.disabled = false;
+  });
+  f.onsubmit = async e => {
+    e.preventDefault(); cti(); const b = $('[type=submit]', f), heslo = $('#uh')?.value, token = $('#uk')?.value.replace(/\s/g, ''), k = krok; b.disabled = true; rekni('');
+    try {
+      let r = null;
+      if (k === 'prihlaseni') r = await sb('/auth/v1/token?grant_type=password', { telo: { email: udaj.email, password: heslo } });
+      if (k === 'registrace') { r = await sb('/auth/v1/signup', { telo: { email: udaj.email, password: heslo, data: { prezdivka: udaj.prez } } }); if (!r.access_token) return jdiNa('kod'); }
+      if (k === 'kod') r = await sb('/auth/v1/verify', { telo: { type: 'email', email: udaj.email, token } });
+      if (k === 'zapomenute') { await posli('obnova'); return jdiNa('obnova'); }
+      if (k === 'obnova') { obnovena ||= await sb('/auth/v1/verify', { telo: { type: 'recovery', email: udaj.email, token } }); await sb('/auth/v1/user', { m: 'PUT', at: obnovena.access_token, telo: { password: heslo } }); r = obnovena; }
+      await zamek(async () => prijmi(r)); krok = 'prihlaseni'; udaj = { email: '', prez: '' }; obnovena = null; stavU = zpravaU = '';
+      if ($('#ucet')) { vUcet(); $('#uzp').textContent = ''; if (k === 'obnova') $('#uok').textContent = 'Nové heslo je uložené.'; main.focus({ preventScroll: true }); } vzhled(); await synchronizuj();
+    } catch (x) {
+      if (k === 'prihlaseni' && x.duvod === 'email_not_confirmed') { posli('kod').catch(() => {}); return jdiNa('kod'); }
+      if (k === 'obnova' && obnovena && $('#uk')) { const t = chybaU(x); jdiNa('obnova'); return $('#ufz').textContent = t; }
+      b.disabled = false; rekni(chybaU(x));
+    }
+  };
+}
 function vUcet() {
   const po = (id, f) => { const e = $(id); if (e) e.onclick = f; }, zprava = t => { zpravaU = ''; $('#uzp').textContent = t; };
   if (!U.rt) {
     ukaz(`<div class="obal uzky ucet" id="ucet"><h1>Účet</h1><p style="margin:12px 0 22px">Bez přihlášení funguje všechno, jen progress zůstane v tomto prohlížeči. Když se přihlásíte, uloží se i do účtu a najdete ho v mobilu i v počítači. To, co už tu máte, se k účtu přidá.</p>
-      ${naWebu ? `<button class="tl dva" id="goo" type="button">${G} Přihlásit se přes Google</button>` : '<p class="prazdno">Přihlášení funguje jen na <a href="https://86400.cz/#/ucet">86400.cz</a>. Tady máte aplikaci otevřenou ze souboru.</p>'}<p id="uzp" role="alert">${esc(zpravaU || (stavU === 'odhlaseno' ? 'Přihlášení vypršelo. Progress v prohlížeči zůstal, přihlaste se prosím znovu.' : ''))}</p>
-      <p class="maly">Heslo ke Googlu se sem nedostane. Uložím e-mail, jméno a adresu fotky, které předá Google, a to, co v aplikaci děláte. Podrobnosti jsou v části <a href="soukromi.html">Co se o vás ukládá</a>.</p></div>`, 'Účet');
+      ${naWebu ? `<button class="tl dva" id="goo" type="button">${G} Přihlásit se přes Google</button>` : '<p class="prazdno">Přihlášení funguje jen na <a href="https://86400.cz/#/ucet">86400.cz</a>. Tady máte aplikaci otevřenou ze souboru.</p>'}<p id="uzp" class="hlaska" role="alert">${esc(zpravaU || (stavU === 'odhlaseno' ? 'Přihlášení vypršelo. Progress v prohlížeči zůstal, přihlaste se prosím znovu.' : ''))}</p>
+      ${naWebu ? formU() : ''}
+      <p class="maly" style="margin-top:30px">Uložím jen údaje potřebné k účtu a to, co v aplikaci děláte. Heslo ke Googlu se ke mně nedostane a vaše heslo k účtu nevidím ani já. Podrobnosti jsou v části <a href="soukromi.html">Ochrana soukromí</a>.</p></div>`, 'Účet'); zapojForm();
     if (zpravaU !== 'Přihlašuji…') zpravaU = ''; else $('#goo').disabled = true;
     po('#goo', async () => {
       const b = $('#goo'); b.disabled = true; zprava('');
@@ -494,17 +544,26 @@ function vUcet() {
     });
     return;
   }
-  ukaz(`<div class="obal uzky ucet" id="ucet"><h1>Účet</h1><p style="margin:12px 0 4px">Jste přihlášeni jako <strong>${esc(U.email)}</strong>.</p><p class="maly" id="ust" role="status"></p>
-    <div class="rada" style="margin-top:20px"><button class="tl dva" id="ted" type="button">Uložit hned</button><button class="tl dva" id="odh" type="button">Odhlásit se</button></div><p id="uzp" role="alert"></p>
+  ukaz(`<div class="obal uzky ucet" id="ucet"><h1>Účet</h1><p style="margin:12px 0 4px">Jste přihlášeni jako <strong>${esc(U.prez || U.email)}</strong>${U.prez ? ` (${esc(U.email)})` : ''}.</p><p class="maly" id="ust" role="status"></p>
+    <div class="rada" style="margin-top:20px"><button class="tl dva" id="ted" type="button">Uložit hned</button><button class="tl dva" id="odh" type="button">Odhlásit se</button></div><p id="uzp" class="hlaska" role="alert"></p><p id="uok" role="status"></p>
+    <form id="pf"><h2>Přezdívka</h2><div class="rada"><input type="text" id="pfi" aria-label="Přezdívka" maxlength="30" autocomplete="nickname" value="${esc(U.prez || '')}"><button class="tl dva" type="submit">Uložit přezdívku</button></div></form>
+    ${krok === 'obnova' ? formU() : '<h2>Heslo</h2><p>Na e-mail vám pošlu kód a s ním si nastavíte nové heslo. Můžete si ho nastavit i tehdy, když se přihlašujete přes Google.</p><button class="tl dva" id="nhe" type="button">Nastavit nové heslo</button>'}
     <h2>Půjčený nebo školní počítač</h2><p>Po obyčejném odhlášení progress v prohlížeči zůstane. Pokud počítač používá i někdo jiný, odhlaste se takhle. V účtu o nic nepřijdete.</p><button class="tl dva" id="ods" type="button">Odhlásit a vymazat z tohoto prohlížeče</button>
     <h2>Smazat účet</h2><p>Smaže se váš e-mail i všechno, co máte v účtu uložené. Progress v tomto prohlížeči zůstane.</p><button class="tl dva" id="usm" type="button">Smazat účet</button>
-    <p class="maly" style="margin-top:36px"><a href="soukromi.html">Co se o vás ukládá</a></p></div>`, 'Účet');
-  ukazStav(stavU);
+    <p class="maly" style="margin-top:36px"><a href="soukromi.html">Ochrana soukromí</a></p></div>`, 'Účet');
+  ukazStav(stavU); zapojForm();
   const konec = async () => { try { await sb('/auth/v1/logout?scope=local', { at: U.at }); } catch (e) { /* relace vyprší sama */ } };
   const smazU = () => { U = {}; zapisU(); stavU = ''; };
   po('#ted', synchronizuj);
-  po('#odh', async () => { await synchronizuj(); await zamek(async () => { U = nactiU(); await konec(); odhlas(); zapisU(); }); stavU = ''; vUcet(); $('#goo')?.focus(); });
+  po('#nhe', async () => { const b = $('#nhe'); b.disabled = true; zprava(''); udaj.email = U.email; try { await sb('/auth/v1/recover', { telo: { email: U.email } }); krok = 'obnova'; if ($('#ucet')) { vUcet(); $('#ufn')?.focus(); } } catch (e) { b.disabled = false; zprava(chybaU(e)); } });
+  $('#pf').onsubmit = async e => {
+    e.preventDefault(); const p = $('#pfi').value.trim(), b = $('#pf button'); b.disabled = true; zprava(''); $('#uok').textContent = '';
+    try { await zamek(async () => { U = nactiU(); await sb('/auth/v1/user', { m: 'PUT', at: await token(), telo: { data: { prezdivka: p } } }); U.prez = p; zapisU(); }); if ($('#pf')) { vUcet(); $('#uok').textContent = 'Přezdívka je uložená.'; } }
+    catch (x) { if (!$('#pf')) return; b.disabled = false; zprava(chybaU(x)); }
+  };
+  po('#odh', async () => { krok = 'prihlaseni'; obnovena = null; await synchronizuj(); await zamek(async () => { U = nactiU(); await konec(); odhlas(); zapisU(); }); stavU = ''; udaj = { email: '', prez: '' }; vUcet(); $('#goo')?.focus(); });
   po('#ods', async () => {
+    krok = 'prihlaseni'; obnovena = null;
     if (!await synchronizuj()) { if ($('#uzp') && U.rt) zprava('Poslední změny se nepodařilo uložit do účtu, proto jsem nic nesmazal. Zkuste to, až budete online.'); return; }
     await zamek(async () => { await konec(); S = PRAZDNY(); zapis(); smazU(); }); document.documentElement.dataset.theme = 'dark'; vzhled(); vUcet(); zprava('Hotovo. V tomto prohlížeči už po vás nic není.');
   });
