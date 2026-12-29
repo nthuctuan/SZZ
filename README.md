@@ -38,7 +38,7 @@ Stáhněte celý repozitář (zelené tlačítko **Code → Download ZIP**), roz
 
 ## Účet
 
-Přihlašovat se nemusíte. Když se ale na https://86400.cz/ přihlásíte přes Google, uloží se progress, nastavení i streak také do účtu a najdete je v mobilu i v počítači. Účet se dá kdykoli jedním tlačítkem smazat. Co přesně se ukládá, je popsané na stránce [Ochrana soukromí](https://86400.cz/soukromi.html). Bez účtu si progress stáhněte v části *Progress* a na druhém zařízení ho nahrajte.
+Přihlašovat se nemusíte. Když se ale na https://86400.cz/ přihlásíte přes Google nebo e-mailem, uloží se progress, nastavení i streak také do účtu a najdete je v mobilu i v počítači. Účet se dá kdykoli jedním tlačítkem smazat. Co přesně se ukládá, je popsané na stránce [Ochrana soukromí](https://86400.cz/soukromi.html). Bez účtu si progress stáhněte v části *Progress* a na druhém zařízení ho nahrajte.
 
 ## Co je dobré vědět
 
