@@ -111,7 +111,8 @@ function vUvod() {
       ${volbaOkruhu(moje()).replace('Okruhy', 'Které okruhy se učím')}${volba('zob', 'Jak zobrazit seznam otázek', ZOB, pf('zob'))}${volba('pis', 'Velikost textu', [['mensi', 'Menší'], ['bezna', 'Běžná'], ['vetsi', 'Větší']], pf('pis'))}
       <p class="maly" id="npz" role="status">${U.rt ? 'Ukládá se samo, v prohlížeči i ve vašem <a href="#/ucet">účtu</a>.' : 'Ukládá se samo v tomto prohlížeči. Když se <a href="#/ucet">přihlásíte</a>, budete ho mít i v mobilu.'}</p></section></div>
     <div class="dva-sl spodek"><section><h2>Textbank</h2><p>Celé okruhy jsou i ve Wordu. Můžete si je stáhnout, vytisknout nebo si do nich dopisovat.</p><a class="tl dva" href="${DISK}" target="_blank" rel="noopener">Otevřít textbank na Disku</a></section>
-    <section><h2>Něco nesedí nebo chybí?</h2><p>Napište mi, co opravit nebo přidat. Pomůže to všem, kdo se z toho učí.</p><a class="tl dva" href="#/napsat">Napsat mi</a></section></div></div>`);
+    <section><h2>Něco nesedí nebo chybí?</h2><p>Napište mi, co opravit nebo přidat. Pomůže to všem, kdo se z toho učí.</p><a class="tl dva" href="#/napsat">Napsat mi</a></section></div>
+    <section class="oapl"><h2>Co je SZZ 2027</h2><p>SZZ 2027 je bezplatná aplikace pro studenty, kteří se připravují na státnice z podnikání a managementu. Najdete v ní 85 zpracovaných otázek, kartičky, kvíz a zkoušku nanečisto.</p><p>Přihlášení přes Google je nepovinné. Slouží jen k tomu, aby se váš progress uložil a našli jste ho i na jiném zařízení. Co přesně se ukládá, popisuje <a href="soukromi.html">Ochrana soukromí</a>.</p></section></div>`);
   const kresli = () => {
     if (den() !== dnesek) return vUvod();
     if ($('#cif')) { const [c, j] = cislice(); $('#cif').textContent = c; $('#jed').textContent = j; $('#slo').textContent = 'Do státnic ' + (c >= 2 && c <= 4 ? 'zbývají' : 'zbývá'); }
@@ -371,7 +372,7 @@ function vycisti(x) {  // z nahraného souboru nebo z účtu převezme jen znám
 }
 
 /* ---------- účet a synchronizace (Supabase, klíč je určený pro veřejnou stránku, data chrání pravidla v databázi) ---------- */
-const SB = { url: 'https://dbjyekiqkozpnbzfnvtv.supabase.co', klic: 'sb_publishable_H5pGHDbG56KGBS2gIjT5Eg_RUD1cN71' };
+const SB = { url: 'https://dbjyekiqkozpnbzfnvtv.supabase.co', klic: 'sb_publishable_H5pGHDbG56KGBS2gIjT5Eg_RUD1cN71', google: '821781226592-bb3kdtm5u7s4ge1ibgj13mr1vuki6489.apps.googleusercontent.com' };
 /* U: uid, email, at + exp + rt = přihlášení, b = stav při poslední synchronizaci, cas = kdy proběhla */
 const UK = 'szz2027-ucet', nactiU = () => { try { return JSON.parse(localStorage.getItem(UK)) || {}; } catch (e) { return {}; } };
 const zapisU = () => localStorage.setItem(UK, JSON.stringify(U));
@@ -452,27 +453,30 @@ addEventListener('storage', e => {  // změna v jiné kartě téhož prohlíže�
   if (e.key === UK) { const byl = !!U.rt; U = nactiU(); if (byl !== !!U.rt && $('#ucet')) vUcet(); else ukazStav(''); }
 });
 
-/* Přihlášení přes Google (PKCE): do adresy se vrátí jednorázový kód, který jde vyměnit jen s tajemstvím z téhle karty. */
-const PK = 'szz2027-pkce', b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+/* Přihlášení přes Google: Google vrátí za # podepsaný doklad (id_token) a Supabase ho ověří.
+   Platí jen s tajemstvím z téhle karty: Google podepíše jeho otisk (nonce), stav hlídá, že odpověď patří k našemu dotazu. */
+const PK = 'szz2027-google', hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''), nahodne = () => hex(crypto.getRandomValues(new Uint8Array(32)));
 async function prihlas() {
-  const v = b64(crypto.getRandomValues(new Uint8Array(48))), c = b64(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(v)));
-  sessionStorage.setItem(PK, v);
-  location.href = `${SB.url}/auth/v1/authorize?provider=google&prompt=select_account&code_challenge_method=s256&code_challenge=${c}&redirect_to=${encodeURIComponent(location.origin + location.pathname)}`;
+  const nonce = nahodne(), state = nahodne();
+  const q = new URLSearchParams({ client_id: SB.google, redirect_uri: location.origin + '/', response_type: 'id_token', scope: 'openid email profile', prompt: 'select_account', hl: 'cs', state, nonce: hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(nonce))) });
+  sessionStorage.setItem(PK, JSON.stringify({ nonce, state }));
+  location.href = 'https://accounts.google.com/o/oauth2/v2/auth?' + q;
 }
 let zpravaU = '';
 function navrat() {
-  const q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.replace(/^#(?!\/)/, '')), kod = q.get('code'), chyba = q.get('error') || h.get('error'); if (!kod && !chyba) return;
-  let v = null; try { v = sessionStorage.getItem(PK); sessionStorage.removeItem(PK); } catch (e) { /* bez tajemství se nepřihlásí */ }
+  if (!location.hash || location.hash.startsWith('#/')) return;
+  const h = new URLSearchParams(location.hash.slice(1)), doklad = h.get('id_token'), chyba = h.get('error'); if (!doklad && !chyba) return;
+  let t = null; try { t = JSON.parse(sessionStorage.getItem(PK)); sessionStorage.removeItem(PK); } catch (e) { /* bez tajemství se nepřihlásí */ }
   history.replaceState(null, '', location.pathname + '#/ucet');
-  if (!kod || !v) { zpravaU = chyba === 'access_denied' ? 'Přihlášení jste zrušili.' : 'Přihlášení se nepovedlo. Zkuste to prosím znovu.'; return; }
+  if (!doklad || !t || t.state !== h.get('state')) { zpravaU = chyba === 'access_denied' ? 'Přihlášení jste zrušili.' : 'Přihlášení se nepovedlo. Zkuste to prosím znovu.'; return; }
   zpravaU = 'Přihlašuji…';
   zamek(async () => {
-    const t = await sb('/auth/v1/token?grant_type=pkce', { telo: { auth_code: kod, code_verifier: v } }); U = nactiU();
-    if (U.uid && U.uid !== t.user.id) {  // v prohlížeči je progress jiného účtu: odloží se stranou a vrátí se s jeho přihlášením
-      localStorage.setItem(`${UK}-${U.uid}`, JSON.stringify({ s: S, b: U.b })); const o = JSON.parse(localStorage.getItem(`${UK}-${t.user.id}`) || '{}');
-      S = Object.assign(PRAZDNY(), o.s || { tema: S.tema }); zapis(); U = { b: o.b }; localStorage.removeItem(`${UK}-${t.user.id}`);
+    const r = await sb('/auth/v1/token?grant_type=id_token', { telo: { provider: 'google', id_token: doklad, nonce: t.nonce } }); U = nactiU();
+    if (U.uid && U.uid !== r.user.id) {  // v prohlížeči je progress jiného účtu: odloží se stranou a vrátí se s jeho přihlášením
+      localStorage.setItem(`${UK}-${U.uid}`, JSON.stringify({ s: S, b: U.b })); const o = JSON.parse(localStorage.getItem(`${UK}-${r.user.id}`) || '{}');
+      S = Object.assign(PRAZDNY(), o.s || { tema: S.tema }); zapis(); U = { b: o.b }; localStorage.removeItem(`${UK}-${r.user.id}`);
     }
-    relace(t); zapisU();
+    relace(r); zapisU();
   }).then(() => { zpravaU = ''; if ($('#ucet')) vUcet(); vzhled(); return synchronizuj(); }, () => { zpravaU = 'Přihlášení se nepovedlo. Zkuste to prosím znovu.'; if ($('#ucet')) vUcet(); });
 }
 const G = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.5 5.5 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/></svg>';
@@ -481,7 +485,7 @@ function vUcet() {
   if (!U.rt) {
     ukaz(`<div class="obal uzky ucet" id="ucet"><h1>Účet</h1><p style="margin:12px 0 22px">Bez přihlášení funguje všechno, jen progress zůstane v tomto prohlížeči. Když se přihlásíte, uloží se i do účtu a najdete ho v mobilu i v počítači. To, co už tu máte, se k účtu přidá.</p>
       ${naWebu ? `<button class="tl dva" id="goo" type="button">${G} Přihlásit se přes Google</button>` : '<p class="prazdno">Přihlášení funguje jen na <a href="https://86400.cz/#/ucet">86400.cz</a>. Tady máte aplikaci otevřenou ze souboru.</p>'}<p id="uzp" role="alert">${esc(zpravaU || (stavU === 'odhlaseno' ? 'Přihlášení vypršelo. Progress v prohlížeči zůstal, přihlaste se prosím znovu.' : ''))}</p>
-      <p class="maly">Heslo ke Googlu se sem nedostane. Uložím e-mail, jméno a adresu fotky, které předá Google, a to, co v aplikaci děláte. Podrobnosti jsou v části <a href="#/soukromi">Co se o vás ukládá</a>.</p></div>`, 'Účet');
+      <p class="maly">Heslo ke Googlu se sem nedostane. Uložím e-mail, jméno a adresu fotky, které předá Google, a to, co v aplikaci děláte. Podrobnosti jsou v části <a href="soukromi.html">Co se o vás ukládá</a>.</p></div>`, 'Účet');
     if (zpravaU !== 'Přihlašuji…') zpravaU = ''; else $('#goo').disabled = true;
     po('#goo', async () => {
       const b = $('#goo'); b.disabled = true; zprava('');
@@ -494,7 +498,7 @@ function vUcet() {
     <div class="rada" style="margin-top:20px"><button class="tl dva" id="ted" type="button">Uložit hned</button><button class="tl dva" id="odh" type="button">Odhlásit se</button></div><p id="uzp" role="alert"></p>
     <h2>Půjčený nebo školní počítač</h2><p>Po obyčejném odhlášení progress v prohlížeči zůstane. Pokud počítač používá i někdo jiný, odhlaste se takhle. V účtu o nic nepřijdete.</p><button class="tl dva" id="ods" type="button">Odhlásit a vymazat z tohoto prohlížeče</button>
     <h2>Smazat účet</h2><p>Smaže se váš e-mail i všechno, co máte v účtu uložené. Progress v tomto prohlížeči zůstane.</p><button class="tl dva" id="usm" type="button">Smazat účet</button>
-    <p class="maly" style="margin-top:36px"><a href="#/soukromi">Co se o vás ukládá</a></p></div>`, 'Účet');
+    <p class="maly" style="margin-top:36px"><a href="soukromi.html">Co se o vás ukládá</a></p></div>`, 'Účet');
   ukazStav(stavU);
   const konec = async () => { try { await sb('/auth/v1/logout?scope=local', { at: U.at }); } catch (e) { /* relace vyprší sama */ } };
   const smazU = () => { U = {}; zapisU(); stavU = ''; };
@@ -510,16 +514,6 @@ function vUcet() {
     try { await zamek(async () => { U = nactiU(); await sb('/rest/v1/rpc/smaz_ucet', { at: await token() }); smazU(); }); vUcet(); zprava('Účet je smazaný. Progress v tomto prohlížeči zůstal.'); }
     catch (e) { if (!$('#usm')) return vUcet(); b.disabled = false; zprava('Účet se nepodařilo smazat. Zkuste to prosím znovu, nebo mi napište.'); }
   });
-}
-function vSoukromi() {
-  ukaz(`<div class="obal uzky ucet"><h1>Co se o vás ukládá</h1>
-    <p style="margin-top:14px">Dokud se nepřihlásíte, neukládám o vás nic. Progress, nastavení i poznámky jsou jen ve vašem prohlížeči a já je nevidím. Aplikace nemá reklamy ani měření návštěvnosti.</p>
-    <h2>Když se přihlásíte</h2><p>Do databáze se uloží:</p><ul><li>e-mail, jméno a adresa profilové fotky, které předá Google,</li><li>označené otázky, výsledky kartiček, kvízů a zkoušek, dny, kdy jste se učili,</li><li>nastavení, termín zkoušky a vlastní příklady, které si k otázkám napíšete.</li></ul>
-    <p>Používá se to jen k tomu, abyste měli stejný progress na všech zařízeních. Právním základem je poskytnutí služby, o kterou si přihlášením řeknete. Do vlastních příkladů nepište nic důvěrného o svém zaměstnavateli ani o jiných lidech.</p>
-    <h2>Kde data jsou a kdo je vidí</h2><p>Databázi provozuje firma Supabase na serverech ve Frankfurtu. Ostatní uživatelé se k vašim údajům nedostanou. Já se k nim jako správce technicky dostat můžu, ale otevřu je, jen když budete chtít s něčím pomoct nebo když bude potřeba opravit chybu. Nikomu je neprodávám ani nepředávám.</p>
-    <p>Supabase a GitHub, kde web běží, si vedou technické záznamy o přístupech včetně IP adresy. Zprávy z formuláře doručuje služba Web3Forms.</p>
-    <h2>Jak dlouho a jak je smazat</h2><p>Údaje zůstanou uložené, dokud si účet nesmažete. Jde to jedním tlačítkem v části <a href="#/ucet">Účet</a> a smaže se všechno najednou. Kopii svých dat si stáhnete v části <a href="#/progress">Progress</a>.</p>
-    <h2>Kdo za to odpovídá</h2><p>Správcem údajů je autor této aplikace Thuc Tuan Nguyen, na GitHubu <a href="https://github.com/nthuctuan" target="_blank" rel="noopener">nthuctuan</a>. S čímkoli kolem svých údajů, třeba když je chcete opravit, mi <a href="#/napsat">napište</a>. Pokud byste měli pocit, že s nimi zacházím špatně, můžete si stěžovat u <a href="https://uoou.gov.cz/" target="_blank" rel="noopener">Úřadu pro ochranu osobních údajů</a>.</p></div>`, 'Co se o vás ukládá');
 }
 
 /* ---------- Napsat autorovi (Web3Forms, klíč je určený pro veřejnou stránku) ---------- */
@@ -564,8 +558,8 @@ let prvni = true;
 function jdi() {
   if (location.hash === '#obsah') { main.focus(); return; }
   const [r = '', a, b] = location.hash.replace(/^#\/?/, '').split('/');
-  ({ '': vUvod, otazky: vOtazky, otazka: vOtazka, karticky: vKarticky, kviz: vKviz, zkouska: vZkouska, progress: vPokrok, pokrok: vPokrok, napsat: vNapsat, ucet: vUcet, soukromi: vSoukromi }[r] || vNic)(a, b);
-  $$('.lista [data-r]').forEach(l => l.dataset.r === ({ otazka: 'otazky', pokrok: 'progress', soukromi: 'ucet' }[r] ?? r) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
+  ({ '': vUvod, otazky: vOtazky, otazka: vOtazka, karticky: vKarticky, kviz: vKviz, zkouska: vZkouska, progress: vPokrok, pokrok: vPokrok, napsat: vNapsat, ucet: vUcet, soukromi: () => location.replace('soukromi.html') }[r] || vNic)(a, b);
+  $$('.lista [data-r]').forEach(l => l.dataset.r === ({ otazka: 'otazky', pokrok: 'progress' }[r] ?? r) ? l.setAttribute('aria-current', 'page') : l.removeAttribute('aria-current'));
   if (!prvni) { window.scrollTo(0, 0); if (!main.contains(document.activeElement)) main.focus({ preventScroll: true }); } prvni = false;
 }
 addEventListener('hashchange', jdi);
