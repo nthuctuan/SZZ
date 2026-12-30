@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://86400.cz/sitemap.xml
