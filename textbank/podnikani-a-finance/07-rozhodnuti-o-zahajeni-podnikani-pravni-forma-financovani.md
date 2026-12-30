@@ -14,16 +14,16 @@ Tomáš Dub, majitel modelové Truhlárny, se po vyučení osm let učil v cizí
 
 Rozhodnutí podnikat je osobní i ekonomické. Na konci fáze **prologu** (otázka [4](04-zivotni-cyklus-podniku-rust-a-expanze.md)) má zájemce splnit tři podmínky:
 
-- vědomě se rozhodl, zda začne, nebo nezačne podnikat,
-- ví, co od podnikání může očekávat, a odpovídá to jeho potřebám a představám,
+- vědomě se rozhodl, zda začne, nebo nezačne podnikat;
+- ví, co od podnikání může očekávat, a odpovídá to jeho potřebám a představám;
 - ověřil si podnikatelský nápad a umí formulovat podnikatelský záměr (otázka [9](09-podnikatelsky-plan-dokumentace-maleho-podniku-dane-a.md)).
 
 **Vstup do podnikání ovlivňuje** zaměstnání a pracovní zkušenosti, vzdělání, kultura a rodinné prostředí, věk, pohlaví a změny v životě, například ztráta zaměstnání nebo stěhování.
 
 **Výchozí situace** zájemce bývá trojí:
 
-1. má jisté zaměstnání a chce si ověřit, zda by se uplatnil jako podnikatel, často nejdřív při zaměstnání,
-2. je v zaměstnání nespokojený a zvažuje, zda opustit jistotu,
+1. má jisté zaměstnání a chce si ověřit, zda by se uplatnil jako podnikatel, často nejdřív při zaměstnání;
+2. je v zaměstnání nespokojený a zvažuje, zda opustit jistotu;
 3. ztratil zaměstnání a podnikání je pro něj cestou k příjmu.
 
 Tomáš byl ve druhé situaci. Vedení truhlárny nechtělo dělat zakázky na míru, které ho bavily nejvíc.
@@ -36,8 +36,8 @@ Tomáš byl ve druhé situaci. Vedení truhlárny nechtělo dělat zakázky na m
 
 | Aspekt | Co zvážit |
 |---|---|
-| **ekonomický** | počáteční kapitál a jeho dostupnost, předpokládané tržby a náklady, bod zvratu, doba do kladného cash flow, srovnání s příjmem zaměstnance, riziko ztráty vkladu |
-| **právní** | podnikatelské oprávnění, právní forma a ručení, daně a pojistné, účetnictví nebo daňová evidence, smlouvy, ochrana spotřebitele, hygienické a požární předpisy |
+| **ekonomický** | počáteční kapitál a jeho dostupnost, předpokládané tržby a náklady, bod zvratu (otázka [23](23-naklady-v-manazerskem-ucetnictvi-a-analyza-bodu-zvratu.md)), doba do kladného cash flow, srovnání s příjmem zaměstnance, riziko ztráty vkladu |
+| **právní** | podnikatelské oprávnění, právní forma a ručení, daně a pojistné, účetnictví nebo daňová evidence (otázka [16](16-podvojne-ucetnictvi-danova-evidence-uctovani-individualniho.md)), smlouvy, ochrana spotřebitele, hygienické a požární předpisy |
 | **sociální** | podpora rodiny a přátel, dopad na rodinný život a čas, ztráta jistot zaměstnance (mzda, dovolená, nemocenská), zázemí pro podnikání |
 | **psychologický** | motivace (nezávislost, seberealizace, peníze), podnikavost, ochota riskovat, odolnost vůči stresu, vytrvalost |
 
@@ -47,30 +47,30 @@ Tomáš byl ve druhé situaci. Vedení truhlárny nechtělo dělat zakázky na m
 
 **Založení od nuly** je vhodné, když má podnikatel vlastní nápad. Postup:
 
-1. ověření nápadu a trhu (průzkum, první zákazníci),
-2. podnikatelský plán,
-3. volba právní formy a získání oprávnění,
-4. finance, prostory, vybavení a dodavatelé,
-5. registrace u živnostenského úřadu, finančního úřadu, sociální správy a zdravotní pojišťovny; u s.r.o. navíc notářský zápis a zápis do obchodního rejstříku,
+1. ověření nápadu a trhu (průzkum, první zákazníci);
+2. podnikatelský plán;
+3. volba právní formy a získání oprávnění;
+4. finance, prostory, vybavení a dodavatelé;
+5. registrace u živnostenského úřadu, finančního úřadu, sociální správy a zdravotní pojišťovny; u s.r.o. navíc notářský zápis a zápis do obchodního rejstříku;
 6. zahájení činnosti.
 
 Výhodou je originalita, vše podle vlastních představ a nižší počáteční výdaje. Nevýhodou nejvyšší riziko, protože nikdo nezaručí zájem o výrobky, a neznámá firma bez pověsti. Na rozdíl od USA začínají čeští podnikatelé nejčastěji právě takto.
 
 **Koupě podniku** přináší rychlý start. Kupující přebírá fungující podnik buď koupí **obchodního podílu**, nebo **obchodního závodu** (§ 2175 a násl. občanského zákoníku). Při koupi závodu přecházejí na kupujícího i dluhy, o kterých věděl nebo musel vědět. Postup:
 
-1. nabídka a předběžné posouzení,
-2. **due diligence**: hloubková prověrka financí, smluv, dluhů, sporů, daní, majetku a zaměstnanců,
-3. **ocenění podniku** (otázka [30](30-ocenovani-podniku-a-majetku-metody-hodnota-a-cena-zakon-o.md)),
+1. nabídka a předběžné posouzení;
+2. **due diligence**: hloubková prověrka financí, smluv, dluhů, sporů, daní, majetku a zaměstnanců;
+3. **ocenění podniku** (otázka [30](30-ocenovani-podniku-a-majetku-metody-hodnota-a-cena-zakon-o.md));
 4. vyjednání ceny a smlouvy, financování, převzetí.
 
 Výhodou jsou existující zákazníci, dodavatelé, lidé, prostory a **goodwill**, tedy dobré jméno, které se buduje dlouho. Podnik lze rozvíjet za pochodu. Nevýhodou je vyšší cena a riziko špatné koupě, zvlášť při unáhleném rozhodnutí.
 
 **Nástupnictví** znamená předání vlastnictví a řízení nástupci, nejčastěji v **rodinné firmě** z rodiče na potomka. Důvodem bývá odchod do důchodu, úmrtí nebo nezpůsobilost zakladatele. Nástupcem může být i manažer nebo externí kupec, když v rodině není komu firmu předat. V Česku je to aktuální téma, protože zakladatelé firem z 90. let odcházejí do důchodu. Nástupnictví má pět fází:
 
-1. včasný plán, ideálně 5–10 let předem,
-2. výběr a příprava nástupce, včetně praxe mimo firmu,
-3. právní a daňové řešení: darování, prodej, dědictví, svěřenský fond, rodinná ústava,
-4. postupné předání řízení a vlastnictví,
+1. včasný plán, ideálně 5–10 let předem;
+2. výběr a příprava nástupce, včetně praxe mimo firmu;
+3. právní a daňové řešení: darování, prodej, dědictví, svěřenský fond, rodinná ústava;
+4. postupné předání řízení a vlastnictví;
 5. zakladatel v roli poradce.
 
 Rizikem je nástupce bez zájmu či schopností, rodinné konflikty a zakladatel, který nepustí otěže.
@@ -94,12 +94,12 @@ Fyzické osoby podnikají nejčastěji na základě živnosti. Živnosti jsou **
 
 **Kritéria volby právní formy:**
 
-- způsob a rozsah ručení,
-- oprávnění k řízení a počet zakladatelů,
-- nároky na počáteční kapitál a administrativní náročnost,
-- podíl na zisku a ztrátě,
-- daňové zatížení a pojistné,
-- povinnost zveřejňovat účetní závěrku a audit,
+- způsob a rozsah ručení;
+- oprávnění k řízení a počet zakladatelů;
+- nároky na počáteční kapitál a administrativní náročnost;
+- podíl na zisku a ztrátě;
+- daňové zatížení a pojistné;
+- povinnost zveřejňovat účetní závěrku a audit;
 - důvěryhodnost u bank a možnost vstupu investora.
 
 Volba má dlouhodobý charakter a promítne se i do názvu firmy, ale lze ji později změnit. 
@@ -110,9 +110,9 @@ Volba má dlouhodobý charakter a promítne se i do názvu firmy, ale lze ji poz
 
 Zdroje financování se člení podle původu na **vlastní a cizí** a podle doby užívání na **krátkodobé a dlouhodobé**.
 
-- **vlastní zdroje**: úspory zakladatele, vklady společníků, pomoc rodiny,
-- **cizí zdroje**: bankovní úvěr (u začínajících firem často jen se zárukou), kontokorent, leasing, dodavatelský úvěr, zvýhodněné úvěry a záruky Národní rozvojové banky,
-- **dotace a podpora**: programy EU, regionální programy, příspěvek úřadu práce nezaměstnaným, inkubátory,
+- **vlastní zdroje**: úspory zakladatele, vklady společníků, pomoc rodiny;
+- **cizí zdroje**: bankovní úvěr (u začínajících firem často jen se zárukou), kontokorent, leasing, dodavatelský úvěr, zvýhodněné úvěry a záruky Národní rozvojové banky;
+- **dotace a podpora**: programy EU, regionální programy, příspěvek úřadu práce nezaměstnaným, inkubátory;
 - **rizikový kapitál**: business angels a fondy venture capital za podíl ve firmě, crowdfunding.
 
 Začínající podnik potřebuje **finanční plán** s počáteční investicí, provozními náklady a cash flow na 12–24 měsíců a rezervu na první měsíce, kdy tržby nepokrývají náklady. Podrobněji otázky [11](11-financovani-a-podpora-malych-a-strednich-podniku.md) a [26](26-financni-zdroje-podniku.md).

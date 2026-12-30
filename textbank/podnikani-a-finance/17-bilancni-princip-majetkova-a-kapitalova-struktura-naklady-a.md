@@ -14,18 +14,18 @@ Truhlář Tomáš z otázky [16](16-podvojne-ucetnictvi-danova-evidence-uctovani
 
 Na jeden a tentýž majetek se díváme ze dvou stran. **Aktiva** říkají, v jaké podobě majetek je (stroj, dřevo, pohledávka, peníze). **Pasiva** říkají, odkud se na něj vzaly peníze (od společníků, z minulých zisků, od banky, od dodavatelů). Proto platí **bilanční rovnice**:
 
-> AKTIVA = PASIVA
+$$\text{AKTIVA} = \text{PASIVA}$$
 
 Každá operace mění vždy dvě položky, takže rovnost se neporuší. Čtyři typy rozvahových změn:
 
-- **A+ P+**: faktura za dřevo zvýší zásoby i závazky,
-- **A− P−**: její úhrada z banky sníží peníze i závazek,
-- **A+ A−**: odběratel zaplatí, peníze rostou, pohledávka mizí,
+- **A+ P+**: faktura za dřevo zvýší zásoby i závazky;
+- **A− P−**: její úhrada z banky sníží peníze i závazek;
+- **A+ A−**: odběratel zaplatí, peníze rostou, pohledávka mizí;
 - **P+ P−**: dodavatele zaplatíme z úvěru, jeden dluh nahradí jiný.
 
 Navíc existují **výsledkové operace** (náklad nebo výnos), které mění vlastní kapitál. Proto platí i druhá rovnice:
 
-> VÝSLEDEK HOSPODAŘENÍ = VÝNOSY − NÁKLADY
+$$\text{VÝSLEDEK HOSPODAŘENÍ} = \text{VÝNOSY} - \text{NÁKLADY}$$
 
 **Rozvaha** je **stavový** výkaz k určitému dni, **výkaz zisku a ztráty** je **tokový** výkaz za období. Spojuje je výsledek hospodaření, který ve výsledovce vzniká a v rozvaze se objeví jako součást vlastního kapitálu.
 
@@ -35,7 +35,7 @@ Navíc existují **výsledkové operace** (náklad nebo výnos), které mění v
 
 *Popis grafu:* levý sloupec jsou aktiva, pravý pasiva, oba měří 3,8 mil. Kč. Zlatý dílek vpravo je výsledek hospodaření běžného období: přesně ten zisk, který vznikl ve výkazu zisku a ztráty. Tmavé dílky ukazují dlouhodobý majetek a dlouhodobé zdroje, které ho mají krýt.
 
-**Majetková struktura** je skladba aktiv. **Dlouhodobý majetek** slouží déle než rok (nehmotný, hmotný a finanční, viz otázka [18](18-dlouhodoby-majetek-vymezeni-porizeni-oceneni-odpisy-a.md)). **Oběžná aktiva** se během roku promění v peníze: zásoby, pohledávky, krátkodobý finanční majetek a peněžní prostředky. Truhlárna má 2,4 mil. Kč v dílně a strojích, 0,6 mil. v zásobách, 0,5 mil. v pohledávkách a 0,3 mil. v penězích.
+**Majetková struktura** je skladba aktiv. **Dlouhodobý majetek** slouží déle než rok (nehmotný, hmotný a finanční, viz otázka [18](18-dlouhodoby-majetek-vymezeni-porizeni-oceneni-odpisy-a.md)). **Oběžná aktiva** se během roku promění v peníze (otázka [19](19-obezny-majetek-zasoby-a-kratkodoby-financni-majetek.md)): zásoby, pohledávky, krátkodobý finanční majetek a peněžní prostředky. Truhlárna má 2,4 mil. Kč v dílně a strojích, 0,6 mil. v zásobách, 0,5 mil. v pohledávkách a 0,3 mil. v penězích.
 
 **Kapitálová struktura** je poměr zdrojů. **Vlastní kapitál** tvoří základní kapitál, kapitálové fondy, fondy ze zisku, výsledek hospodaření minulých let a běžného období. **Cizí zdroje** jsou rezervy, dlouhodobé a krátkodobé závazky a bankovní úvěry. U Truhlárny je vlastní kapitál 1,52 mil. Kč a cizí zdroje 2,28 mil. Kč. Kolik dluhu firma unese, záleží na tom, jak je její podnikání rizikové, jak stálé má tržby a za kolik si půjčí.
 
@@ -64,10 +64,10 @@ Platí přitom, že **náklad není výdaj** a **výnos není příjem**. Proto 
 
 Náklady lze třídit podle několika hledisek:
 
-- **druhově**: co bylo spotřebováno (materiál, energie, mzdy, odpisy, služby); základní členění finančního účetnictví a výsledovky,
-- **účelově (kalkulačně)**: k jakému výkonu se vážou, **přímé** náklady lze přiřadit konkrétní kuchyni (deska, kování), **nepřímé** jen přes režii (nájem dílny),
-- **podle vztahu k objemu výkonů**: **variabilní** rostou s počtem kuchyní, **fixní** zůstávají stejné (nájem, odpisy, plat účetní),
-- **podle místa vzniku**: dílna, montáž, správa (vnitropodnikové účetnictví),
+- **druhově**: co bylo spotřebováno (materiál, energie, mzdy, odpisy, služby); základní členění finančního účetnictví a výsledovky;
+- **účelově (kalkulačně)**: k jakému výkonu se vážou, **přímé** náklady lze přiřadit konkrétní kuchyni (deska, kování), **nepřímé** jen přes režii (nájem dílny);
+- **podle vztahu k objemu výkonů**: **variabilní** rostou s počtem kuchyní, **fixní** zůstávají stejné (nájem, odpisy, plat účetní);
+- **podle místa vzniku**: dílna, montáž, správa (vnitropodnikové účetnictví);
 - **pro daňové účely**: daňově uznatelné a neuznatelné.
 
 Výnosy se člení na **provozní** (tržby za vlastní výrobky, služby a zboží, tržby z prodeje dlouhodobého majetku a materiálu, jiné provozní výnosy) a **finanční** (úroky, kurzové zisky, výnosy z podílů a cenných papírů).
@@ -103,7 +103,7 @@ Náklady se účtují ve **třídě 5** na stranu **Má dáti**, výnosy ve **t�
 
 Účetnictví odpovídá, **jak firma skutečně hospodařila** (zákon o účetnictví, vyhláška č. 500/2002 Sb., České účetní standardy), daňové pojetí, **z čeho zaplatí daň** (zákon o daních z příjmů). Daňový základ se odvozuje od účetního výsledku a upravuje:
 
-- **přičítají se daňově neuznatelné náklady** (§ 25 ZDP): reprezentace, pokuty a penále od úřadů, manka a škody nad náhrady, účetní odpisy převyšující daňové, tvorba rezerv a opravných položek nad rámec zákona o rezervách,
+- **přičítají se daňově neuznatelné náklady** (§ 25 ZDP): reprezentace, pokuty a penále od úřadů, manka a škody nad náhrady, účetní odpisy převyšující daňové, tvorba rezerv a opravných položek nad rámec zákona o rezervách;
 - **odečítají se** výnosy osvobozené nebo nezdaňované a rozdíl, o který daňové odpisy převyšují účetní; dále se odečítá daňová ztráta minulých let a dary.
 
 > **Výpočet: ze zisku k dani.** Truhlárna má před zdaněním účetní zisk 540 000 Kč. V nákladech je i reprezentace za 30 000 Kč a pokuta od úřadu 10 000 Kč, které zákon neuznává. Základ daně je tedy 540 000 + 30 000 + 10 000 = 580 000 Kč a daň při sazbě **21 %** činí **121 800 Kč**. Z účetního zisku je to 22,6 %. Večeře s klienty za 30 000 Kč tak Tomáše ve skutečnosti stála 36 300 Kč, protože si o ni nesnížil základ daně.

@@ -22,7 +22,7 @@ Rozvaha má dvě strany a každá se optimalizuje jinak.
 
 Pracovní kapitál jsou peníze vázané v běžném provozu.
 
-- **hrubý pracovní kapitál** = oběžná aktiva,
+- **hrubý pracovní kapitál** = oběžná aktiva;
 - **čistý pracovní kapitál (ČPK)** = oběžná aktiva − krátkodobé závazky = dlouhodobý kapitál − stálá aktiva. Je to část oběžného majetku krytá dlouhodobými zdroji, tedy rezerva likvidity.
   - Truhlárna: 1,40 − 0,78 = **0,62 mil. Kč**.
 - **obratový cyklus peněz** = doba obratu zásob + doba obratu pohledávek − doba obratu závazků. Říká, kolik dní musí firma provoz financovat sama.
@@ -30,13 +30,13 @@ Pracovní kapitál jsou peníze vázané v běžném provozu.
 
 Proč optimalizovat:
 
-- **příliš vysoký ČPK**: peníze leží v zásobách a pohledávkách, firma platí úroky nebo ztrácí výnos (oportunitní náklad), klesá rentabilita,
+- **příliš vysoký ČPK**: peníze leží v zásobách a pohledávkách, firma platí úroky nebo ztrácí výnos (oportunitní náklad), klesá rentabilita;
 - **příliš nízký ČPK**: hrozí, že firma nezaplatí splatné závazky.
 
 Jak ho řídit:
 
-- **zásoby**: optimální velikost objednávky, dodávky „just in time“, prodej nepotřebných zásob,
-- **pohledávky**: prověření odběratelů, skonto za včasnou platbu, faktoring, důsledná upomínka,
+- **zásoby**: optimální velikost objednávky, dodávky „just in time“, prodej nepotřebných zásob;
+- **pohledávky**: prověření odběratelů, skonto za včasnou platbu, faktoring, důsledná upomínka;
 - **závazky**: využití splatnosti dodavatelů, ale bez ztráty skonta a dobrého jména.
 
 > **Výpočet: peníze zavřené ve skladu.** Zásoby 0,6 mil. Kč se při tržbách 6 mil. Kč obrátí za 36 dní. Kdyby Tomáš objednával dřevo častěji a zkrátil obrat na 26 dní, potřeboval by o 6 000 000 / 360 × 10 = 167 000 Kč méně. O tuto částku může méně čerpat kontokorent. Musí ale mít dodavatele, který přiveze včas, jinak ušetřené úroky ztratí na stojící dílně.
@@ -58,37 +58,39 @@ Bilanční pravidla (orientační):
 
 ## WACC a optimální struktura kapitálu
 
-**WACC** (Weighted Average Cost of Capital) je průměrná cena, kterou firma platí za kapitál, vážená podílem vlastního a cizího kapitálu:
+**WACC** (*Weighted Average Cost of Capital*) je průměrná cena, kterou firma platí za kapitál, vážená podílem vlastního a cizího kapitálu:
 
-WACC = VK / K × r<sub>VK</sub> + CK / K × r<sub>CK</sub> × (1 − t)
+$$\text{WACC} = \frac{\text{VK}}{K} \times r_{\text{VK}} + \frac{\text{CK}}{K} \times r_{\text{CK}} \times \left( 1 - t \right)$$
 
-- **r<sub>VK</sub>**: požadovaná výnosnost vlastníků (vyšší, protože nesou největší riziko),
-- **r<sub>CK</sub>**: úroková sazba, snížená o **daňový štít** (1 − t), protože úroky jsou daňově uznatelný náklad,
-- WACC slouží jako **diskontní sazba** při hodnocení investic a jako **minimální výnos**, který musí projekt přinést.
+- **r<sub>VK</sub>**: požadovaná výnosnost vlastníků (vyšší, protože nesou největší riziko);
+- **r<sub>CK</sub>**: úroková sazba, snížená o **daňový štít** (1 − t), protože úroky jsou daňově uznatelný náklad;
+- WACC slouží jako **diskontní sazba** při hodnocení investic (otázka [29](29-investicni-rozhodovani-casova-hodnota-penez-riziko-a.md)) a jako **minimální výnos**, který musí projekt přinést.
 
 > **Výpočet: kolik musí vydělat nová dílna.** Truhlárna má vlastní kapitál 1,52 mil. Kč, za který Tomáš chce 15 %, a úvěr 1,5 mil. Kč za 4 %. Daň je 21 %. WACC = 0,503 × 15 % + 0,497 × 4 % × 0,79 = **9,1 %**. Dílna, která vydělá 6 % ročně, by úvěr zaplatila, ale Tomáš by na ni doplácel ušlým výnosem. Vyplatí se teprve nad 9,1 %.
 
 Proč WACC nejde snižovat donekonečna:
 
-- s rostoucím dluhem roste riziko → banka chce vyšší úrok a vlastníci vyšší výnos,
+- s rostoucím dluhem roste riziko → banka chce vyšší úrok a vlastníci vyšší výnos;
 - nad určitou mez převáží **náklady finanční tísně** (dražší úvěry, ztráta důvěry dodavatelů, hrozba úpadku).
 
 Teorie kapitálové struktury:
 
-- **tradiční přístup**: WACC má tvar písmene U, existuje optimální zadlužení,
-- **Modigliani a Miller bez daní**: na struktuře kapitálu nezáleží, levnější dluh se vyruší dražším vlastním kapitálem,
-- **Modigliani a Miller s daněmi**: daňový štít zvýhodňuje dluh, čím víc dluhu, tím vyšší hodnota firmy,
-- **kompromisní teorie (trade-off)**: optimum leží tam, kde se úspora z daňového štítu vyrovná nákladům finanční tísně,
+- **tradiční přístup**: WACC má tvar písmene U, existuje optimální zadlužení;
+- **Modigliani a Miller bez daní**: na struktuře kapitálu nezáleží, levnější dluh se vyruší dražším vlastním kapitálem;
+- **Modigliani a Miller s daněmi**: daňový štít zvýhodňuje dluh, čím víc dluhu, tím vyšší hodnota firmy;
+- **kompromisní teorie (trade-off)**: optimum leží tam, kde se úspora z daňového štítu vyrovná nákladům finanční tísně;
 - **teorie hierarchie zdrojů (pecking order)**: firmy nejdřív použijí zisk, pak dluh, akcie až nakonec.
 
 ## Vlivy finanční páky
 
 Finanční páka znamená, že firma financuje část majetku dluhem, aby zvýšila **rentabilitu vlastního kapitálu (ROE)**.
 
-ROE = [ROA + (ROA − i) × CK / VK] × (1 − t), kde ROA = EBIT / celkový kapitál
+$$\text{ROE} = \left[ \text{ROA} + \left( \text{ROA} - i \right) \times \frac{\text{CK}}{\text{VK}} \right] \times \left( 1 - t \right)$$
 
-- páka působí **pozitivně**, když ROA > i: každá koruna dluhu vydělá víc, než stojí,
-- páka působí **negativně**, když ROA < i: dluh rentabilitu snižuje,
+$$\text{ROA} = \frac{\text{EBIT}}{\text{celkový kapitál}}$$
+
+- páka působí **pozitivně**, když ROA > i: každá koruna dluhu vydělá víc, než stojí;
+- páka působí **negativně**, když ROA < i: dluh rentabilitu snižuje;
 - **ziskový účinek** (vyšší ROE) se platí **rizikem**: úroky se platí i ve špatném roce.
 
 | Model Truhlárny, kapitál 3 mil. Kč | Vlastní : cizí | Úrok | ROE při EBIT 600 000 Kč | ROE při EBIT 200 000 Kč |
@@ -109,9 +111,9 @@ ROE = [ROA + (ROA − i) × CK / VK] × (1 − t), kde ROA = EBIT / celkový kap
 
 **Provozní páka** vzniká z fixních nákladů. Čím větší podíl fixních nákladů, tím víc se procentní změna tržeb promítne do EBIT.
 
-- **stupeň provozní páky (DOL)** = příspěvek na úhradu / EBIT = % změna EBIT / % změna tržeb,
-  - Truhlárna: 2,4 mil. / 0,6 mil. = **4** (bod zvratu viz otázka [23](23-naklady-v-manazerskem-ucetnictvi-a-analyza-bodu-zvratu.md)),
-- **stupeň finanční páky (DFL)** = EBIT / (EBIT − úroky) = 600 000 / 540 000 ≈ **1,11**,
+- **stupeň provozní páky (DOL)** = příspěvek na úhradu / EBIT = % změna EBIT / % změna tržeb;
+  - Truhlárna: 2,4 mil. / 0,6 mil. = **4** (bod zvratu viz otázka [23](23-naklady-v-manazerskem-ucetnictvi-a-analyza-bodu-zvratu.md));
+- **stupeň finanční páky (DFL)** = EBIT / (EBIT − úroky) = 600 000 / 540 000 ≈ **1,11**;
 - **celková páka (DTL)** = DOL × DFL ≈ **4,4**.
 
 > **Výpočet: co udělá o desetinu méně zakázek.** Tržby klesnou z 6,0 na 5,4 mil. Kč. Příspěvek na úhradu se sníží z 2,4 na 2,16 mil. Kč, fixní náklady 1,8 mil. Kč zůstanou. EBIT tedy klesne z 600 000 na 360 000 Kč, o 40 %. Po úrocích 60 000 Kč zbude 300 000 místo 540 000 Kč, o 44 % méně. Desetina tržeb tak stála Tomáše skoro polovinu zisku.

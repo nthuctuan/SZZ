@@ -41,9 +41,9 @@ Pro malou firmu je rozhodující **likvidita** a **prognóza cash flow**, tedy p
 
 > **Výpočet: zisk na papíře, prázdný účet.** Truhlárna vybavila dvacet bytů za 1,3 mil. Kč. Zakázka stála 1,0 mil. Kč, zisk je tedy 300 000 Kč. Dřevo a mzdy se ale platily od května, developer zaplatil až po předání domu na podzim. V září měla firma v účetnictví zisk a na účtu jí chyběly peníze na výplaty. Od té doby chce Tomáš u velkých zakázek zálohu.
 
-Malý podnik proto hlídá **bod zvratu**, tedy objem, při kterém tržby pokryjí fixní i variabilní náklady:
+Malý podnik proto hlídá **bod zvratu** (otázka [23](23-naklady-v-manazerskem-ucetnictvi-a-analyza-bodu-zvratu.md)), tedy objem, při kterém tržby pokryjí fixní i variabilní náklady:
 
-**Q<sub>BZ</sub> = FN / (p − vn)**
+$$Q_{\text{BZ}} = \frac{\text{FN}}{p - \text{vn}}$$
 
 Při fixních nákladech 150 000 Kč měsíčně, ceně stolu 25 000 Kč a variabilních nákladech 15 000 Kč by Truhlárna musela prodat 15 stolů měsíčně, aby neprodělala.
 
@@ -51,7 +51,7 @@ Ekonomické řízení bývá jednoduché. Účetnictví vede **externí účetn�
 
 ## Výroba
 
-Malé podniky vyrábějí **zakázkově a v malých sériích**, s **univerzálními stroji** a kvalifikovanými lidmi, kteří zvládnou víc operací. Dokážou rychle přenastavit výrobu a vyhovět zvláštnímu přání. Nedosáhnou ale **úspor z rozsahu**. Nakupují dráž, nemají plnou automatizaci a jednotkové náklady mají vyšší. Častá je role **subdodavatele** velkých firem. Přináší stabilní odbyt, ale také závislost na jednom odběrateli a tlak na cenu.
+Malé podniky vyrábějí **zakázkově a v malých sériích**, s **univerzálními stroji** a kvalifikovanými lidmi, kteří zvládnou víc operací. Dokážou rychle přenastavit výrobu a vyhovět zvláštnímu přání. Nedosáhnou ale **úspor z rozsahu** (otázka [5](../ekonomie/05-firma-cile-naklady-prijmy-zisk-a-rovnovaha.md) z okruhu Ekonomie). Nakupují dráž, nemají plnou automatizaci a jednotkové náklady mají vyšší. Častá je role **subdodavatele** velkých firem. Přináší stabilní odbyt, ale také závislost na jednom odběrateli a tlak na cenu.
 
 > **Příklad: dobrý zákazník, který umí být nebezpečný.** Rakouské studio objednalo dvanáct kuchyní za 100 000 EUR, tedy asi 40 % ročních tržeb Truhlárny. Tomáš má na půl roku práci jistou. Příště ale studio požádá o slevu a on ji těžko odmítne. Stanoví si proto hranici: jeden odběratel nejvýš 30 % tržeb, zbytek drží místní zákazníci.
 
@@ -59,7 +59,7 @@ Malé podniky vyrábějí **zakázkově a v malých sériích**, s **univerzáln
 
 V malém podniku zajišťuje personální práci **majitel**, administrativu účetní nebo asistentka. Funkce personalisty se obvykle zřizuje až od **30 až 40 zaměstnanců** (Koubek). Kolo s.r.o. ji už má, Truhlárna ne.
 
-- **výhody**: osobní vztahy, neformální komunikace, rychlé řešení problémů a možnost přizpůsobit práci konkrétnímu člověku,
+- **výhody**: osobní vztahy, neformální komunikace, rychlé řešení problémů a možnost přizpůsobit práci konkrétnímu člověku;
 - **nevýhody**: obtížný nábor odborníků, protože velké firmy platí víc a nabízejí kariéru; omezené vzdělávání; méně formální hodnocení a odměňování; závislost na několika lidech; často i vyšší intenzita práce a méně příznivé podmínky.
 
 > **Příklad: jeden špatný výběr je osmina firmy.** Tomáš přijal truhláře po desetiminutovém rozhovoru, protože spěchal. Nový člověk kazil řezy a hádal se s ostatními. V továrně s tisícem lidí by si toho všiml jen mistr. V osmičlenné dílně kvůli němu stály dvě zakázky a nejlepší truhlář začal hledat jiné místo. Teď si Tomáš každého uchazeče zve na den do dílny.
@@ -74,9 +74,9 @@ Malý podnik nemá marketingové oddělení ani velký rozpočet. Marketing děl
 
 Malý podnik nemůže vydat akcie na burze a pro investory bývá malý nebo málo růstový. Financuje se proto z těchto zdrojů:
 
-- **vlastní zdroje**: vklad majitele, nerozdělený zisk, odpisy,
-- **bankovní úvěry**, často s **osobním ručením** majitele, a kontokorent,
-- **leasing** a **obchodní úvěr** od dodavatelů,
+- **vlastní zdroje**: vklad majitele, nerozdělený zisk, odpisy;
+- **bankovní úvěry**, často s **osobním ručením** majitele, a kontokorent;
+- **leasing** a **obchodní úvěr** od dodavatelů;
 - **podpora státu a EU**: záruky a zvýhodněné úvěry Národní rozvojové banky, dotace.
 
 Banky vnímají malé firmy jako rizikovější a chtějí vyšší úrok a zajištění. Proto malé firmy rostou pomaleji a hlavně ze zisku (otázka [11](11-financovani-a-podpora-malych-a-strednich-podniku.md)).

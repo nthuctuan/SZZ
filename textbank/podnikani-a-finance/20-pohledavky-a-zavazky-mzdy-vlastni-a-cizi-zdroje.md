@@ -16,12 +16,12 @@ Modelová Truhlárna Dub s.r.o. prodává stoly odběratelům, nakupuje od dodav
 
 Členění:
 
-- **podle splatnosti**: **krátkodobé** do jednoho roku (třída 3) a **dlouhodobé** nad jeden rok (dlouhodobé pohledávky ve třídě 0, dlouhodobé závazky a úvěry ve třídě 4),
+- **podle splatnosti**: **krátkodobé** do jednoho roku (třída 3) a **dlouhodobé** nad jeden rok (dlouhodobé pohledávky ve třídě 0, dlouhodobé závazky a úvěry ve třídě 4);
 - **podle subjektu**:
-  - **obchodní vztahy**: 311 Odběratelé, 321 Dodavatelé, 314 Poskytnuté zálohy, 324 Přijaté zálohy,
-  - **zaměstnanci**: 331 Zaměstnanci, 333 Ostatní závazky vůči zaměstnancům, 335 Pohledávky za zaměstnanci,
-  - **instituce sociálního a zdravotního pojištění**: 336,
-  - **stát**: 341 Daň z příjmů, 342 Ostatní přímé daně, 343 DPH, 345 Ostatní daně a poplatky,
+  - **obchodní vztahy**: 311 Odběratelé, 321 Dodavatelé, 314 Poskytnuté zálohy, 324 Přijaté zálohy;
+  - **zaměstnanci**: 331 Zaměstnanci, 333 Ostatní závazky vůči zaměstnancům, 335 Pohledávky za zaměstnanci;
+  - **instituce sociálního a zdravotního pojištění**: 336;
+  - **stát**: 341 Daň z příjmů, 342 Ostatní přímé daně, 343 DPH, 345 Ostatní daně a poplatky;
   - **společníci a ostatní**: 353 Pohledávky za upsaný základní kapitál, 364 Závazky ke společníkům, 378 a 379 Jiné pohledávky a závazky.
 
 > **Poznámka: odkud se berou čísla účtů.** Vyhláška předepisuje jen účtové třídy a skupiny, například skupinu 31 pro pohledávky z obchodních vztahů. Konkrétní účty, třeba 311 a 321, si firma volí ve svém účtovém rozvrhu. Většina firem používá stejná čísla, protože je tak znají účetní, programy i učebnice.
@@ -46,7 +46,7 @@ Pro rizikové pohledávky se tvoří **opravné položky** (559 / 391). Pohledá
 
 ## Účtování pohledávek a závazků vůči zaměstnancům, výpočet mzdy
 
-Mzda je nejčastější vztah se zaměstnanci. Vedle ní vznikají zálohy na pracovní cesty (335 / 211, vyúčtování 512 / 335), půjčky zaměstnancům nebo náhrada škody, třeba za manko (335 / 648).
+Mzda je nejčastější vztah se zaměstnanci (otázka [9](09-podnikatelsky-plan-dokumentace-maleho-podniku-dane-a.md)). Vedle ní vznikají zálohy na pracovní cesty (335 / 211, vyúčtování 512 / 335), půjčky zaměstnancům nebo náhrada škody, třeba za manko (335 / 648).
 
 **Výpočet mzdy:**
 
@@ -106,7 +106,7 @@ O rozdělení zisku rozhoduje valná hromada a účtuje se z účtu 431.
 
 ## Cizí zdroje
 
-Cizí zdroje jsou dluhy, které musí firma vrátit, často i s úrokem:
+Cizí zdroje jsou dluhy, které musí firma vrátit, často i s úrokem (otázka [26](26-financni-zdroje-podniku.md)):
 
 - **Rezervy** (45x): závazky s nejistou výší nebo dobou plnění, například na opravy majetku, záruky nebo soudní spory. Zákonné rezervy jsou daňově uznatelné.
 - **Dlouhodobé závazky** (47x): emitované dluhopisy, dlouhodobé přijaté zálohy, odložený daňový závazek.

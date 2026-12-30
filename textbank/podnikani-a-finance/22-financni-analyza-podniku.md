@@ -14,7 +14,7 @@ Modelová Truhlárna Dub s.r.o. chce od banky další úvěr. Banka nebude její
 
 Účelem je zjistit **finanční zdraví** podniku, tedy schopnost platit, růst a vytvářet hodnotu, odhalit slabá místa a připravit podklad pro rozhodování. Uživatelé:
 
-- **interní**: management (řízení, plánování), vlastníci (výnosnost vloženého kapitálu), zaměstnanci (stabilita firmy),
+- **interní**: management (řízení, plánování), vlastníci (výnosnost vloženého kapitálu), zaměstnanci (stabilita firmy);
 - **externí**: banky (bonita, schopnost splácet), investoři, dodavatelé a odběratelé (platební schopnost), stát (daně, dotace), konkurence.
 
 Postup:
@@ -31,7 +31,7 @@ Postup:
 - **Fundamentální analýza**: kvalitativní, posuzuje prostředí, odvětví a postavení firmy, opírá se o zkušenosti analytika.
 - **Technická analýza**: kvantitativní, pracuje s čísly z výkazů. Dělí se na **elementární metody** (absolutní, rozdílové a poměrové ukazatele a jejich soustavy) a **vyšší metody** (statistické a matematické modely).
 
-**Specifika**: data jsou historická a účetní, takže neukazují tržní hodnotu majetku. Rozvaha je snímek k jednomu dni a může být „vyfintěná“ (window dressing). Firmy se liší účetními metodami, výsledky zkresluje inflace a sezónnost. Žádný ukazatel nestačí sám, vypovídají až souvislosti.
+**Specifika**: data jsou historická a účetní, takže neukazují tržní hodnotu majetku. Rozvaha je snímek k jednomu dni a může být „vyfintěná“ (*window dressing*). Firmy se liší účetními metodami, výsledky zkresluje inflace a sezónnost. Žádný ukazatel nestačí sám, vypovídají až souvislosti.
 
 > **Z praxe: Lehman Brothers a rozvaha na jeden den.** Americká banka na konci čtvrtletí krátkodobě převáděla cenné papíry jiným bankám a účtovala to jako prodej, i když je za pár dní brala zpět. V polovině roku 2008 tak z rozvahy zmizelo asi 50 miliard dolarů a ukazatel zadlužení vypadal jako 12,1 místo 13,9. V září 2008 banka zkrachovala. Vyšetřovatel později ukázal, že sami zaměstnanci tomu v e-mailech říkali window dressing. Kdo by četl jen rozvahu ke konci čtvrtletí, nic by nepoznal.
 
@@ -48,13 +48,13 @@ Srovnávat lze jen srovnatelné: stejné období, stejné účetní metody, podo
 
 **Absolutní ukazatele** jsou položky výkazů v Kč:
 
-- **horizontální analýza**: změna položky v čase, absolutní (B<sub>t</sub> − B<sub>t−1</sub>) i relativní ((B<sub>t</sub> − B<sub>t−1</sub>) / B<sub>t−1</sub>); tržby vzrostly o 1 mil. Kč, tedy o 20 %,
+- **horizontální analýza**: změna položky v čase, absolutní (B<sub>t</sub> − B<sub>t−1</sub>) i relativní ((B<sub>t</sub> − B<sub>t−1</sub>) / B<sub>t−1</sub>); tržby vzrostly o 1 mil. Kč, tedy o 20 %;
 - **vertikální analýza**: podíl položky na celku, tedy struktura aktiv, pasiv nebo nákladů.
 
 **Rozdílové ukazatele (fondy finančních prostředků)** jsou rozdíly mezi skupinami aktiv a pasiv:
 
-- **čistý pracovní kapitál (ČPK)** = oběžná aktiva − krátkodobé závazky. Je to „finanční polštář“ financovaný dlouhodobými zdroji,
-- **čisté pohotové prostředky (ČPP)** = pohotové peníze − okamžitě splatné závazky,
+- **čistý pracovní kapitál (ČPK)** = oběžná aktiva − krátkodobé závazky. Je to „finanční polštář“ financovaný dlouhodobými zdroji;
+- **čisté pohotové prostředky (ČPP)** = pohotové peníze − okamžitě splatné závazky;
 - **čistý peněžní majetek (ČPM)** = oběžná aktiva − zásoby − krátkodobé závazky.
 
 > **Výpočet: polštář se dřevem a bez něj.** Truhlárna má oběžná aktiva 1,40 mil. Kč, z toho zásoby 0,60 mil., a krátkodobé závazky 0,78 mil. Čistý pracovní kapitál je 1,40 − 0,78 = 0,62 mil. Kč, což vypadá pohodlně. Čistý peněžní majetek je ale 1,40 − 0,60 − 0,78 = 0,02 mil. Kč. Kdyby dodavatelé chtěli zaplatit hned a dřevo nešlo prodat, zbylo by Tomášovi 20 000 Kč.
@@ -79,7 +79,7 @@ Poměrové ukazatele dávají do poměru dvě položky výkazů. Tím odstraní 
 | | ROE = čistý zisk / vlastní kapitál | 27,5 % | nad výnosem bezrizikových dluhopisů |
 | | ROS = čistý zisk / tržby | 7,0 % | podle oboru |
 
-> **Příklad: co z tabulky vyčte banka.** Truhlárna je zisková a její běžná likvidita leží v doporučeném pásmu, zadlužení je ale na horní hranici. Peníze od odběratelů přijdou za 30 dní, dodavatelům firma platí za 47 dní, takže ji zčásti financují dodavatelé. ROE je vyšší než ROA, protože cizí kapitál stojí méně, než kolik firma s jeho pomocí vydělá (**finanční páka**). Páka funguje i opačně: kdyby zisk klesl pod cenu úvěru, dluh by ztrátu vlastníka zvětšil.
+> **Příklad: co z tabulky vyčte banka.** Truhlárna je zisková a její běžná likvidita leží v doporučeném pásmu, zadlužení je ale na horní hranici. Peníze od odběratelů přijdou za 30 dní, dodavatelům firma platí za 47 dní, takže ji zčásti financují dodavatelé. ROE je vyšší než ROA, protože cizí kapitál stojí méně, než kolik firma s jeho pomocí vydělá (**finanční páka**, otázka [27](27-optimalizace-majetkove-a-financni-struktury-podniku.md)). Páka funguje i opačně: kdyby zisk klesl pod cenu úvěru, dluh by ztrátu vlastníka zvětšil.
 
 > **Poznámka: ROA se počítá dvojím způsobem.** Tady je v čitateli EBIT, aby výsledek nezávisel na zadlužení a daních. Někteří autoři dosazují čistý zisk, Truhlárně by pak vyšlo 418 200 / 3 800 000 = 11,0 %. Srovnávat lze jen hodnoty spočítané stejně.
 
@@ -103,7 +103,9 @@ Modely shrnou několik vážených poměrových ukazatelů do jednoho čísla ja
 
 Pyramidová soustava rozkládá vrcholový ukazatel na dílčí ukazatele, které ho ovlivňují, a ukazuje příčiny změn. Vazby mohou být **aditivní** (součet) nebo **multiplikativní** (součin). Nejznámější je **Du Pontův rozklad** rentability vlastního kapitálu:
 
-ROE = čistý zisk / tržby × tržby / aktiva × aktiva / vlastní kapitál = 7,0 % × 1,58 × 2,5 = 27,5 %
+$$\text{ROE} = \frac{\text{čistý zisk}}{\text{tržby}} \times \frac{\text{tržby}}{\text{aktiva}} \times \frac{\text{aktiva}}{\text{vlastní kapitál}}$$
+
+U Truhlárny vychází 7,0 % × 1,58 × 2,5 = 27,5 %.
 
 ![Du Pontův rozklad ROE Truhlárny](../../assets/grafy/PaF_22_dupont.png)
 

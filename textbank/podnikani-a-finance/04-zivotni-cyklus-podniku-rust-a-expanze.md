@@ -8,7 +8,7 @@
 
 *Osnova: fáze životního cyklu → vývojová stádia podnikání → růst a jeho formy, financování a tempo → Greinerův model → expanze, její druhy, motivy a formy vstupu.*
 
-Když modelová Truhlárna Dub dostala zakázku na vybavení dvaceti bytů v novém domě, vypadalo to jako vrchol úspěchu. Tomáš musel koupit dřevo na půl roku dopředu, přijmout dva truhláře a pronajmout druhou halu. Developer ale platil až po předání celého domu. Truhlárna měla plnou knihu zakázek a zisk na papíře, a přesto jí v září chyběly peníze na mzdy. Ekonomové tomu říkají **předimenzovaný růst** (overtrading). Patří k nejčastějším důvodům, proč zanikají firmy, kterým se daří. Jak má tedy firma růst, aby vlastní úspěch přežila?
+Když modelová Truhlárna Dub dostala zakázku na vybavení dvaceti bytů v novém domě, vypadalo to jako vrchol úspěchu. Tomáš musel koupit dřevo na půl roku dopředu, přijmout dva truhláře a pronajmout druhou halu. Developer ale platil až po předání celého domu. Truhlárna měla plnou knihu zakázek a zisk na papíře, a přesto jí v září chyběly peníze na mzdy. Ekonomové tomu říkají **předimenzovaný růst** (*overtrading*). Patří k nejčastějším důvodům, proč zanikají firmy, kterým se daří. Jak má tedy firma růst, aby vlastní úspěch přežila?
 
 ## Životní cyklus podniku: základní charakteristika a stručné vymezení fází
 
@@ -32,18 +32,18 @@ Existence podniku je **časově ohraničená** začátkem a koncem podnikatelsk�
 
 U zániku je nutné odlišit **zrušení**, které zániku věcně i časově předchází, od samotného **zániku**. Zrušení může být:
 
-- **dobrovolné**: rozhodne o něm orgán společnosti, například při fúzi, rozdělení, převodu jmění na společníka nebo změně právní formy; jde o zrušení **bez likvidace**, protože jmění přechází na právního nástupce,
+- **dobrovolné**: rozhodne o něm orgán společnosti, například při fúzi, rozdělení, převodu jmění na společníka nebo změně právní formy; jde o zrušení **bez likvidace**, protože jmění přechází na právního nástupce;
 - **nedobrovolné**: rozhodne soud na návrh státního orgánu nebo osoby s právním zájmem; obvykle následuje **likvidace**, protože právní nástupce není.
 
 ## Vývojová stádia podnikání
 
 Na podnikání se lze dívat i jako na **proces**, který má šest stádií. Každé má jiné úkoly a vyžaduje od podnikatele jiné schopnosti:
 
-1. **prolog**: projevuje se zájem o podnikání, formuluje se vize a hodnotí se výhody a nevýhody podnikání,
-2. **start**: rozhodnutí o právní formě, založení podniku a jeho umístění na trhu (otázka [7](07-rozhodnuti-o-zahajeni-podnikani-pravni-forma-financovani.md)),
-3. **přežití**: tvorba zisku, kladný cash flow a řízení rizika; tady zaniká nejvíc nových firem,
-4. **růst**: úvaha o změně právní formy, ocenění podniku a variantní strategie růstu,
-5. **expanze (internacionalizace)**: zahájení a udržení exportu, podnikání na mezinárodních trzích a koncentrace,
+1. **prolog**: projevuje se zájem o podnikání, formuluje se vize a hodnotí se výhody a nevýhody podnikání;
+2. **start**: rozhodnutí o právní formě, založení podniku a jeho umístění na trhu (otázka [7](07-rozhodnuti-o-zahajeni-podnikani-pravni-forma-financovani.md));
+3. **přežití**: tvorba zisku, kladný cash flow a řízení rizika; tady zaniká nejvíc nových firem;
+4. **růst**: úvaha o změně právní formy, ocenění podniku a variantní strategie růstu;
+5. **expanze (internacionalizace)**: zahájení a udržení exportu, podnikání na mezinárodních trzích a koncentrace;
 6. **epilog**: rozhodnutí o ukončení podnikání, dobrovolném, nebo nedobrovolném, případně předání nástupci.
 
 > **Příklad: čtyři stádia Tomáše Duba.** Tomáš se vyučil truhlářem a u cizího ponku přemýšlel o vlastní dílně (prolog). Začal jako OSVČ s řemeslnou živností v garáži (start). Dva roky sháněl stálé zákazníky a hlídal, aby měl na nájem (přežití). Po třech letech přešel na s.r.o. se základním kapitálem 200 000 Kč, protože větší zakázky znamenaly i větší riziko (růst).
@@ -54,7 +54,7 @@ Na podnikání se lze dívat i jako na **proces**, který má šest stádií. Ka
 
 **Formy růstu:**
 
-- **interní (organický) růst**: z vlastních sil, stále účinnějším využíváním výrobních faktorů, novými výrobky, zákazníky a investicemi do kapacit; je pomalejší, ale lépe řízený,
+- **interní (organický) růst**: z vlastních sil, stále účinnějším využíváním výrobních faktorů, novými výrobky, zákazníky a investicemi do kapacit; je pomalejší, ale lépe řízený;
 - **externí růst**: spojením s jinými podniky. **Fúze** sloučením znamená, že jedna společnost zanikne a přejde do druhé, fúze splynutím, že obě zaniknou a vznikne nová. **Akvizice** je převzetí kontroly nákupem podílu. Patří sem i **strategické aliance a společné podniky**. Externí růst je rychlý, ale nese riziko integrace a vyšší potřebu kapitálu.
 
 Podle směru se rozlišuje růst **horizontální** (truhlárna koupí jinou truhlárnu), **vertikální** (truhlárna koupí pilu, nebo síť studií kuchyní) a **diverzifikace** do jiného oboru.
@@ -93,28 +93,28 @@ Krize si lze zapamatovat zkratkou **V-A-K-B**: vedení, autonomie, kontrola, byr
 
 **Druhy expanze:**
 
-- **geografická**: **transregionální marketingová** (výrobky se prodávají v dalších regionech země, výroba zůstává na místě), **mezinárodní marketingová** (export) a **mezinárodní podnikání** (výroba v několika zemích kvůli úsporám logistických a výrobních nákladů),
+- **geografická**: **transregionální marketingová** (výrobky se prodávají v dalších regionech země, výroba zůstává na místě), **mezinárodní marketingová** (export) a **mezinárodní podnikání** (výroba v několika zemích kvůli úsporám logistických a výrobních nákladů);
 - **sortimentní (segmentová)**: rozšíření nabídky výrobků nebo služeb pro nové segmenty.
 
 **Motivy** vstupu na nové trhy:
 
-- **aktivní**: ziskovost, unikátní výrobky, úspory z rozsahu, image mezinárodní firmy,
+- **aktivní**: ziskovost, unikátní výrobky, úspory z rozsahu, image mezinárodní firmy;
 - **pasivní**: konkurenční tlaky, nadvýroba, klesající domácí prodeje, přebytečná kapacita, nasycený domácí trh.
 
 **Formy vstupu** se řadí podle rostoucího kapitálu, rizika a kontroly jako schody:
 
-1. **nepřímý export** přes prostředníka: malé riziko, ale žádná znalost zákazníka,
-2. **přímý export**: vlastní kontakt s partnerem v zahraničí, vyšší riziko i marže,
-3. **licence a franšízing**: partner využívá know-how a značku za poplatek (McDonald's),
-4. **smluvní výroba a strategické aliance**,
-5. **společný podnik (joint venture)** s místním partnerem,
+1. **nepřímý export** přes prostředníka: malé riziko, ale žádná znalost zákazníka;
+2. **přímý export**: vlastní kontakt s partnerem v zahraničí, vyšší riziko i marže;
+3. **licence a franšízing**: partner využívá know-how a značku za poplatek (McDonald's);
+4. **smluvní výroba a strategické aliance**;
+5. **společný podnik (joint venture)** s místním partnerem;
 6. **přímá zahraniční investice**: vlastní dceřiná společnost nebo akvizice místní firmy s nejvyšší kontrolou i rizikem.
 
 > **Z praxe: Kofola.** Český výrobce limonád rostl z vlastních sil i spojováním. V roce 2008 se sloučil s polskou společností Hoop a později převzal slovinského výrobce minerální vody Radenska. Místo budování vlastních závodů v cizině tak získal zavedené značky i zákazníky.
 
-Truhlárna stojí na prvních dvou schodech. Kuchyně do Rakouska dodává přes rakouské studio, což je nepřímý export. Stoly do Bavorska a vybavení rakouského hotelu prodává sama, tedy přímo (otázka [25](25-financni-system-financni-trhy-a-derivaty-v-podnikove-praxi.md)).
+Truhlárna stojí na prvních dvou schodech. Kuchyně do Rakouska dodává přes rakouské studio, což je nepřímý export. Stoly do Bavorska a vybavení rakouského hotelu prodává sama, tedy přímo.
 
-Podnik vstupující na zahraniční trh musí počítat s bariérami: jazyk, právní podmínky, kurzová rizika, vzdálenost, obchodní zvyklosti, politická situace, kupní síla obyvatel a místní konkurence. Pomáhají **proexportní instituce**: agentura CzechBusiness (od 1. 8. 2026 sloučený CzechTrade a CzechInvest), Česká exportní banka a EGAP, hospodářská komora a zastupitelské úřady. S expanzí souvisí i **koncentrace a spolupráce podniků** v klastrech, koncernech a holdingech.
+Podnik vstupující na zahraniční trh musí počítat s bariérami: jazyk, právní podmínky, kurzová rizika (otázka [25](25-financni-system-financni-trhy-a-derivaty-v-podnikove-praxi.md)), vzdálenost, obchodní zvyklosti, politická situace, kupní síla obyvatel a místní konkurence. Pomáhají **proexportní instituce**: agentura CzechBusiness (od 1. 8. 2026 sloučený CzechTrade a CzechInvest), Česká exportní banka a EGAP, hospodářská komora a zastupitelské úřady. S expanzí souvisí i **koncentrace a spolupráce podniků** v klastrech, koncernech a holdingech.
 
 **Častá chyba:** považovat zrušení a zánik za totéž. Podnik se nejdřív zruší a zanikne až výmazem z rejstříku; mezi tím může proběhnout likvidace. Druhá chyba je vnímat růst jako bezpečnou fázi. Právě v růstu podnik nejčastěji narazí na nedostatek hotovosti a na krizi řízení.
 

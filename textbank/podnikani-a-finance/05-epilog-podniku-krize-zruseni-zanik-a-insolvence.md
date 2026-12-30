@@ -14,17 +14,17 @@ Společnost s ručením omezeným ručí za dluhy svým majetkem, ne majetkem je
 
 Epilog je šesté stádium podnikání (otázka [4](04-zivotni-cyklus-podniku-rust-a-expanze.md)). Úvahy o konci přicházejí nejčastěji při negativním vývoji. Pozná se podle těchto znaků:
 
-- dlouhodobý pokles objemu výroby,
-- opakované ztráty,
-- dlouhodobá platební neschopnost,
-- zvýšená potřeba kapitálu a špatná kapitálová struktura,
+- dlouhodobý pokles objemu výroby;
+- opakované ztráty;
+- dlouhodobá platební neschopnost;
+- zvýšená potřeba kapitálu a špatná kapitálová struktura;
 - nepříznivé sociální klima.
 
 Epilog ale nemusí znamenat krizi. Důvodem může být odchod zakladatele do důchodu, chybějící nástupce v rodinné firmě nebo výhodná nabídka na prodej.
 
 **Rozhodnutí o znovuoživení** vede ke dvěma typům opatření:
 
-- **restrukturalizace**: změna organizační, majetkové nebo kapitálové struktury, například prodej nepotřebného majetku nebo převod dluhu na vlastní kapitál,
+- **restrukturalizace**: změna organizační, majetkové nebo kapitálové struktury, například prodej nepotřebného majetku nebo převod dluhu na vlastní kapitál;
 - **sanace**: soubor organizačních a finančních opatření, který má obnovit výkonnost a prosperitu. Vychází vždy z rozboru příčin potíží a funguje jen tehdy, přijde-li **včas**.
 
 Konkrétní kroky sanace jsou nová obchodní strategie, nová organizace a odměňování, lepší hospodaření s pohledávkami a zásobami, prodej aktiv, nové zdroje financování, snížení nebo odložení výdajů a dohoda o pokutách a penále. 
@@ -59,10 +59,10 @@ Od roku 2023 může životaschopný podnik ve finančních potížích využít 
 
 **Legislativa:**
 
-- zákon č. 89/2012 Sb., občanský zákoník: zrušení a zánik právnické osoby (§ 168 a násl., důvody zrušení § 171–173), likvidace (§ 187 a násl.),
-- zákon č. 90/2012 Sb., o obchodních korporacích (§ 93),
-- zákon č. 125/2008 Sb., o přeměnách obchodních společností a družstev,
-- zákon č. 182/2006 Sb., insolvenční zákon, který od roku 2008 nahradil nedostatečný zákon o konkursu a vyrovnání,
+- zákon č. 89/2012 Sb., občanský zákoník: zrušení a zánik právnické osoby (§ 168 a násl., důvody zrušení § 171–173), likvidace (§ 187 a násl.);
+- zákon č. 90/2012 Sb., o obchodních korporacích (§ 93);
+- zákon č. 125/2008 Sb., o přeměnách obchodních společností a družstev;
+- zákon č. 182/2006 Sb., insolvenční zákon, který od roku 2008 nahradil nedostatečný zákon o konkursu a vyrovnání;
 - u živnostníka živnostenský zákon: oprávnění zaniká oznámením o ukončení, smrtí nebo rozhodnutím úřadu.
 
 ![Cesty ke zrušení a zániku podniku](../../assets/grafy/PaF_05_zanik.png)
@@ -75,10 +75,10 @@ Od roku 2023 může životaschopný podnik ve finančních potížích využít 
 
 **Postup likvidace:**
 
-1. vstup do likvidace s dodatkem „v likvidaci“, jmenování likvidátora, zápis do rejstříku,
-2. oznámení věřitelům, zahajovací rozvaha, soupis jmění,
-3. zpeněžení majetku, vymožení pohledávek, splnění dluhů; zjistí-li likvidátor **úpadek**, musí podat **insolvenční návrh**,
-4. zpráva o průběhu a rozdělení **likvidačního zůstatku** mezi společníky,
+1. vstup do likvidace s dodatkem „v likvidaci“, jmenování likvidátora, zápis do rejstříku;
+2. oznámení věřitelům, zahajovací rozvaha, soupis jmění;
+3. zpeněžení majetku, vymožení pohledávek, splnění dluhů; zjistí-li likvidátor **úpadek**, musí podat **insolvenční návrh**;
+4. zpráva o průběhu a rozdělení **likvidačního zůstatku** mezi společníky;
 5. návrh na **výmaz** z obchodního rejstříku.
 
 Tomáš by tedy mohl Truhlárnu dobrovolně zlikvidovat, jen **dokud majetek pokryje dluhy**. Pak už by ho čekala insolvence.
@@ -87,7 +87,7 @@ Tomáš by tedy mohl Truhlárnu dobrovolně zlikvidovat, jen **dokud majetek pok
 
 **Insolvenční zákon** má zajistit co nejvyšší a poměrné uspokojení věřitelů dlužníka v úpadku. **Úpadek** má dvě formy:
 
-- **platební neschopnost** se týká všech dlužníků: dlužník má **více věřitelů**, závazky **více než 30 dnů po splatnosti** a není schopen je plnit; to se předpokládá, když zastavil platby podstatné části závazků nebo je neplní déle než 3 měsíce po splatnosti,
+- **platební neschopnost** se týká všech dlužníků: dlužník má **více věřitelů**, závazky **více než 30 dnů po splatnosti** a není schopen je plnit; to se předpokládá, když zastavil platby podstatné části závazků nebo je neplní déle než 3 měsíce po splatnosti;
 - **předlužení** se týká jen právnických osob a podnikatelů: dlužník má více věřitelů a souhrn **všech** závazků, splatných i nesplatných, převyšuje hodnotu majetku; přihlíží se i k tomu, zda lze podnik dál provozovat.
 
 Insolvenční návrh podává dlužník, a to **bez zbytečného odkladu**, nebo věřitel. Návrh se zveřejní v **insolvenčním rejstříku**, soud rozhodne o úpadku, ustanoví insolvenčního správce, věřitelé přihlásí pohledávky a soud pak rozhodne o způsobu řešení:
@@ -104,10 +104,10 @@ Insolvenční návrh podává dlužník, a to **bez zbytečného odkladu**, nebo
 
 Cílem analýzy je **včas** rozpoznat, že podnik míří k platební neschopnosti nebo předlužení.
 
-- **finanční analýza** (otázka [22](22-financni-analyza-podniku.md)): běžná likvidita pod 1, rostoucí zadluženost, záporná rentabilita, dlouhodobě záporný provozní cash flow, prodlužující se obrat pohledávek, **záporný vlastní kapitál** jako signál předlužení,
-- **test platební neschopnosti**: závazky po splatnosti (víc než 30 dnů, víc než 3 měsíce), počet věřitelů, exekuce, plán cash flow na další měsíce,
-- **test předlužení**: srovnání všech závazků s **reálnou**, ne účetní hodnotou majetku,
-- **bankrotní modely**: **Altmanovo Z-skóre** (Z > 2,99 prosperita, 1,81–2,99 šedá zóna, pod 1,81 vážné ohrožení), **index IN05** pro české podniky (nad 1,6 podnik tvoří hodnotu, 0,9–1,6 šedá zóna, pod 0,9 hrozí bankrot), Taflerův model a Kralickův Quicktest,
+- **finanční analýza** (otázka [22](22-financni-analyza-podniku.md)): běžná likvidita pod 1, rostoucí zadluženost, záporná rentabilita, dlouhodobě záporný provozní cash flow, prodlužující se obrat pohledávek, **záporný vlastní kapitál** jako signál předlužení;
+- **test platební neschopnosti**: závazky po splatnosti (víc než 30 dnů, víc než 3 měsíce), počet věřitelů, exekuce, plán cash flow na další měsíce;
+- **test předlužení**: srovnání všech závazků s **reálnou**, ne účetní hodnotou majetku;
+- **bankrotní modely**: **Altmanovo Z-skóre** (Z > 2,99 prosperita, 1,81–2,99 šedá zóna, pod 1,81 vážné ohrožení), **index IN05** pro české podniky (nad 1,6 podnik tvoří hodnotu, 0,9–1,6 šedá zóna, pod 0,9 hrozí bankrot), Taflerův model a Kralickův Quicktest;
 - **nefinanční signály**: odchody zkušených lidí, ztráta velkého zákazníka, dodavatelé chtějí platbu předem.
 
 > **Výpočet: je Truhlárna předlužená?** Účetně má aktiva 3,8 mil. Kč a závazky 2,28 mil. Kč (úvěr 1,5 mil. a krátkodobé závazky 0,78 mil.). Rozdíl 1,52 mil. Kč je vlastní kapitál, předlužená tedy není. Kdyby se ale majetek dal prodat jen za polovinu, zbylo by 1,9 mil. Kč a 380 000 Kč dluhů by nebylo z čeho zaplatit. Proto rozhoduje reálná hodnota, ne účetní.

@@ -31,8 +31,8 @@ Inventarizace ověřuje, že účetnictví zobrazuje skutečnost.
 
 Výsledkem je **inventurní soupis** a porovnání se stavem v účetnictví. **Inventarizační rozdíly** se zaúčtují do období, za které se inventarizace provádí:
 
-- **manko** (chybí zásoby nebo majetek): v mezích norem přirozených úbytků do spotřeby (501 / 112), nad normy jako škoda (549 / 112) a případná náhrada od odpovědné osoby 335 / 648,
-- **schodek** (chybí peníze nebo ceniny): 335 / 211, nebo 569 / 211,
+- **manko** (chybí zásoby nebo majetek): v mezích norem přirozených úbytků do spotřeby (501 / 112), nad normy jako škoda (549 / 112) a případná náhrada od odpovědné osoby 335 / 648;
+- **schodek** (chybí peníze nebo ceniny): 335 / 211, nebo 569 / 211;
 - **přebytek**: u zásob snižuje spotřebu (112 / 501), přebytek v pokladně je výnos (211 / 668).
 
 > **Příklad: chybí půl kubíku fošen.** Účetní eviduje na skladě o půl kubíku dřeva víc, než Tomáš napočítal. Chybí tedy materiál za 18 500 Kč. Dřevo sesychá a část se ztratí prořezem, proto má firma stanovenou normu přirozených úbytků a rozdíl se do ní vešel. Zaúčtuje se jako spotřeba 501 / 112 a daňově je uznatelný. Kdyby chybělo pět kubíků, šlo by o manko nad normu (549 / 112) a Tomáš by musel hledat, kdo za ně odpovídá.
@@ -41,11 +41,11 @@ Výsledkem je **inventurní soupis** a porovnání se stavem v účetnictví. **
 
 **Před uzavřením účtů** se zaúčtují operace, které věrně přiřadí náklady a výnosy danému roku:
 
-- **odpisy** dlouhodobého majetku za rok (551 / 08x),
-- **časové rozlišení**: náklady příštích období (381, pojistné zaplacené na rok dopředu), výdaje příštích období (383), výnosy příštích období (384), příjmy příštích období (385),
-- **dohadné položky**: náklad je jistý, ale faktura ještě nepřišla (502 / 389),
-- **rezervy** (například na opravu stroje) a **opravné položky** (k pochybným pohledávkám nebo zastaralým zásobám),
-- **kurzové rozdíly** z přepočtu pohledávek, závazků a deviz kurzem ČNB k 31. 12. (563 / 663),
+- **odpisy** dlouhodobého majetku za rok (551 / 08x);
+- **časové rozlišení**: náklady příštích období (381, pojistné zaplacené na rok dopředu), výdaje příštích období (383), výnosy příštích období (384), příjmy příštích období (385);
+- **dohadné položky**: náklad je jistý, ale faktura ještě nepřišla (502 / 389);
+- **rezervy** (například na opravu stroje) a **opravné položky** (k pochybným pohledávkám nebo zastaralým zásobám);
+- **kurzové rozdíly** z přepočtu pohledávek, závazků a deviz kurzem ČNB k 31. 12. (563 / 663);
 - **daň z příjmů** splatná a odložená (591 / 341, 592 / 481).
 
 > **Příklad: faktura za elektřinu přijde až v lednu.** V prosinci Truhlárna spotřebovala proud asi za 12 000 Kč, vyúčtování ale dostane v lednu. Náklad patří do prosince, kdy stroje běžely, a proto ho účetní odhadne a zaúčtuje 502 / 389. V lednu dorazí faktura na 12 400 Kč. Dohadná položka se zruší a rozdíl 400 Kč zůstane v nákladech nového roku. Bez ní by letošní zisk vyšel o 12 000 Kč vyšší, než jaký doopravdy byl.
@@ -61,10 +61,10 @@ Výsledkem je **inventurní soupis** a porovnání se stavem v účetnictví. **
 
 Účetnictví měří skutečné hospodaření, zákon č. 586/1992 Sb., o daních z příjmů, určuje, z čeho se platí daň. U účetních jednotek je výchozím bodem **účetní výsledek hospodaření** (§ 23), který se upravuje:
 
-- **daňově uznatelné náklady** (§ 24): vynaložené na dosažení, zajištění a udržení zdanitelných příjmů, prokázané a v zákonné výši (daňové odpisy, mzdy, zákonné rezervy a opravné položky),
-- **daňově neuznatelné náklady** (§ 25): reprezentace, pokuty a penále od úřadů, manka a škody nad náhrady, účetní odpisy nad daňové, tvorba ostatních rezerv, dary; přičítají se k základu,
-- **výnosy osvobozené nebo nezahrnované**: například dividendy od dceřiné společnosti s podílem aspoň 10 % držené aspoň 12 měsíců; odečítají se,
-- **odčitatelné položky** (§ 34): **daňová ztráta** minulých let (až 5 let dopředu, od roku 2020 i 2 roky zpětně), odpočet na **výzkum a vývoj** a na **podporu odborného vzdělávání**,
+- **daňově uznatelné náklady** (§ 24): vynaložené na dosažení, zajištění a udržení zdanitelných příjmů, prokázané a v zákonné výši (daňové odpisy, mzdy, zákonné rezervy a opravné položky);
+- **daňově neuznatelné náklady** (§ 25): reprezentace, pokuty a penále od úřadů, manka a škody nad náhrady, účetní odpisy nad daňové, tvorba ostatních rezerv, dary; přičítají se k základu;
+- **výnosy osvobozené nebo nezahrnované**: například dividendy od dceřiné společnosti s podílem aspoň 10 % držené aspoň 12 měsíců; odečítají se;
+- **odčitatelné položky** (§ 34): **daňová ztráta** minulých let (až 5 let dopředu, od roku 2020 i 2 roky zpětně), odpočet na **výzkum a vývoj** a na **podporu odborného vzdělávání**;
 - **dary** (§ 20): odečtou se dary na veřejně prospěšné účely, každý v hodnotě aspoň 2 000 Kč. Strop je 10 % základu, pro období skončená do 28. 2. 2027 dočasně 30 %, tedy i za rok 2026.
 
 ## Finanční výkazy: rozvaha, výkaz zisku a ztráty, cash flow
@@ -108,9 +108,9 @@ Výsledkem je **inventurní soupis** a porovnání se stavem v účetnictví. **
 
 **Zaúčtování:**
 
-- splatná daň za rok: **591 Daň z příjmů splatná / 341 Daň z příjmů** (121 800 Kč),
-- zaplacení: **341 / 221**,
-- zálohy v dalším roce se platí podle poslední známé daňové povinnosti: do 30 000 Kč žádné, do 150 000 Kč **pololetní 40 %**, nad 150 000 Kč **čtvrtletní 25 %**. Truhlárna zaplatí v roce 2027 dvě zálohy po 48 720 Kč (341 / 221),
+- splatná daň za rok: **591 Daň z příjmů splatná / 341 Daň z příjmů** (121 800 Kč);
+- zaplacení: **341 / 221**;
+- zálohy v dalším roce se platí podle poslední známé daňové povinnosti: do 30 000 Kč žádné, do 150 000 Kč **pololetní 40 %**, nad 150 000 Kč **čtvrtletní 25 %**. Truhlárna zaplatí v roce 2027 dvě zálohy po 48 720 Kč (341 / 221);
 - **odložená daň** z dočasných rozdílů, například mezi účetními a daňovými odpisy: 592 / 481.
 
 **Lhůty**: přiznání se podává a daň se platí do **1. 4.**, při elektronickém podání do **1. 5.** a s daňovým poradcem nebo při povinném auditu do **1. 7.** Právnická osoba s datovou schránkou podává elektronicky.

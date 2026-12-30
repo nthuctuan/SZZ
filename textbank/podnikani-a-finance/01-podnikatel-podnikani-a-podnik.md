@@ -14,9 +14,9 @@ Tomáš Dub se vyučil truhlářem a několik let pracoval ve velké stolárně.
 
 Jednotná definice podnikání neexistuje, protože ekonom, psycholog i právník zdůrazní něco jiného:
 
-- **ekonomické pojetí**: podnikání spojuje ekonomické zdroje tak, aby vzrostla jejich původní hodnota; měřítkem je zisk,
-- **psychologické pojetí**: podnikání pohání potřeba něčeho dosáhnout, osamostatnit se a seberealizovat,
-- **sociologické pojetí**: podnikání vytváří blahobyt pro zúčastněné, pracovní místa a lepší využití zdrojů,
+- **ekonomické pojetí**: podnikání spojuje ekonomické zdroje tak, aby vzrostla jejich původní hodnota; měřítkem je zisk;
+- **psychologické pojetí**: podnikání pohání potřeba něčeho dosáhnout, osamostatnit se a seberealizovat;
+- **sociologické pojetí**: podnikání vytváří blahobyt pro zúčastněné, pracovní místa a lepší využití zdrojů;
 - **právní pojetí**: soustavná činnost provozovaná samostatně, vlastním jménem a na vlastní odpovědnost za účelem dosažení zisku (§ 2 živnostenského zákona).
 
 Všechna pojetí se potkávají ve třech věcech: podnikatel vytváří hodnotu, rozhoduje sám a nese riziko, že se mu to nepovede. Tomáš platí desky a nářadí dřív, než ví, jestli stůl někdo koupí. Zaměstnanec dostane mzdu, i když se výrobky neprodají, a tím se podnikání liší od zaměstnání.
@@ -27,17 +27,17 @@ Literatura rozlišuje ještě užší a širší přístup. Užší chápe podni
 
 Slovo podnikatel pochází z francouzštiny a ve středověku znamenalo prostředníka obchodu. Ekonomové pak přidávali, co podnikatel dělá:
 
-- **R. Cantillon** (kolem roku 1730): nakupuje za známou cenu a prodává za nejistou, tedy **nese riziko**,
-- **J. B. Say**: **kombinuje výrobní faktory** a liší se tím od pouhého investora,
-- **J. A. Schumpeter**: je **inovátor**, jehož nové kombinace vytlačují staré, tzv. **tvůrčí destrukce**,
+- **R. Cantillon** (kolem roku 1730): nakupuje za známou cenu a prodává za nejistou, tedy **nese riziko**;
+- **J. B. Say**: **kombinuje výrobní faktory** a liší se tím od pouhého investora;
+- **J. A. Schumpeter**: je **inovátor**, jehož nové kombinace vytlačují staré, tzv. **tvůrčí destrukce**;
 - **I. Kirzner**: je **všímavý** a vidí příležitost, kterou ostatní přehlédli.
 
 ## Podnikatel: pět znaků, které musí platit najednou
 
 U zkoušky se nejlépe obhajuje právní vymezení. Občanský zákoník (zákon č. 89/2012 Sb.) nabízí tři cesty:
 
-- **§ 420 odst. 1**: podnikatelem je, kdo samostatně vykonává na vlastní účet a odpovědnost výdělečnou činnost živnostenským nebo obdobným způsobem se záměrem činit tak soustavně za účelem dosažení zisku,
-- **§ 420 odst. 2**: pro účely ochrany spotřebitele je podnikatelem i ten, kdo uzavírá smlouvy v souvislosti se svou obchodní nebo výrobní činností nebo při samostatném výkonu povolání,
+- **§ 420 odst. 1**: podnikatelem je, kdo samostatně vykonává na vlastní účet a odpovědnost výdělečnou činnost živnostenským nebo obdobným způsobem se záměrem činit tak soustavně za účelem dosažení zisku;
+- **§ 420 odst. 2**: pro účely ochrany spotřebitele je podnikatelem i ten, kdo uzavírá smlouvy v souvislosti se svou obchodní nebo výrobní činností nebo při samostatném výkonu povolání;
 - **§ 421**: podnikatelem je osoba zapsaná v obchodním rejstříku; má se za to, že je jím i ten, kdo má k podnikání živnostenské nebo jiné oprávnění.
 
 Z první definice plyne pět znaků: **samostatnost, vlastní účet a odpovědnost, výdělečnost, soustavnost a záměr dosáhnout zisku**. Když chybí jediný, o podnikání nejde.
@@ -46,7 +46,7 @@ Z první definice plyne pět znaků: **samostatnost, vlastní účet a odpovědn
 
 Podnikatelem může být:
 
-- **fyzická osoba**, obvykle **OSVČ** s živnostenským oprávněním: živnosti jsou **ohlašovací** (volné, řemeslné, vázané) a **koncesované**. Tomáš začínal s řemeslnou živností, ke které potřeboval výuční list,
+- **fyzická osoba**, obvykle **OSVČ** s živnostenským oprávněním: živnosti jsou **ohlašovací** (volné, řemeslné, vázané) a **koncesované**. Tomáš začínal s řemeslnou živností, ke které potřeboval výuční list;
 - **právnická osoba**, hlavně obchodní korporace podle zákona č. 90/2012 Sb. Po třech letech Tomáš založil s.r.o., aby za dluhy firmy neručil celým svým majetkem.
 
 Co dělá podnikatele úspěšným? Základem je **podnikavost**, která se skládá z **dispozic** (znalosti a dovednosti) a **osobních vlastností**. Ty se dělí na **specifické**, které úspěch přímo ovlivňují (potřeba výkonu, přesvědčení, že výsledek závisí na vlastním jednání, snášení nejistoty, vytrvalost, tvořivost), a **nespecifické**, například temperament. Tomáš uměl vyrobit skříň, ale první rok neuměl stanovit cenu tak, aby zaplatila i jeho vlastní čas.
@@ -55,15 +55,15 @@ Co dělá podnikatele úspěšným? Základem je **podnikavost**, která se skl�
 
 Nejjednodušeji je podnik místo, kde se **vstupy** (práce, stroje, materiál, informace) **mění ve výstupy**, tedy výrobky a služby. Přesná definice zní: **podnik je ekonomicky a právně samostatná jednotka, která existuje za účelem podnikání.**
 
-- **ekonomická samostatnost**: vlastník rozhoduje, co a jak se vyrábí, a nese výsledek hospodaření,
+- **ekonomická samostatnost**: vlastník rozhoduje, co a jak se vyrábí, a nese výsledek hospodaření;
 - **právní samostatnost**: podnik uzavírá smlouvy, má práva a povinnosti a vystupuje pod svou obchodní firmou.
 
 Podnik dále sdružuje výrobní faktory a hospodaří na vlastní riziko. Jeho výsledek se měří ziskem nebo ztrátou.
 
 Tři právní pojmy se v běžné řeči pletou a u zkoušky je potřeba je držet od sebe:
 
-- **obchodní závod** (§ 502 OZ): organizovaný soubor jmění, který podnikatel vytvořil a který slouží k jeho činnosti; je to věc, kterou lze prodat nebo pronajmout,
-- **obchodní korporace**: právnická osoba, která závod provozuje (s.r.o., a.s., v.o.s., k.s., družstvo),
+- **obchodní závod** (§ 502 OZ): organizovaný soubor jmění, který podnikatel vytvořil a který slouží k jeho činnosti; je to věc, kterou lze prodat nebo pronajmout;
+- **obchodní korporace**: právnická osoba, která závod provozuje (s.r.o., a.s., v.o.s., k.s., družstvo);
 - **obchodní firma**: jméno, pod kterým je podnikatel zapsán v obchodním rejstříku.
 
 > **Příklad: tři pojmy na jedné truhlárně.** Korporací je společnost s ručením omezeným, která podepisuje smlouvy a dluží bance. Závodem je dílna se stroji, zásobou desek, smlouvami a zákazníky. Firmou je název „Truhlárna Dub s.r.o.“ v rejstříku. Kdyby prodal závod, společnost by mu zůstala.
@@ -72,10 +72,10 @@ Tři právní pojmy se v běžné řeči pletou a u zkoušky je potřeba je drž
 
 Podnik neexistuje jen kvůli majiteli. Kdyby truhlárna zavřela, přijdou o práci zaměstnanci, dodavatel desek o odběratele a obec o část daní. Podnik proto plní pět funkcí:
 
-- **výrobní**: vyrábí statky a služby pro trh,
-- **ekonomická**: vytváří zisk a hodnotu pro vlastníky a obnovuje kapitál,
-- **sociální**: dává lidem práci, mzdu a možnost rozvoje,
-- **ekologická**: šetrně zachází se zdroji a s okolím,
+- **výrobní**: vyrábí statky a služby pro trh;
+- **ekonomická**: vytváří zisk a hodnotu pro vlastníky a obnovuje kapitál;
+- **sociální**: dává lidem práci, mzdu a možnost rozvoje;
+- **ekologická**: šetrně zachází se zdroji a s okolím;
 - **společenská**: platí daně, rozvíjí region a nese odpovědnost vůči okolí (CSR).
 
 Od nich se odlišují **podnikové funkce**, tedy činnosti uvnitř podniku: zásobování, výroba, odbyt, financování, personální činnost, investice, výzkum a vývoj a řízení. Ve velké firmě má každá své oddělení. V mikropodniku je většina z nich v jedné osobě: Tomáš ráno objednává desky, odpoledne frézuje a večer píše nabídky.
@@ -88,14 +88,14 @@ Cíl je stav, kterého chce podnik dosáhnout. Plní čtyři účely: ukazuje sm
 
 Ve středních a větších podnicích tvoří cíle **pyramidu**:
 
-1. **vize a poslání**: proč podnik existuje a kam chce dojít,
-2. **strategické cíle**: dlouhodobé, odpovídá za ně vrcholové vedení, například představenstvo,
-3. **taktické cíle**: střednědobé, rozpracované pro nákup, výrobu, odbyt nebo finance, odpovídá za ně příslušný management,
+1. **vize a poslání**: proč podnik existuje a kam chce dojít;
+2. **strategické cíle**: dlouhodobé, odpovídá za ně vrcholové vedení, například představenstvo;
+3. **taktické cíle**: střednědobé, rozpracované pro nákup, výrobu, odbyt nebo finance, odpovídá za ně příslušný management;
 4. **operativní cíle**: krátkodobé úkoly oddělení nebo dílny, odpovídá za ně jejich vedoucí.
 
 Nižší cíl nesmí jít proti vyššímu a odměňování má na cíle navazovat (řízení podle cílů, MBO). Další členění:
 
-- podle **času**: krátkodobě **maximalizace zisku**, dlouhodobě **maximalizace tržní hodnoty podniku**,
+- podle **času**: krátkodobě **maximalizace zisku**, dlouhodobě **maximalizace tržní hodnoty podniku**;
 - podle **vzájemného vztahu**: **komplementární** (úspora materiálu zvýší zisk), **konkurenční** (víc reklamy dnes sníží letošní zisk) a **indiferentní**.
 
 V praxi je cíl vždy kompromisem, protože do něj mluví **zájmové skupiny (stakeholdeři)**: vlastník chce výnos, zaměstnanci mzdu a jistotu, zákazník kvalitu za rozumnou cenu, banka splátky a stát daně.
@@ -104,9 +104,9 @@ V praxi je cíl vždy kompromisem, protože do něj mluví **zájmové skupiny (
 
 Podnik funguje efektivně, když hlídá čtyři oblasti: **zajištění hmotných a finančních zdrojů**, **fungování a vývoj managementu**, **výkonnost pracovníků a jejich postoj k podniku** a **vztahy s veřejností**. V číslech se efektivnost měří:
 
-- **produktivitou** = výstupy / vstupy; Truhlárna s tržbami 6,0 mil. Kč a 8 zaměstnanci má 750 000 Kč tržeb na zaměstnance,
-- **hospodárností**: dosáhnout výsledku s co nejnižšími náklady,
-- **rentabilitou** = zisk / vložený kapitál (ROE, ROA; otázka [22](22-financni-analyza-podniku.md)),
+- **produktivitou** $= \frac{\text{výstupy}}{\text{vstupy}}$; Truhlárna s tržbami 6,0 mil. Kč a 8 zaměstnanci má 750 000 Kč tržeb na zaměstnance;
+- **hospodárností**: dosáhnout výsledku s co nejnižšími náklady;
+- **rentabilitou** $= \frac{\text{zisk}}{\text{vložený kapitál}}$ (ROE, ROA; otázka [22](22-financni-analyza-podniku.md));
 - **likviditou**: schopností platit včas.
 
 Tyto cíle jdou částečně proti sobě. Rentabilita, likvidita a riziko tvoří tzv. **magický trojúhelník**: všechny tři najednou nejlepší být nemohou.
@@ -128,11 +128,11 @@ Typologie seskupuje podniky se stejnými základními znaky. Nejčastěji se zko
 
 Další hlediska:
 
-- **právní forma**: fyzické osoby (živnosti) a právnické osoby (s.r.o., a.s., v.o.s., k.s., družstvo),
-- **vlastnictví**: soukromé, státní, obecní, družstevní, smíšené,
-- **sektor národního hospodářství**: primární (zemědělství, lesnictví, těžba), sekundární (zpracovatelský průmysl, stavebnictví), terciární (služby), kvartérní (věda, výzkum, znalostní služby),
-- **odvětví** podle klasifikace CZ-NACE (C = zpracovatelský průmysl, G = obchod),
-- **rozsah působnosti**: místní, regionální, národní, mezinárodní, nadnárodní,
+- **právní forma**: fyzické osoby (živnosti) a právnické osoby (s.r.o., a.s., v.o.s., k.s., družstvo);
+- **vlastnictví**: soukromé, státní, obecní, družstevní, smíšené;
+- **sektor národního hospodářství**: primární (zemědělství, lesnictví, těžba), sekundární (zpracovatelský průmysl, stavebnictví), terciární (služby), kvartérní (věda, výzkum, znalostní služby);
+- **odvětví** podle klasifikace CZ-NACE (C = zpracovatelský průmysl, G = obchod);
+- **rozsah působnosti**: místní, regionální, národní, mezinárodní, nadnárodní;
 - doplňkově **typ výroby** (kusová, sériová, hromadná) a **poslání** (ziskové a neziskové).
 
 > **Z praxe: dva podniky ve stejném sektoru.** Truhlárna Dub i Škoda Auto patří do zpracovatelského průmyslu a obě jsou soukromé korporace. Truhlárna je ale regionální mikropodnik, kdežto na Škodě Auto závisí celý kraj a řada dodavatelů. Proto u ní vynikne sociální a společenská funkce.

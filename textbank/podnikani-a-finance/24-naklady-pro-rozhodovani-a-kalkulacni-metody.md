@@ -96,7 +96,7 @@ Rozhodnutí se týká budoucnosti a vybírá mezi variantami, užitečné jsou p
 **Activity-Based Costing** vychází z toho, že režii nevyvolává objem, ale **aktivity**: seřizování strojů, konstrukční návrhy, objednávky, kontrola kvality.
 
 1. Určit **aktivity** a jejich náklady.
-2. Pro každou aktivitu zvolit **vztahovou veličinu** (cost driver): počet seřízení, počet návrhů, strojové hodiny.
+2. Pro každou aktivitu zvolit **vztahovou veličinu** (*cost driver*): počet seřízení, počet návrhů, strojové hodiny.
 3. Vypočítat **sazbu aktivity** = náklady aktivity / počet jednotek vztahové veličiny.
 4. Přiřadit náklady výkonům podle toho, kolik jednotek aktivity spotřebovaly.
 

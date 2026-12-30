@@ -50,7 +50,7 @@ Finanční účetnictví slouží hlavně externím uživatelům a řídí se z�
 
 Na jednotku výroby je to obráceně: **variabilní náklady na kus jsou stálé**, **fixní náklady na kus s objemem klesají** (degrese fixních nákladů). Celkové náklady popisuje **lineární nákladová funkce**:
 
-N = FN + v × Q
+$$N = \text{FN} + v \times Q$$
 
 FN jsou fixní náklady, v variabilní náklady na kus a Q objem. Parametry se odhadují **klasifikační analýzou** (účet po účtu), **metodou dvou období**, **bodovým diagramem**, nebo **regresní analýzou**. Truhlárna: v = 15 000 Kč (dřevo 9 000, úkolové mzdy 5 000, energie strojů 1 000) a FN = 1,8 mil. Kč ročně, tedy N = 1 800 000 + 15 000 × Q.
 
@@ -60,11 +60,11 @@ FN jsou fixní náklady, v variabilní náklady na kus a Q objem. Parametry se o
 
 **Početně:**
 
-- bod zvratu v kusech: Q<sub>BZ</sub> = FN / (p − v),
-- bod zvratu v Kč: T<sub>BZ</sub> = FN / (1 − v / p),
-- objem pro požadovaný zisk Z: Q = (FN + Z) / (p − v),
-- **bezpečnostní marže** = (Q − Q<sub>BZ</sub>) / Q: o kolik procent může prodej klesnout, než firma začne prodělávat,
-- **provozní páka** = celkový příspěvek na úhradu / zisk: kolikrát silněji než prodej se změní zisk.
+- bod zvratu v kusech: $Q_{\text{BZ}} = \frac{\text{FN}}{p - v}$;
+- bod zvratu v Kč: $T_{\text{BZ}} = \frac{\text{FN}}{1 - \frac{v}{p}}$;
+- objem pro požadovaný zisk Z: $Q = \frac{\text{FN} + Z}{p - v}$;
+- **bezpečnostní marže** $= \frac{Q - Q_{\text{BZ}}}{Q}$: o kolik procent může prodej klesnout, než firma začne prodělávat;
+- **provozní páka** $= \frac{\text{celkový příspěvek na úhradu}}{\text{zisk}}$: kolikrát silněji než prodej se změní zisk.
 
 > **Výpočet: kolik stolů musí Truhlárna prodat.** Stůl se prodává za 25 000 Kč, variabilní náklady jsou 15 000 Kč a fixní 1,8 mil. Kč ročně. Každý stůl tedy přispěje 10 000 Kč.
 >
@@ -83,10 +83,10 @@ FN jsou fixní náklady, v variabilní náklady na kus a Q objem. Parametry se o
 
 Model bodu zvratu je zjednodušení. Spolehlivě funguje jen při těchto předpokladech:
 
-- **linearita**: náklady i tržby rostou s objemem lineárně, cena a variabilní náklady na kus jsou stálé,
-- **relevantní rozsah**: objem leží v mezích kapacity, kde se fixní náklady nemění,
-- **jeden výrobek nebo stálá struktura sortimentu**: u více výrobků se počítá s váženým průměrným příspěvkem,
-- **výroba = prodej**: nemění se stav zásob,
+- **linearita**: náklady i tržby rostou s objemem lineárně, cena a variabilní náklady na kus jsou stálé;
+- **relevantní rozsah**: objem leží v mezích kapacity, kde se fixní náklady nemění;
+- **jeden výrobek nebo stálá struktura sortimentu**: u více výrobků se počítá s váženým průměrným příspěvkem;
+- **výroba = prodej**: nemění se stav zásob;
 - **krátké období** (obvykle rok) a **spolehlivé rozdělení nákladů** na fixní a variabilní.
 
 > **Z praxe: Airbus A380.** Vývoj obřího letadla stál miliardy, a to ještě před prodejem prvního kusu. V roce 2005 Airbus počítal, že se program zaplatí po 270 prodaných letadlech. O rok později zvedly zpoždění a vícenáklady bod zvratu na 420. Aerolinky ale mezitím daly přednost menším strojům a výroba skončila v roce 2021 po 251 kusech. Výpočet byl správný, změnily se fixní náklady i poptávka, ze kterých vycházel.

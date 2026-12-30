@@ -14,13 +14,13 @@ Tomáš Dub, majitel modelové Truhlárny Dub, první tři roky truhlařil v gar
 
 **Účetnictví** je ucelený systém informací o majetku, závazcích a výsledku hospodaření, „jazyk podnikání“. Vede ho **účetní jednotka** za **účetní období** dvanácti měsíců (kalendářní nebo hospodářský rok) a zaznamenává majetek a závazky, vlastní kapitál, náklady, výnosy a výsledek hospodaření.
 
-Základem je **rozvaha**: na straně **aktiv** je majetek (stroje, zásoby, peníze, pohledávky), na straně **pasiv** zdroje jeho krytí (vlastní kapitál a cizí zdroje). Platí **bilanční rovnice aktiva = pasiva**. Rozvaha se rozkládá na **účty**. **Aktivní účty** (majetek) zvyšují stav na straně **Má dáti (MD)**, **pasivní účty** (zdroje) na straně **Dal (D)**. **Nákladové** a **výnosové účty** zachycují, co firmu práce stála a co vydělala; jejich rozdíl je **výsledek hospodaření**.
+Základem je **rozvaha** (otázka [17](17-bilancni-princip-majetkova-a-kapitalova-struktura-naklady-a.md)): na straně **aktiv** je majetek (stroje, zásoby, peníze, pohledávky), na straně **pasiv** zdroje jeho krytí (vlastní kapitál a cizí zdroje). Platí **bilanční rovnice aktiva = pasiva**. Rozvaha se rozkládá na **účty**. **Aktivní účty** (majetek) zvyšují stav na straně **Má dáti (MD)**, **pasivní účty** (zdroje) na straně **Dal (D)**. **Nákladové** a **výnosové účty** zachycují, co firmu práce stála a co vydělala; jejich rozdíl je **výsledek hospodaření**.
 
 Základní pravidlo je **podvojnost**: každý účetní případ se zapíše na jeden účet na stranu MD a na druhý na stranu D ve stejné částce. **Souvztažnost** znamená, že tyto dva účty k sobě logicky patří.
 
 > **Příklad: dřevo na fakturu.** Firma koupí na fakturu materiál za 50 000 Kč a účtuje MD 112 Materiál na skladě / D 321 Dodavatelé. O dva týdny později zaplatí: MD 321 Dodavatelé / D 221 Bankovní účty. Zásoby vzrostly, dluh vznikl a zmizel, peněz ubylo a aktiva se pořád rovnají pasivům. Kdyby účetní jednu stranu zapomněla, součty by neseděly a chyba by se našla hned.
 
-Zápis vychází z **účetního dokladu**, do **deníku** se zapisuje chronologicky, do **hlavní knihy** věcně. **Účtová osnova** je závazný seznam účtových tříd a skupin, **účtový rozvrh** si z ní sestaví každá firma. Platí **akruální princip**: náklady a výnosy patří do období, se kterým věcně a časově souvisejí, ne do období platby. Rok končí **inventarizací**, **uzávěrkou** a **účetní závěrkou** (**rozvaha**, **výkaz zisku a ztráty**, **příloha**), která se archivuje 10 let, doklady 5 let.
+Zápis vychází z **účetního dokladu**, do **deníku** se zapisuje chronologicky, do **hlavní knihy** věcně. **Účtová osnova** je závazný seznam účtových tříd a skupin, **účtový rozvrh** si z ní sestaví každá firma. Platí **akruální princip**: náklady a výnosy patří do období, se kterým věcně a časově souvisejí, ne do období platby. Rok končí **inventarizací**, **uzávěrkou** a **účetní závěrkou** (**rozvaha**, **výkaz zisku a ztráty**, **příloha**; otázka [21](21-ucetni-uzaverka-financni-vykazy-a-dan-z-prijmu-pravnickych.md)), která se archivuje 10 let, doklady 5 let.
 
 > **Poznámka: který zákon platí.** Účetnictví se řídí zákonem č. 563/1991 Sb. Sněmovna projednává nový zákon s navrženou účinností od 1. 1. 2028, do konce prosince 2026 ho ale neschválila. Pravidla v této odpovědi odpovídají platnému zákonu.
 
@@ -34,9 +34,9 @@ Zapisují se peníze, které **skutečně přišly** do pokladny nebo na účet 
 
 Místo prokazování skutečných výdajů může podnikatel evidovat jen příjmy a uplatnit **výdajový paušál**:
 
-- **80 %** u řemeslných živností a zemědělství (nejvýše 1,6 mil. Kč),
-- **60 %** u ostatních živností (nejvýše 1,2 mil. Kč),
-- **40 %** u jiné samostatné činnosti, například svobodných povolání (nejvýše 800 000 Kč),
+- **80 %** u řemeslných živností a zemědělství (nejvýše 1,6 mil. Kč);
+- **60 %** u ostatních živností (nejvýše 1,2 mil. Kč);
+- **40 %** u jiné samostatné činnosti, například svobodných povolání (nejvýše 800 000 Kč);
 - **30 %** u nájmu majetku v obchodním majetku (nejvýše 600 000 Kč).
 
 > **Výpočet: skutečné výdaje, nebo paušál?** Tomáš má jako živnostník příjmy 1 200 000 Kč a skutečné výdaje 700 000 Kč. S daňovou evidencí je základ 500 000 Kč a daň 75 000 − 30 840 = **44 160 Kč**. S paušálem 80 % jsou výdaje 960 000 Kč, základ 240 000 Kč a daň 36 000 − 30 840 = **5 160 Kč**. Paušál ušetří na dani 39 000 Kč. Sníží ale i základ pojistného, a tím budoucí důchod, a banka z něj při žádosti o úvěr vyčte menší zisk.

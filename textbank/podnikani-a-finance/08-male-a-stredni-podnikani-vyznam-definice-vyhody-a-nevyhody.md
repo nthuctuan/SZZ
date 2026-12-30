@@ -4,7 +4,7 @@
 
 **Znění otázky:** Malé a střední podnikání, význam a pojetí malého a středního podnikání v ekonomice ČR a EU. Definice a právní rámec MSP. Obecné výhody a nevýhody tohoto segmentu podnikání.
 
-> **Shrnutí.** Malé a střední podniky (MSP) tvoří v ČR i v EU 99,8 % všech podniků, zaměstnávají většinu pracovníků podnikového sektoru a vytvářejí zhruba polovinu přidané hodnoty. Dávají práci, udržují konkurenci, inovují, dodávají velkým firmám a stabilizují regiony. Definice EU podle doporučení Komise 2003/361/ES rozlišuje mikropodnik s méně než 10 zaměstnanci a obratem nebo bilanční sumou do 2 mil. EUR, malý podnik s méně než 50 zaměstnanci a do 10 mil. EUR a střední podnik s méně než 250 zaměstnanci a obratem do 50 mil. EUR nebo bilanční sumou do 43 mil. EUR. Podnik navíc musí být nezávislý. Právní rámec tvoří doporučení Komise, nařízení č. 651/2014, zákon č. 47/2002 Sb., o podpoře MSP, a pravidla de minimis. Výhodou MSP je pružnost, rychlé rozhodování, blízkost zákazníkovi a specializace. Nevýhodou omezený kapitál, slabší vyjednávací pozice, závislost na majiteli a relativně vyšší administrativa.
+> **Shrnutí.** Malé a střední podniky (MSP) tvoří v ČR i v EU 99,8 % všech podniků, zaměstnávají většinu pracovníků podnikového sektoru a vytvářejí zhruba polovinu přidané hodnoty. Dávají práci, udržují konkurenci, inovují, dodávají velkým firmám a stabilizují regiony. Definice EU podle doporučení Komise 2003/361/ES rozlišuje mikropodnik s méně než 10 zaměstnanci a obratem nebo bilanční sumou do 2 mil. EUR, malý podnik s méně než 50 zaměstnanci a do 10 mil. EUR a střední podnik s méně než 250 zaměstnanci a obratem do 50 mil. EUR nebo bilanční sumou do 43 mil. EUR. Podnik navíc musí být nezávislý. Právní rámec tvoří doporučení Komise, nařízení č. 651/2014, zákon č. 47/2002 Sb., o podpoře MSP, a pravidla *de minimis*. Výhodou MSP je pružnost, rychlé rozhodování, blízkost zákazníkovi a specializace. Nevýhodou omezený kapitál, slabší vyjednávací pozice, závislost na majiteli a relativně vyšší administrativa.
 
 *Osnova: význam a pojetí MSP v ČR a EU → definice: kvantitativní, nezávislost, kvalitativní → právní rámec → výhody a nevýhody.*
 
@@ -14,11 +14,11 @@ Když se řekne česká ekonomika, vybaví se Škoda Auto nebo ČEZ. Z každých
 
 Malé a střední podnikání hraje v tržní ekonomice nezastupitelnou roli:
 
-- **zaměstnanost**: vytváří velkou část nových pracovních míst a zaměstnává i lidi, kteří by ve velkých firmách práci hledali těžko,
-- **sociální stabilita**: početná střední vrstva podnikatelů, rozvoj regionů a venkova, rodinné tradice,
-- **konkurence a pružnost**: brání monopolizaci a rychle vyplňuje mezery na trhu,
-- **inovace**: startupy přinášejí nové technologie a obchodní modely,
-- **subdodávky** pro velké firmy a služby pro obyvatele,
+- **zaměstnanost**: vytváří velkou část nových pracovních míst a zaměstnává i lidi, kteří by ve velkých firmách práci hledali těžko;
+- **sociální stabilita**: početná střední vrstva podnikatelů, rozvoj regionů a venkova, rodinné tradice;
+- **konkurence a pružnost**: brání monopolizaci a rychle vyplňuje mezery na trhu;
+- **inovace**: startupy přinášejí nové technologie a obchodní modely;
+- **subdodávky** pro velké firmy a služby pro obyvatele;
 - **vzdělávání a místní prostředí**: průběžné zaškolování lidí a péče o vzhled obcí.
 
 **V EU** působí přes 25 milionů MSP. Tvoří **99,8 % podniků**, zaměstnávají asi **dvě třetiny** pracovníků nefinanční podnikové ekonomiky a vytvářejí **víc než polovinu přidané hodnoty**. Přes 90 % z nich jsou mikropodniky. EU proto uplatňuje zásadu **„Think Small First“**: předpisy se navrhují s ohledem na malé firmy.
@@ -48,17 +48,17 @@ Definic je víc. Existuje statistické pojetí, pojetí EU a pojetí zákona o p
 
 **Nezávislost** znamená, že se podnik posuzuje i se svými vazbami:
 
-- **samostatný podnik**: jiný podnik v něm nemá podíl 25 % a víc,
-- **partnerský podnik**: podíl 25–50 %; k údajům se přičte poměrná část údajů partnera,
+- **samostatný podnik**: jiný podnik v něm nemá podíl 25 % a víc;
+- **partnerský podnik**: podíl 25–50 %; k údajům se přičte poměrná část údajů partnera;
 - **propojený podnik**: podíl nad 50 % nebo kontrola; údaje se sečtou celé.
 
 > **Příklad: firma se nezměnila, její postavení ano.** Nadnárodní výrobce s tisíci zaměstnanci koupí 60 % Kolo s.r.o. V dílně zůstane stejných padesát lidí a stejné stroje. Protože je ale firma nově propojený podnik, sečtou se její údaje s údaji vlastníka a na dotaci pro MSP už nedosáhne.
 
 **Kvalitativní vymezení** doplňuje čísla o charakter firmy:
 
-- **role vlastníka**: v malé firmě splývá role vlastníka, manažera a odborníka; ve střední se odděluje odborná role, ve velké jsou role oddělené úplně,
-- **nahrazování výrobních faktorů**: malá firma nahrazuje kapitál a technologie prací a osobním nasazením,
-- **finanční řízení**: malá firma řídí hlavně cash flow, střední už optimalizuje strukturu kapitálu,
+- **role vlastníka**: v malé firmě splývá role vlastníka, manažera a odborníka; ve střední se odděluje odborná role, ve velké jsou role oddělené úplně;
+- **nahrazování výrobních faktorů**: malá firma nahrazuje kapitál a technologie prací a osobním nasazením;
+- **finanční řízení**: malá firma řídí hlavně cash flow, střední už optimalizuje strukturu kapitálu;
 - přímé osobní vztahy se zákazníky a zaměstnanci, neformální organizace a regionální působnost.
 
 Všechny tři role spojuje i Tomáš Dub. Je vlastníkem, ředitelem i nejlepším truhlářem a ve špičce sám stojí u stroje.
@@ -67,13 +67,13 @@ Jiná členění používá statistika (0–9, 10–49, 50–249 zaměstnanců) 
 
 ## Právní rámec MSP
 
-- **doporučení Komise 2003/361/ES** o definici mikropodniků, malých a středních podniků (platí od roku 2005),
-- **nařízení Komise (EU) č. 651/2014** (obecné nařízení o blokových výjimkách), příloha I: závazná definice MSP pro **veřejnou podporu** a dotace,
-- **zákon č. 47/2002 Sb., o podpoře malého a středního podnikání**: přebírá evropskou definici, vymezuje formy podpory (záruky, zvýhodněné úvěry, poradenství, vzdělávání, příspěvky) a úlohu MPO,
-- **pravidla de minimis** (nařízení Komise (EU) 2023/2831): podpora malého rozsahu nejvýš **300 000 EUR za tři roky**,
-- **doporučení Komise (EU) 2025/1099** o **malých podnicích se střední tržní kapitalizací**: méně než 750 zaměstnanců a obrat do 150 mil. EUR nebo bilanční suma do 129 mil. EUR; nejsou MSP, ale získají část úlev, aby firmy nad hranicí MSP nepřicházely o podporu skokem,
-- **Small Business Act for Europe** (2008) a **Strategie EU pro MSP** (2020): méně byrokracie, přístup k financím a trhům, digitalizace,
-- v ČR **Koncepce podpory MSP** MPO a programy Národní rozvojové banky a agentury CzechBusiness (od 1. 8. 2026 sloučený CzechInvest a CzechTrade),
+- **doporučení Komise 2003/361/ES** o definici mikropodniků, malých a středních podniků (platí od roku 2005);
+- **nařízení Komise (EU) č. 651/2014** (obecné nařízení o blokových výjimkách), příloha I: závazná definice MSP pro **veřejnou podporu** a dotace;
+- **zákon č. 47/2002 Sb., o podpoře malého a středního podnikání**: přebírá evropskou definici, vymezuje formy podpory (záruky, zvýhodněné úvěry, poradenství, vzdělávání, příspěvky) a úlohu MPO;
+- **pravidla de minimis** (nařízení Komise (EU) 2023/2831): podpora malého rozsahu nejvýš **300 000 EUR za tři roky**;
+- **doporučení Komise (EU) 2025/1099** o **malých podnicích se střední tržní kapitalizací**: méně než 750 zaměstnanců a obrat do 150 mil. EUR nebo bilanční suma do 129 mil. EUR; nejsou MSP, ale získají část úlev, aby firmy nad hranicí MSP nepřicházely o podporu skokem;
+- **Small Business Act for Europe** (2008) a **Strategie EU pro MSP** (2020): méně byrokracie, přístup k financím a trhům, digitalizace;
+- v ČR **Koncepce podpory MSP** MPO a programy Národní rozvojové banky a agentury CzechBusiness (od 1. 8. 2026 sloučený CzechInvest a CzechTrade);
 - obecné předpisy: živnostenský zákon, občanský zákoník, zákon o obchodních korporacích, daňové a účetní předpisy.
 
 ## Výhody a nevýhody MSP

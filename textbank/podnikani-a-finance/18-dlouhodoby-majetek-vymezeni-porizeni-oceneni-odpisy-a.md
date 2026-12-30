@@ -14,8 +14,8 @@ Modelová Truhlárna Dub s.r.o. z otázky [17](17-bilancni-princip-majetkova-a-k
 
 Dlouhodobý majetek je majetek s **dobou použitelnosti delší než jeden rok**. Vyhláška č. 500/2002 Sb. ho dělí do tří skupin:
 
-- **dlouhodobý nehmotný majetek** (účtová skupina 01): nehmotné výsledky vývoje, **software** (013), **ocenitelná práva** jako licence, know-how a patenty (014), **goodwill** (015) a povolenky; hranici ocenění si určí účetní jednotka,
-- **dlouhodobý hmotný majetek** odpisovaný (02): **stavby** (021) a **samostatné movité věci a soubory** (022) s cenou nad hranici účetní jednotky, daňově nad 80 000 Kč, a pěstitelské celky a dospělá zvířata; **neodpisovaný** (03): **pozemky** (031) a umělecká díla a sbírky (032) bez ohledu na cenu,
+- **dlouhodobý nehmotný majetek** (účtová skupina 01): nehmotné výsledky vývoje, **software** (013), **ocenitelná práva** jako licence, know-how a patenty (014), **goodwill** (015) a povolenky; hranici ocenění si určí účetní jednotka;
+- **dlouhodobý hmotný majetek** odpisovaný (02): **stavby** (021) a **samostatné movité věci a soubory** (022) s cenou nad hranici účetní jednotky, daňově nad 80 000 Kč, a pěstitelské celky a dospělá zvířata; **neodpisovaný** (03): **pozemky** (031) a umělecká díla a sbírky (032) bez ohledu na cenu;
 - **dlouhodobý finanční majetek** (06): podíly, cenné papíry a zápůjčky se splatností nebo držbou přes jeden rok.
 
 Majetek pod hranicí je **drobný majetek**. Firma ho může účtovat rovnou do nákladů (spotřeba materiálu, služby) a vést v operativní evidenci. Výdaj na **technické zhodnocení** (nástavba, přístavba, rekonstrukce, modernizace) nad 80 000 Kč ročně zvyšuje cenu majetku. **Opravy a udržování** jsou naopak náklad (účet 511).
@@ -26,8 +26,8 @@ Majetek pod hranicí je **drobný majetek**. Firma ho může účtovat rovnou do
 
 Majetek se pořizuje **koupí**, **vytvořením vlastní činností**, **bezúplatně** (darem), **vkladem** společníka nebo **přeřazením z osobního užívání** podnikatele. Zákon o účetnictví určuje k tomu tři způsoby ocenění:
 
-- **pořizovací cena**: cena pořízení a **vedlejší náklady** (doprava, montáž, clo, projekt, provize),
-- **vlastní náklady**: přímé náklady na vytvoření vlastní činností a nepřímé náklady správní povahy, trvá-li výroba déle než rok,
+- **pořizovací cena**: cena pořízení a **vedlejší náklady** (doprava, montáž, clo, projekt, provize);
+- **vlastní náklady**: přímé náklady na vytvoření vlastní činností a nepřímé náklady správní povahy, trvá-li výroba déle než rok;
 - **reprodukční pořizovací cena**: cena, za kterou by se majetek pořídil v době účtování; u daru, vkladu nebo nově zjištěného majetku.
 
 > **Výpočet: kolik frézka opravdu stála.** Cena 1 140 000 Kč + doprava 25 000 Kč + montáž 35 000 Kč = **pořizovací cena 1 200 000 Kč**. Zaškolení obsluhy za 15 000 Kč do ní nepatří a jde rovnou do nákladů. Stejně tak se do ceny nepočítají smluvní pokuty, opravy ani vybavení zásobami. Odpočitatelná DPH 239 400 Kč také ne, tu stát vrátí.
@@ -56,7 +56,7 @@ Všechny faktury související s pořízením se nejdřív shromáždí na **kal
 
 **Účetní odpisy** si firma určí v **odpisovém plánu** podle očekávaného opotřebení. Může odpisovat rovnoměrně v čase, podle výkonu (motohodiny, kusy) nebo degresivně, tedy na začátku víc. Smí přihlédnout i k předpokládané zbytkové hodnotě. Truhlárna čeká, že frézka vydrží osm let:
 
-> roční účetní odpis = 1 200 000 / 8 = 150 000 Kč
+$$\text{roční účetní odpis} = \frac{1\,200\,000}{8} = 150\,000 \text{ Kč}$$
 
 > **Z praxe: rok navíc za tři miliardy.** Meta, majitel Facebooku, v lednu 2025 prodloužila odhadovanou životnost většiny svých serverů na 5,5 roku. Dřív počítala se čtyřmi až pěti lety. Sama odhadla, že jí odpisy za rok 2025 klesnou asi o 2,9 mld. dolarů a o tolik vzroste zisk před zdaněním. Servery přitom zůstaly stejné. Účetní odpis je tedy vždy odhad, a kdo čte cizí výsledovku, měl by vědět, na kolik let firma svůj majetek rozložila.
 
@@ -82,11 +82,11 @@ Všechny faktury související s pořízením se nejdřív shromáždí na **kal
 
 **Dlouhodobý finanční majetek** jsou investice, které firma drží déle než rok kvůli výnosu nebo vlivu. Účtová skupina **06** se člení na:
 
-- **061 podíly v ovládané osobě** (rozhodující vliv, zpravidla většina hlasů),
-- **062 podíly s podstatným vlivem** (zpravidla 20 % hlasů a více),
-- **063 ostatní dlouhodobé cenné papíry a podíly** (menšinové investice),
-- **065 dluhové cenné papíry držené do splatnosti** (dluhopisy, které firma chce a umí držet do konce),
-- **066 a 067 zápůjčky a úvěry** propojeným a ostatním osobám se splatností nad rok,
+- **061 podíly v ovládané osobě** (rozhodující vliv, zpravidla většina hlasů);
+- **062 podíly s podstatným vlivem** (zpravidla 20 % hlasů a více);
+- **063 ostatní dlouhodobé cenné papíry a podíly** (menšinové investice);
+- **065 dluhové cenné papíry držené do splatnosti** (dluhopisy, které firma chce a umí držet do konce);
+- **066 a 067 zápůjčky a úvěry** propojeným a ostatním osobám se splatností nad rok;
 - **069 jiný dlouhodobý finanční majetek** (například dlouhodobý termínovaný vklad).
 
 > **Příklad: podíl v kuchyňském studiu.**

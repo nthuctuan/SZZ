@@ -24,14 +24,14 @@ Okolí se dělí podle toho, jak daleko od firmy vlivy vznikají a zda je firma 
 
 **Obecné okolí** působí na všechny podniky v zemi a jednotlivá firma ho téměř neovlivní:
 
-- **socioekonomický sektor**: fáze hospodářského cyklu, měnová a fiskální politika, kapitálový trh, hodnoty a postoje lidí, kvalifikace a zdraví populace, ekologické podmínky,
-- **technologický sektor**: vynálezy a velké změny techniky, dnes umělá inteligence, automatizace a cloud; investice do nich je nutná, ale riskantní,
+- **socioekonomický sektor**: fáze hospodářského cyklu, měnová a fiskální politika, kapitálový trh, hodnoty a postoje lidí, kvalifikace a zdraví populace, ekologické podmínky;
+- **technologický sektor**: vynálezy a velké změny techniky, dnes umělá inteligence, automatizace a cloud; investice do nich je nutná, ale riskantní;
 - **vládní sektor**: vláda, soudy, centrální banka, politické strany, zájmové skupiny a média; stát vystupuje jako regulátor, zaměstnavatel i velký zákazník ve veřejných zakázkách.
 
 **Oborové okolí** tvoří konkrétní trh, na kterém firma soupeří, a tady už firma vliv má:
 
-- **zákazníci**: kdo kupuje, kde, proč a podle čeho se rozhoduje,
-- **dodavatelé**: dostupnost a cena materiálu, energie, peněz a práce, spolehlivost dodávek,
+- **zákazníci**: kdo kupuje, kde, proč a podle čeho se rozhoduje;
+- **dodavatelé**: dostupnost a cena materiálu, energie, peněz a práce, spolehlivost dodávek;
 - **konkurenti**: jejich počet a síla, noví hráči, pozice firmy vůči nim.
 
 > **Příklad: s kým Tomáš může vyjednávat.** Pila oznámí, že dubové desky zdraží o desetinu. Tomáš nabídne odběr na celý rok dopředu a zdražení sníží na polovinu. Pila patří do oborového okolí a firma na ni vliv má. Když ve stejném měsíci zdraží úvěr, protože ČNB zvedla sazby, nemá s kým mluvit. To je obecné okolí. Může jen změnit vlastní plán, třeba odložit nákup stroje.
@@ -40,16 +40,16 @@ Okolí se dělí podle toho, jak daleko od firmy vlivy vznikají a zda je firma 
 
 Prostředí se dá popsat v **pěti dimenzích**:
 
-- **věcná**: co na podnik působí,
-- **časová**: jak se vliv mění v čase,
-- **prostorová**: kde vliv vzniká,
-- **efektivnostní**: s jakým výsledkem pro podnik,
+- **věcná**: co na podnik působí;
+- **časová**: jak se vliv mění v čase;
+- **prostorová**: kde vliv vzniká;
+- **efektivnostní**: s jakým výsledkem pro podnik;
 - **účelnostní**: k čemu daný vliv slouží.
 
 Pro výklad je názornější členění do **vrstev**, které se skládají jako slupky cibule:
 
-- **makroprostředí** tvoří celkový obal a celospolečenské podnikatelské klima státu a světa: politika, ekonomika, zákony, kultura a technologie,
-- **mezoprostředí** vzniká působením regionálních a místních faktorů: doprava, místní trh práce, přístup obce, regionální dotace, školy, ceny pozemků,
+- **makroprostředí** tvoří celkový obal a celospolečenské podnikatelské klima státu a světa: politika, ekonomika, zákony, kultura a technologie;
+- **mezoprostředí** vzniká působením regionálních a místních faktorů: doprava, místní trh práce, přístup obce, regionální dotace, školy, ceny pozemků;
 - **mikroprostředí** je vnitřek podniku: lidé, majetek, know-how, procesy, firemní kultura a způsob řízení.
 
 Makro a mezo tvoří vnější prostředí, mikro vnitřní.
@@ -83,10 +83,10 @@ Prostředí se nemění náhodně. Osm dlouhodobých trendů platí už desítky
 
 K osmi trendům dnes přibývají **megatrendy** posledních let:
 
-- **digitalizace a umělá inteligence**: Průmysl 4.0, automatizace kancelářské práce, generativní AI,
-- **ESG a uhlíková stopa**: povinnosti z regulace EU dopadají i na menší dodavatele velkých firem,
-- **stárnutí populace**: nedostatek pracovníků, hlavně řemeslníků,
-- **nearshoring**: přesun výroby blíž k Evropě po narušení dodavatelských řetězců a energetické krizi,
+- **digitalizace a umělá inteligence**: Průmysl 4.0, automatizace kancelářské práce, generativní AI;
+- **ESG a uhlíková stopa**: povinnosti z regulace EU dopadají i na menší dodavatele velkých firem;
+- **stárnutí populace**: nedostatek pracovníků, hlavně řemeslníků;
+- **nearshoring**: přesun výroby blíž k Evropě po narušení dodavatelských řetězců a energetické krizi;
 - **hybridní práce a platformy**.
 
 Stejný trend bývá pro jednu firmu příležitostí a pro druhou hrozbou. Online prodej pomohl Truhlárně najít zákazníky v celé republice. Místní prodejně nábytku přivedl konkurenci z e-shopů.
@@ -95,13 +95,13 @@ Stejný trend bývá pro jednu firmu příležitostí a pro druhou hrozbou. Onli
 
 Metody na sebe navazují od celku k firmě. Nejdřív se popíše svět kolem, pak odvětví a nakonec se obojí porovná s vlastními silami.
 
-**1. PEST(LE) analýza** mapuje makrookolí. Název tvoří počáteční písmena skupin faktorů:
+**1. PEST(LE) analýza** (otázka [5](../management-a-marketing/05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md) z okruhu Management a marketing) mapuje makrookolí. Název tvoří počáteční písmena skupin faktorů:
 
-- **politické**: politická situace a její očekávaný vývoj,
-- **ekonomické**: inflace, HDP, úroky, daně,
-- **sociální**: demografie, vzdělanost, životní úroveň, životní styl,
-- **technologické**: nové technologie a jejich důsledky,
-- **legislativní**: česká, evropská a mezinárodní pravidla,
+- **politické**: politická situace a její očekávaný vývoj;
+- **ekonomické**: inflace, HDP, úroky, daně;
+- **sociální**: demografie, vzdělanost, životní úroveň, životní styl;
+- **technologické**: nové technologie a jejich důsledky;
+- **legislativní**: česká, evropská a mezinárodní pravidla;
 - **ekologické**: životní prostředí a přírodní zdroje.
 
 Varianty stejné metody jsou SLEPT a STEEP. U každého faktoru se popíše vývoj a dopad na podnik. Bez dopadu je PEST jen seznam zpráv z novin.
@@ -113,10 +113,10 @@ Varianty stejné metody jsou SLEPT a STEEP. U každého faktoru se popíše výv
 
 **2. Porterův model pěti sil** posuzuje, jak atraktivní a ziskové je odvětví:
 
-- **hrozba vstupu nových konkurentů**: závisí na přitažlivosti odvětví a na bariérách vstupu, jako je potřebný kapitál, přístup k distribuci nebo legislativa,
-- **rivalita stávajících firem**: kdo jsou konkurenti, kolik jich je, jak jsou velcí a jak tvrdě spolu soupeří,
-- **vyjednávací síla zákazníků**: nejnižší, když je zákazníků mnoho a každý tvoří malou část tržeb; odchod jednoho firmu neohrozí,
-- **vyjednávací síla dodavatelů**: roste, když je dodavatel jediný nebo když jeho dodávka tvoří velkou část ceny výrobku,
+- **hrozba vstupu nových konkurentů**: závisí na přitažlivosti odvětví a na bariérách vstupu, jako je potřebný kapitál, přístup k distribuci nebo legislativa;
+- **rivalita stávajících firem**: kdo jsou konkurenti, kolik jich je, jak jsou velcí a jak tvrdě spolu soupeří;
+- **vyjednávací síla zákazníků**: nejnižší, když je zákazníků mnoho a každý tvoří malou část tržeb; odchod jednoho firmu neohrozí;
+- **vyjednávací síla dodavatelů**: roste, když je dodavatel jediný nebo když jeho dodávka tvoří velkou část ceny výrobku;
 - **hrozba substitutů**: výrobky, které řeší stejný problém jiným způsobem; zákazníka zajímá řešení, ne konkrétní výrobek.
 
 ![Porterův model pěti konkurenčních sil](../../assets/grafy/PaF_02_porter.png)
@@ -125,7 +125,7 @@ Varianty stejné metody jsou SLEPT a STEEP. U každého faktoru se popíše výv
 
 **3. SWOT analýza** spojuje vnitřní a vnější pohled:
 
-- **silné a slabé stránky** jsou vnitřní a podnik je může ovlivnit (finance, lidé, vybavení, organizace),
+- **silné a slabé stránky** jsou vnitřní a podnik je může ovlivnit (finance, lidé, vybavení, organizace);
 - **příležitosti a hrozby** jsou vnější; podnik je ovlivnit nemůže, ale může na ně reagovat.
 
 Z kombinace vznikne matice **TOWS** se čtyřmi typy strategií: SO (využít sílu pro příležitost), WO (odstranit slabinu, aby šla příležitost využít), ST (silou se bránit hrozbě) a WT (omezit ztráty). Truhlárna by zvolila strategii SO: řemeslnou kvalitu (S) nabídne lidem, kteří chtějí nábytek z místního dřeva (O).

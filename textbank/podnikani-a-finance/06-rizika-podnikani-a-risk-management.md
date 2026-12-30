@@ -14,11 +14,11 @@ Modelová Truhlárna Dub dostala od rakouského studia zakázku na dvanáct kuch
 
 Slovo **riziko** pochází z italského *risico*. V 17. století jím námořníci označovali úskalí, kterému se loď musela vyhnout. Dnes se riziko vymezuje jako **odchylka skutečného stavu od plánovaného** nebo jako **nebezpečí vzniku škody, ztráty či nezdaru**.
 
-> **Poznámka: riziko a nejistota.** Některé prameny oba pojmy zaměňují. Podle F. H. Knighta mluvíme o **riziku**, když známe možné výsledky a umíme odhadnout jejich pravděpodobnost, třeba podle historie škod. **Nejistota** nastává, když pravděpodobnosti neznáme, například u ceny dřeva za tři roky. Navazuje na to rozhodování za jistoty, rizika a nejistoty (otázka MaM 6).
+> **Poznámka: riziko a nejistota.** Některé prameny oba pojmy zaměňují. Podle F. H. Knighta mluvíme o **riziku**, když známe možné výsledky a umíme odhadnout jejich pravděpodobnost, třeba podle historie škod. **Nejistota** nastává, když pravděpodobnosti neznáme, například u ceny dřeva za tři roky. Navazuje na to rozhodování za jistoty, rizika a nejistoty (otázka [6](../management-a-marketing/06-rozhodovani-a-planovani.md) z okruhu Management a marketing).
 
 **Podnikatelské riziko** je souhrnný pojem pro všechna rizika, která ovlivňují podnikání a rozhodování podnikatele nebo vrcholového vedení. Podnikatel podniká **na vlastní účet a odpovědnost**, takže riziko nese sám. Má dvě stránky:
 
-- **pozitivní**: naděje na vyšší zisk a úspěch, tedy odměna za riziko,
+- **pozitivní**: naděje na vyšší zisk a úspěch, tedy odměna za riziko;
 - **negativní**: nebezpečí horších výsledků, v krajním případě úpadku.
 
 Riziko nelze zcela odstranit, jen snížit a řídit. Měří se **očekávanou hodnotou** výsledku, **rozptylem a směrodatnou odchylkou** (čím víc se možné výsledky rozcházejí, tím vyšší riziko) a **variačním koeficientem**, který umožní srovnat projekty různé velikosti. V praxi se rizika hodnotí součinem **pravděpodobnost × dopad** v mapě rizik.
@@ -38,8 +38,8 @@ Riziko nelze zcela odstranit, jen snížit a řídit. Měří se **očekávanou 
 
 Interní rizika se dále dělí na tři skupiny rizikových faktorů:
 
-- **technické**: výrobní kapacita, inovace, shoda výrobku s normami, havárie zařízení, dopady na životní prostředí,
-- **ekonomické**: finanční síla, provozní náklady, přístup k financím, investice, platební schopnost,
+- **technické**: výrobní kapacita, inovace, shoda výrobku s normami, havárie zařízení, dopady na životní prostředí;
+- **ekonomické**: finanční síla, provozní náklady, přístup k financím, investice, platební schopnost;
 - **sociálně-organizační**: kvalita managementu a jeho rozhodnutí, organizační struktura, komunikace, kvalifikace zaměstnanců, vztahy s veřejností.
 
 → Některá rizika podnik ovlivní, jiná jen ustojí. Podle toho volí opatření.
@@ -50,9 +50,9 @@ Interní rizika se dále dělí na tři skupiny rizikových faktorů:
 
 ## Druhy rizik podle obsahu
 
-- **průmyslová a obchodní** (souvisí s výrobou): výrobní, nákupní u strategických surovin, technologická, rizika výzkumu a vývoje, tržní a odbytová, personální a environmentální,
-- **finanční** (souvisí s rozhodováním manažerů a vlastníků o penězích): **úvěrové** (odběratel nezaplatí), **tržní** (úrokové, měnové, akciové, komoditní), riziko **likvidity** (nedostatek peněz na závazky) a **právní** (nevymahatelnost smluv, spory),
-- **mezinárodní a inflační** (souvisí s vývozem): **vývozní** a teritoriální, **měnové (kurzové)**, **politické** (sankce, válka) a **inflační** (znehodnocení peněz, růst nákladů),
+- **průmyslová a obchodní** (souvisí s výrobou): výrobní, nákupní u strategických surovin, technologická, rizika výzkumu a vývoje, tržní a odbytová, personální a environmentální;
+- **finanční** (souvisí s rozhodováním manažerů a vlastníků o penězích): **úvěrové** (odběratel nezaplatí), **tržní** (úrokové, měnové, akciové, komoditní), riziko **likvidity** (nedostatek peněz na závazky) a **právní** (nevymahatelnost smluv, spory);
+- **mezinárodní a inflační** (souvisí s vývozem): **vývozní** a teritoriální, **měnové (kurzové)**, **politické** (sankce, válka) a **inflační** (znehodnocení peněz, růst nákladů);
 - dnes k nim patří i **kybernetická** rizika (útok, únik dat, výpadek systémů) a **reputační** rizika.
 
 Rakouská zakázka nese riziko ze všech tří skupin. Požár a zdražení dřeva jsou průmyslová rizika, nezaplacená faktura je finanční riziko a kurz eura mezinárodní.
@@ -68,7 +68,7 @@ Rakouská zakázka nese riziko ze všech tří skupin. Požár a zdražení dře
 | **diverzifikace** | rozložit riziko do více výrobků, trhů a zákazníků | nespoléhat na odběratele s 80 % tržeb |
 | **flexibilita** | pružně reagovat na změny poptávky | víc variabilních nákladů, outsourcing |
 | **dělení rizika** | rozdělit riziko mezi více subjektů | společný podnik, konsorcium |
-| **přenos rizika** | smluvně přesunout riziko na jiného | bankovní záruka, akreditiv, faktoring, forfaiting, forward, výhrada vlastnictví |
+| **přenos rizika** | smluvně přesunout riziko na jiného | bankovní záruka, akreditiv, faktoring, forfaiting, forward (otázky [25](25-financni-system-financni-trhy-a-derivaty-v-podnikove-praxi.md) a [26](26-financni-zdroje-podniku.md)), výhrada vlastnictví |
 | **pojištění** | přesunout riziko na pojišťovnu za pojistné | majetek, odpovědnost, přerušení provozu, vývozní úvěry (EGAP) |
 | **vytváření rezerv** | krýt ztráty z vlastních zdrojů | finanční rezerva, pojistné zásoby |
 | **akceptace** | vědomě nést malé nebo neodstranitelné riziko | drobné reklamace, běžné výkyvy poptávky |
@@ -85,19 +85,19 @@ O volbě opatření rozhoduje poměr **nákladů na opatření** a **očekávan�
 
 **Cíle řízení rizik:**
 
-- zajistit přežití a stabilitu podniku a ochránit majetek, lidi a pověst,
-- snížit kolísání cash flow a zisku, a tím i náklady kapitálu,
-- podpořit lepší rozhodování a plnění strategie,
-- **využít příležitosti**, protože kdo riziko umí řídit, může jít i do výnosnějších projektů,
+- zajistit přežití a stabilitu podniku a ochránit majetek, lidi a pověst;
+- snížit kolísání cash flow a zisku, a tím i náklady kapitálu;
+- podpořit lepší rozhodování a plnění strategie;
+- **využít příležitosti**, protože kdo riziko umí řídit, může jít i do výnosnějších projektů;
 - splnit požadavky zákonů, bank, investorů a odběratelů.
 
 **Proces řízení rizik** má šest etap, které se opakují:
 
-1. **identifikace rizik**: brainstorming, kontrolní seznamy, PEST a SWOT, historie škod,
-2. **analýza**: pravděpodobnost a dopad, kvalitativně nebo kvantitativně (analýza citlivosti, scénáře, rozhodovací stromy, simulace Monte Carlo),
-3. **vyhodnocení**: pořadí rizik, mapa rizik, srovnání s přijatelnou úrovní,
-4. **návrh opatření** a určení vlastníka rizika,
-5. **realizace opatření**,
+1. **identifikace rizik**: brainstorming, kontrolní seznamy, PEST a SWOT, historie škod;
+2. **analýza**: pravděpodobnost a dopad, kvalitativně nebo kvantitativně (analýza citlivosti, scénáře, rozhodovací stromy, simulace Monte Carlo);
+3. **vyhodnocení**: pořadí rizik, mapa rizik, srovnání s přijatelnou úrovní;
+4. **návrh opatření** a určení vlastníka rizika;
+5. **realizace opatření**;
 6. **vyhodnocení účinnosti** a aktualizace registru rizik.
 
 Řízení rizik je úkolem vrcholového vedení. Větší firmy mají risk manažera, v Truhlárně je jím sám Tomáš. Každé opatření je potřeba znovu prověřit, protože přináší sekundární riziko. Když koruna oslabí, forward Truhlárnu připraví o kurzový zisk.

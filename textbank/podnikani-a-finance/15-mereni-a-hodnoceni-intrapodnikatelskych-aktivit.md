@@ -12,7 +12,7 @@ Konstruktérka Iveta z modelové firmy Kolo s.r.o. (otázky [13](13-lidsky-fakto
 
 ## Intrapodnikatelský záměr
 
-**Intrapodnikatelský záměr** (corporate entrepreneurship project) je písemný plán inovativního projektu uvnitř organizace. Dobrý záměr popisuje každý aspekt konceptu včetně **základního ekonomického modelu**, specifikuje **povahu příležitosti**, obsahuje **marketingový plán**, vymezuje **finanční požadavky**, identifikuje **překážky a alternativní řešení**, stanoví **časové mezníky** a slouží jako **nástroj komunikace** s vedením i kolegy. Před psaním si autor má položit deset otázek podle Morrise a Kuratka: je produkt nový a chránitelný, testovali ho zákazníci, zkoušel se prodat, je srozumitelný, jak velký je trh, jak se bude prodávat, vyrábět a financovat a má na to firma kompetence?
+**Intrapodnikatelský záměr** (*corporate entrepreneurship project*) je písemný plán inovativního projektu uvnitř organizace. Dobrý záměr popisuje každý aspekt konceptu včetně **základního ekonomického modelu**, specifikuje **povahu příležitosti**, obsahuje **marketingový plán**, vymezuje **finanční požadavky**, identifikuje **překážky a alternativní řešení**, stanoví **časové mezníky** a slouží jako **nástroj komunikace** s vedením i kolegy. Před psaním si autor má položit deset otázek podle Morrise a Kuratka: je produkt nový a chránitelný, testovali ho zákazníci, zkoušel se prodat, je srozumitelný, jak velký je trh, jak se bude prodávat, vyrábět a financovat a má na to firma kompetence?
 
 Struktura záměru podle Morrise a Kuratka má **deset částí**:
 
@@ -33,11 +33,11 @@ Struktura záměru podle Morrise a Kuratka má **deset částí**:
 
 Systém hodnocení a odměňování má **posilovat a oceňovat jednání, které firma chce**. U podnikavých projektů proto platí jiná pravidla než u běžné práce:
 
-- **dlouhodobé ukazatele** místo čtvrtletního zisku, protože inovace se vyplácí později,
-- **rovnováha individuálního a skupinového výkonu**: projekt nese šampion, ale dělá ho tým,
-- **netrestat přiměřené riziko**: kdo riskoval rozumně a neuspěl, nesmí být potrestán,
-- **hodnocení podle mezníků, ne podle kalendáře**: projekty mají vlastní cyklus a řadu překážek,
-- **výsledky před metodami** při zachování integrity: intrapodnikatel často získává zdroje novými cestami a obchází standardní postupy,
+- **dlouhodobé ukazatele** místo čtvrtletního zisku, protože inovace se vyplácí později;
+- **rovnováha individuálního a skupinového výkonu**: projekt nese šampion, ale dělá ho tým;
+- **netrestat přiměřené riziko**: kdo riskoval rozumně a neuspěl, nesmí být potrestán;
+- **hodnocení podle mezníků, ne podle kalendáře**: projekty mají vlastní cyklus a řadu překážek;
+- **výsledky před metodami** při zachování integrity: intrapodnikatel často získává zdroje novými cestami a obchází standardní postupy;
 - kritéria **inovativnosti, přijímání rizika a vytrvalosti** při realizaci.
 
 Odměny mohou mít podobu podílu na zisku, zaměstnaneckých akcií nebo vkladu části mzdy do projektu, kterou zaměstnanec může ztratit, nebo znásobit.
@@ -48,10 +48,10 @@ Odměny mohou mít podobu podílu na zisku, zaměstnaneckých akcií nebo vkladu
 
 Manažeři jsou školeni v **kauzální logice**: dostanou cíl, spočítají zdroje, rozdělí úkoly a jdou za cílem. To funguje u jasných úkolů. Zkušení podnikatelé ale v nejistotě uvažují **efektuačně**: neptají se, jak dosáhnout daného cíle, ale co mohou udělat s tím, co mají. Blekman popisuje, jak efektuační principy fungují v korporaci:
 
-- **lepší vrabec v hrsti nežli holub na střeše**: začít od prostředků, které firma už má (výroba, servis, zákazníci, know-how); korporace je jako cukrárna plná zdrojů,
-- **princip přijatelných ztrát**: místo „jaká bude návratnost“ se ptát „kolik si můžeme dovolit ztratit“,
-- **háčkovací princip** (crazy quilt): přibrat partnery, kteří přinesou zdroje a sníží riziko,
-- **citronádový princip**: překvapení není důvod projekt zrušit, ale příležitost k učení a změně směru,
+- **lepší vrabec v hrsti nežli holub na střeše**: začít od prostředků, které firma už má (výroba, servis, zákazníci, know-how); korporace je jako cukrárna plná zdrojů;
+- **princip přijatelných ztrát**: místo „jaká bude návratnost“ se ptát „kolik si můžeme dovolit ztratit“;
+- **háčkovací princip** (crazy quilt): přibrat partnery, kteří přinesou zdroje a sníží riziko;
+- **citronádový princip**: překvapení není důvod projekt zrušit, ale příležitost k učení a změně směru;
 - **princip pilota v letadle**: nebýt cestujícím, který spoléhá na plán, ale pilotem, který budoucnost spoluvytváří.
 
 | Kauzální otázka z firemní šablony | Efektuační otázka |
@@ -72,7 +72,7 @@ Manažeři jsou školeni v **kauzální logice**: dostanou cíl, spočítají zd
 
 Má-li vedení budovat podnikavou organizaci, musí podnikavost **pravidelně měřit**. Na **úrovni jednotlivce** je měření zpětnou vazbou pro manažery o jejich stylu vedení a podkladem pro hodnocení zaměstnanců. Na **úrovni organizace** slouží k benchmarkingu, stanovení norem a cílů, tvorbě strategie a ověření, zda podnikavost zvyšuje výkonnost. Kuratko a Morris k tomu doporučují dva nástroje:
 
-- **Entrepreneurial Performance Index (EPI)** měří **frekvenci** podnikavosti (kolik nových produktů, služeb a procesů firma zavedla) a její **intenzitu** (míru inovativnosti, proaktivity a přijímání rizika); ptá se také, zda frekvence přispívá spíš ke krátkodobým a intenzita k dlouhodobým výsledkům,
+- **Entrepreneurial Performance Index (EPI)** měří **frekvenci** podnikavosti (kolik nových produktů, služeb a procesů firma zavedla) a její **intenzitu** (míru inovativnosti, proaktivity a přijímání rizika); ptá se také, zda frekvence přispívá spíš ke krátkodobým a intenzita k dlouhodobým výsledkům;
 - **Corporate Entrepreneurship Assessment Instrument (CEAI)** diagnostikuje, **nakolik prostředí podporuje intrapodnikání**, v pěti faktorech: **odměňování** (cíle, zpětná vazba, odpovědnost, odměny za výsledky), **podpora vedení**, **dostupnost zdrojů včetně času**, **organizační struktura** a **sklon k riziku s tolerancí k chybám**.
 
 ![Audit podnikavého prostředí CEAI v Kolo s.r.o.](../../assets/grafy/PaF_15_ceai.png)

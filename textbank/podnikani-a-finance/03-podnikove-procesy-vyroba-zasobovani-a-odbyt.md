@@ -16,19 +16,19 @@ Modelová Truhlárna Dub nakupuje dubové desky několik měsíců předem, prot
 
 V podniku musí probíhat tyto **základní procesy**:
 
-- proces **nákupu (zásobování)**,
-- proces **výroby**, u služeb poskytování služby,
-- proces **odbytu**, tedy marketing a prodej,
-- **personální** proces,
-- **ekonomický** proces: účetnictví, finance, controlling,
-- **investiční** proces,
-- proces **řízení a rozhodování**,
+- proces **nákupu (zásobování)**;
+- proces **výroby**, u služeb poskytování služby;
+- proces **odbytu**, tedy marketing a prodej;
+- **personální** proces;
+- **ekonomický** proces: účetnictví, finance, controlling;
+- **investiční** proces;
+- proces **řízení a rozhodování**;
 - proces **výzkumu a vývoje**, pokud na něj podnik kapitálově stačí.
 
-Procesy tvoří jeden celek. Výroba nezačne bez materiálu, odbyt nemá co prodat bez výroby a nákup neví, co koupit, dokud nezná plán prodeje. Musí na sebe plynule navazovat, jinak podnik nenaplní svůj předmět podnikání. Proto se dnes podnik řídí **procesně**, tedy napříč útvary (otázka MaM 4), a podle normy ISO 9001 se procesy dělí na tři skupiny:
+Procesy tvoří jeden celek. Výroba nezačne bez materiálu, odbyt nemá co prodat bez výroby a nákup neví, co koupit, dokud nezná plán prodeje. Musí na sebe plynule navazovat, jinak podnik nenaplní svůj předmět podnikání. Proto se dnes podnik řídí **procesně**, tedy napříč útvary (otázka [4](../management-a-marketing/04-procesni-a-projektovy-management.md) z okruhu Management a marketing), a podle normy ISO 9001 se procesy dělí na tři skupiny:
 
-- **hlavní**: přímo tvoří hodnotu pro zákazníka, například nákup, výroba a odbyt,
-- **podpůrné**: umožňují hlavním procesům fungovat, například personalistika, finance, IT, údržba a logistika,
+- **hlavní**: přímo tvoří hodnotu pro zákazníka, například nákup, výroba a odbyt;
+- **podpůrné**: umožňují hlavním procesům fungovat, například personalistika, finance, IT, údržba a logistika;
 - **řídicí**: určují směr a kontrolují výsledek, například strategie, plánování a controlling.
 
 ![Hlavní, podpůrné a řídicí procesy podniku](../../assets/grafy/PaF_03_procesy.png)
@@ -45,19 +45,19 @@ Zásoby nejsou cíl, ale nutnost. Vyrovnávají nesoulad mezi tempem, v jakém d
 
 **Činnosti zásobování** jdou v tomto pořadí:
 
-1. zjištění potřeby materiálu z plánu výroby a podle norem spotřeby,
-2. průzkum trhu a výběr dodavatelů podle ceny, kvality, spolehlivosti, dodací lhůty a platebních podmínek,
-3. objednání a uzavření kupní smlouvy,
-4. převzetí, kontrola množství a kvality, naskladnění,
-5. skladování, evidence a výdej do spotřeby,
+1. zjištění potřeby materiálu z plánu výroby a podle norem spotřeby;
+2. průzkum trhu a výběr dodavatelů podle ceny, kvality, spolehlivosti, dodací lhůty a platebních podmínek;
+3. objednání a uzavření kupní smlouvy;
+4. převzetí, kontrola množství a kvality, naskladnění;
+5. skladování, evidence a výdej do spotřeby;
 6. hodnocení dodavatelů a péče o vztahy s nimi.
 
 **Druhy zásob podle funkce:**
 
-- **běžná (obratová)**: kryje výdej materiálu mezi dvěma dodávkami a kolísá od maxima k minimu,
-- **pojistná**: kryje odchylky od plánované spotřeby a zpoždění dodávek,
-- **technická**: materiál, který musí před spotřebou projít nezbytnou technologickou úpravou; v Truhlárně je to dřevo, které schne,
-- **havarijní**: náhradní díly v důležitých provozech, aby šlo rychle obnovit chod strojů,
+- **běžná (obratová)**: kryje výdej materiálu mezi dvěma dodávkami a kolísá od maxima k minimu;
+- **pojistná**: kryje odchylky od plánované spotřeby a zpoždění dodávek;
+- **technická**: materiál, který musí před spotřebou projít nezbytnou technologickou úpravou; v Truhlárně je to dřevo, které schne;
+- **havarijní**: náhradní díly v důležitých provozech, aby šlo rychle obnovit chod strojů;
 - doplňkově **sezónní a strategická**: předzásobení před sezónou nebo očekávaným zdražením.
 
 **Maximální zásoba** je nejvyšší stav v okamžiku nové dodávky, tedy pojistná zásoba plus celá dodávka. **Minimální zásoba** je stav těsně před novou dodávkou a obvykle se rovná pojistné zásobě.
@@ -68,7 +68,7 @@ Zásoby nejsou cíl, ale nutnost. Vyrovnávají nesoulad mezi tempem, v jakém d
 
 Řízení zásob určuje, **co, kolik a kdy objednat**, a hledá rovnováhu mezi třemi druhy nákladů: **pořizovacími** (objednání, doprava, převzetí), **skladovacími** (sklad, pojištění, vázaný kapitál, znehodnocení) a **náklady z nedostatku** (prostoje, ušlé zakázky, smluvní pokuty).
 
-- **operativní řízení** drží konkrétní druhy zásob ve výši a struktuře, kterou spotřeba potřebuje, s minimálními náklady,
+- **operativní řízení** drží konkrétní druhy zásob ve výši a struktuře, kterou spotřeba potřebuje, s minimálními náklady;
 - **strategické řízení** rozhoduje, kolik peněz z celkových zdrojů může podnik do zásob vůbec vložit.
 
 K operativnímu řízení slouží metody, které podrobně rozebírá otázka [28](28-rizeni-obezneho-majetku-zasoby-pohledavky-a-hotovost.md): **metoda ABC** (asi 20 % položek tvoří 80 % hodnoty a řídí se pečlivě), **optimální velikost dodávky (EOQ)**, **Just in Time** a **Kanban** (materiál přijde přesně, když je potřeba) a systémy **MRP a ERP**. 
@@ -81,8 +81,8 @@ K operativnímu řízení slouží metody, které podrobně rozebírá otázka [
 
 Podle **použité technologie** se výrobní proces dělí na:
 
-- **mechanicko-fyzikální**: látková podstata surovin zůstává stejná (šití, zdění, obrábění dřeva),
-- **chemický**: látková podstata se mění (zpracování ropy, výroba plastů),
+- **mechanicko-fyzikální**: látková podstata surovin zůstává stejná (šití, zdění, obrábění dřeva);
+- **chemický**: látková podstata se mění (zpracování ropy, výroba plastů);
 - **biologický**: surovina mění vlastnosti působením živých procesů (výroba vína, léčiv).
 
 Výrobní proces se skládá z části **pracovní** (s přímou účastí člověka), **automatické** (bez ní) a **přírodní**, kdy probíhají přírodní procesy za podmínek nastavených člověkem, například kvašení, zrání nebo sušení. V Truhlárně se potkají všechny tři: truhlář kuchyň sestavuje, CNC frézka řeže díly podle programu a dřevo v sušárně schne.
@@ -103,8 +103,8 @@ Podle **uspořádání pracovišť** se rozlišuje technologické uspořádání
 
 **Plánování výroby** zahrnuje tři úrovně:
 
-1. **výrobní program**: co a kolik vyrábět podle poptávky a kapacit,
-2. **výrobní proces**: velikost výrobní dávky, lhůtový plán a rozvrh kapacit,
+1. **výrobní program**: co a kolik vyrábět podle poptávky a kapacit;
+2. **výrobní proces**: velikost výrobní dávky, lhůtový plán a rozvrh kapacit;
 3. **zajištění výrobních faktorů**: materiál, lidé, stroje a energie.
 
 **Výrobní kapacita** je maximální objem výroby za období. Vyjadřuje se v naturálních jednotkách (kusy), peněžních nebo časových (normohodiny). Ovlivňuje ji technická úroveň strojů, doba jejich provozu, organizace práce, kvalifikace lidí a použité suroviny. **Využití kapacity** je podíl skutečného výkonu a kapacity. 
@@ -117,18 +117,18 @@ Výrobek, který leží ve skladu, peníze nepřinese. **Odbyt** zajišťuje, ab
 
 **Činnosti odbytu:**
 
-1. výzkum trhu, segmentace a výběr cílového trhu a zákazníka,
-2. **plánování odbytu**: prognóza a plán prodeje, který je výchozím bodem pro plán výroby i nákupu,
-3. tvorba nabídky a cenové politiky,
-4. volba odbytových cest a fyzická distribuce (skladování, doprava, logistika),
-5. prodej, smlouvy, fakturace a vymáhání pohledávek,
+1. výzkum trhu, segmentace a výběr cílového trhu a zákazníka;
+2. **plánování odbytu**: prognóza a plán prodeje, který je výchozím bodem pro plán výroby i nákupu;
+3. tvorba nabídky a cenové politiky;
+4. volba odbytových cest a fyzická distribuce (skladování, doprava, logistika);
+5. prodej, smlouvy, fakturace a vymáhání pohledávek;
 6. poprodejní servis, reklamace a péče o zákazníka.
 
 **Marketingový mix** (myšlenka J. Cullitona z roku 1948, pojem zavedl N. H. Borden) tvoří řiditelné nástroje, kterými podnik získává trh. Základní podoba má **4P**: **produkt** (sortiment, kvalita, značka, obal), **cenu** (ceník, slevy, platební podmínky), **místo** (distribuce, odbytové cesty) a **propagaci** (reklama, podpora prodeje, PR, osobní prodej, online marketing). U služeb se rozšiřuje na **7P** o lidi, procesy a materiální prostředí. Podrobně je mix v okruhu MaM.
 
 **Odbytové cesty** se určují ve dvou krocích: výběr článků cesty podle charakteru výrobku a finančních možností výrobce a zajištění fyzického pohybu zboží, tedy skladování a přepravy (marketingová logistika).
 
-- **přímý odbyt**: výrobce prodává zákazníkovi sám, typicky u zboží pro výrobní spotřebu, ale i přes vlastní e-shop nebo obchodní zástupce,
+- **přímý odbyt**: výrobce prodává zákazníkovi sám, typicky u zboží pro výrobní spotřebu, ale i přes vlastní e-shop nebo obchodní zástupce;
 - **nepřímý odbyt**: přes maloobchod, případně i jeden až dva velkoobchody; delší cesta znamená větší dosah, ale menší kontrolu a nižší marži.
 
 > **Příklad: proč se jarní prodej plánuje na podzim.** Truhlárna prodává kuchyně **přímo** ve vlastním showroomu a přes web a **nepřímo** přes dvě studia kuchyní, která jí za provizi přivádějí zákazníky. Zakázka trvá šest týdnů a dřevo schne měsíce. Kolik kuchyní se prodá na jaře, proto rozhoduje, kolik dubu musí Tomáš koupit už na podzim. Když plán podcení, na jaře odmítá zákazníky. Když ho přecení, má peníze ve skladu.

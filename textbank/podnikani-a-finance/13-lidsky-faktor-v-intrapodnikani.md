@@ -14,7 +14,7 @@ Konstruktérka Iveta z modelové firmy Kolo s.r.o. si všimne, že kurýrní fir
 
 Prokázat, že určitá osobnost vede k úspěchu, je obtížné, protože úspěch závisí na mnoha faktorech a osobnost je jen jedním z nich. Přesto mají podnikatelé společné rysy, i když je každý kombinuje jinak. **Burns** je dělí do dvou skupin:
 
-- **instinkt přežití**: **potřeba nezávislosti** (chci o věcech rozhodovat sám), **potřeba výkonu** (chci dosáhnout náročného cíle), **vnitřní umístění kontroly** (výsledek je v mých rukou, ne v rukou osudu) a **zvládání nejistoty a přijímání rizika**,
+- **instinkt přežití**: **potřeba nezávislosti** (chci o věcech rozhodovat sám), **potřeba výkonu** (chci dosáhnout náročného cíle), **vnitřní umístění kontroly** (výsledek je v mých rukou, ne v rukou osudu) a **zvládání nejistoty a přijímání rizika**;
 - **růstový instinkt** (chci, aby věc rostla): **oportunismus** (vidím příležitosti tam, kde jiní vidí problémy), **inovativnost**, **sebedůvěra**, **proaktivita**, **sebemotivace** a **vize a talent**.
 
 > **Příklad: dva obchodníci, jedna ztracená zakázka.** Vojtěch a Eva z Kolo s.r.o. přišli o stejného zákazníka. Vojtěch řekl, že trh je letos špatný. Eva zavolala zákazníkovi, zjistila, že mu vadil dlouhý termín dodání, a příště se na termín zeptala hned. Eva má vnitřní místo kontroly: hledá, co mohla udělat jinak. Právě proto se z neúspěchu něco naučí.
@@ -41,16 +41,16 @@ Kuratko, Morris a Covin převzali od Pinchota podrobné srovnání. Nejdůležit
 
 ## Role v intrapodnikání
 
-Podnikatelská iniciativa ve firmě je týmový sport. Kuratko, Morris a Covin popisují pět **rolí**, které musí někdo naplnit:
+Podnikatelská iniciativa ve firmě je týmový sport (otázka [16](../management-a-marketing/16-tymy-a-tymova-prace.md) z okruhu Management a marketing). Kuratko, Morris a Covin popisují pět **rolí**, které musí někdo naplnit:
 
 ![Role v intrapodnikatelském projektu](../../assets/grafy/PaF_13_role.png)
 
 *Popis grafu:* uprostřed je projekt a kolem něj pět rolí. Plné šipky vedou od dvou rolí, bez kterých projekt nepřežije (šampion a sponzor), přerušované od rolí, které ho posilují a zpřesňují.
 
-- **iniciátor** spouští projekt: rozpozná vnější příležitost či hrozbu nebo vnitřní potřebu,
-- **sponzor (facilitátor)** je patron z vyššího managementu: projekt obhajuje, bojuje za jeho schválení, radí, chrání ho jako tlumič nárazů a pomáhá mu získat zdroje,
-- **šampion (manažer projektu)** projekt vede, koordinuje a kontroluje, drží ho při životě, překonává odpor a dotáhne realizaci,
-- **týmový podporovatel** rozšiřuje tým a dodává odbornost, analýzy nebo marketingový plán,
+- **iniciátor** spouští projekt: rozpozná vnější příležitost či hrozbu nebo vnitřní potřebu;
+- **sponzor (facilitátor)** je patron z vyššího managementu: projekt obhajuje, bojuje za jeho schválení, radí, chrání ho jako tlumič nárazů a pomáhá mu získat zdroje;
+- **šampion (manažer projektu)** projekt vede, koordinuje a kontroluje, drží ho při životě, překonává odpor a dotáhne realizaci;
+- **týmový podporovatel** rozšiřuje tým a dodává odbornost, analýzy nebo marketingový plán;
 - **reaktor** hraje **ďáblova advokáta**: zná trh, hledá slabiny nápadu, říká, proč by neměl fungovat, a navrhuje úpravy.
 
 > **Příklad: pět rolí kolem jednoho pronájmu.** Iveta s nápadem přišla, je tedy iniciátorka, a protože ho i vede, stane se šampionkou. Vedoucí prodeje Jana ho přednese jednateli a dělá mu sponzorku. Účetní spočítá návratnost a servisní technik navrhne údržbu v terénu, oba projekt podporují. Zkušený montér Karel upozorní, že opravy u zákazníka budou drahé a vrácená kola se musí repasovat. Karel je reaktor a díky němu Iveta zvedne nájemné dřív, než firma podepíše první smlouvu.
@@ -65,11 +65,11 @@ Role se týkají jednoho projektu. **Inovační leader** působí na celou organ
 
 Podle **Tuckera** potřebuje šest kritických **dovedností**:
 
-1. průběžně podporovat a používat **myšlení zaměřené na příležitosti**,
-2. **rutinně zpochybňovat zažité předpoklady** („proč to děláme takhle?“),
-3. **vcítit se do potřeb zákazníka**,
-4. **proaktivně myslet na budoucí vývoj**,
-5. průběžně **posilovat nástroje na tvorbu nápadů** (brainstorming, soutěže nápadů, hackathony),
+1. průběžně podporovat a používat **myšlení zaměřené na příležitosti**;
+2. **rutinně zpochybňovat zažité předpoklady** („proč to děláme takhle?“);
+3. **vcítit se do potřeb zákazníka**;
+4. **proaktivně myslet na budoucí vývoj**;
+5. průběžně **posilovat nástroje na tvorbu nápadů** (brainstorming, soutěže nápadů, hackathony);
 6. **umět využít podněty zvenčí**: od zákazníků, startupů, univerzit i z jiných oborů.
 
 > **Příklad: co udělá jednatel.** V Kolo s.r.o. převezme roli inovačního leadera jednatel. Jednou měsíčně vyhradí odpoledne na nápady zaměstnanců a Ivetě povolí pilotní pronájem dvaceti kol jedné brněnské kurýrní firmě. Když jiný pokus nevyjde, sejde se s týmem a rozebere proč. Nikoho za něj nepotrestá, jinak by příští nápad už nikdo nepřinesl.

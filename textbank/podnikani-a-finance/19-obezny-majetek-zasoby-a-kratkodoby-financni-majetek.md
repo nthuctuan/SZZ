@@ -8,7 +8,7 @@
 
 *Osnova: oběžný majetek → zásoby a jejich členění → oceňování zásob → způsob A → způsob B → krátkodobý finanční majetek.*
 
-Modelová Truhlárna Dub s.r.o. z předchozích otázek kupuje dubové fošny, vyrábí z nich stoly a k tomu prodává oleje a kování. Frézka slouží roky a odepisuje se. Fošny ale zmizí ve stolech během několika týdnů. Proto se zásoby neodepisují, jejich spotřeba jde do nákladů najednou. Každá dodávka přitom byla jinak drahá. Kolik peněz má tedy Tomáš zrovna ve skladu a kolik ho stálo dřevo v jednom stole?
+Modelová Truhlárna Dub s.r.o. z otázek [17](17-bilancni-princip-majetkova-a-kapitalova-struktura-naklady-a.md) a [18](18-dlouhodoby-majetek-vymezeni-porizeni-oceneni-odpisy-a.md) kupuje dubové fošny, vyrábí z nich stoly a k tomu prodává oleje a kování. Frézka slouží roky a odepisuje se. Fošny ale zmizí ve stolech během několika týdnů. Proto se zásoby neodepisují, jejich spotřeba jde do nákladů najednou. Každá dodávka přitom byla jinak drahá. Kolik peněz má tedy Tomáš zrovna ve skladu a kolik ho stálo dřevo v jednom stole?
 
 ## Oběžný majetek: definice a členění
 
@@ -35,15 +35,15 @@ Zásoby jsou oběžný majetek, který se při činnosti podniku jednorázově s
 
 **Při pořízení** se zásoby oceňují podle toho, jak je podnik získal:
 
-- **pořizovací cenou**: cena a **vedlejší pořizovací náklady** (doprava, clo, provize, pojištění při přepravě),
-- **vlastními náklady**: zásoby vlastní výroby, tedy přímé náklady a případně část výrobní režie,
+- **pořizovací cenou**: cena a **vedlejší pořizovací náklady** (doprava, clo, provize, pojištění při přepravě);
+- **vlastními náklady**: zásoby vlastní výroby, tedy přímé náklady a případně část výrobní režie;
 - **reprodukční pořizovací cenou**: dar, inventarizační přebytek, vklad společníka; jde o cenu, za kterou by se zásoba pořídila v okamžiku ocenění.
 
 > **Výpočet: cena fošen i s dopravou.** Truhlárna koupí 20 m³ dubových fošen po 36 500 Kč, tedy za 730 000 Kč, a za dopravu zaplatí 10 000 Kč. Pořizovací cena je 740 000 Kč, na jeden m³ vychází 37 000 Kč. Kdo na dopravu zapomene, spočítá stůl levněji, než kolik ho opravdu stál.
 
 **Při výdeji ze skladu** mají jednotlivé dodávky různou cenu, a proto se volí metoda:
 
-- **FIFO** (first in, first out): vydává se nejdřív nejstarší zásoba v její ceně,
+- **FIFO** (*first in, first out*): vydává se nejdřív nejstarší zásoba v její ceně;
 - **vážený aritmetický průměr**: buď **proměnlivý** (nový průměr po každém příjmu), nebo **periodický** (za týden či měsíc).
 
 > **Poznámka: LIFO.** Metoda LIFO vydává nejdřív poslední nákup. V ČR se používat nesmí a zakazují ji i mezinárodní standardy IFRS. V amerických učebnicích ji ale najdete, protože v USA je povolená.
@@ -62,7 +62,7 @@ Metoda nemění celkovou částku, jen ji jinak rozdělí mezi náklady a sklad.
 
 ## Účtování zásob způsobem A
 
-U způsobu A prochází každá zásoba skladovými účty. Podklady jsou **příjemka** a **výdejka** a účetnictví průběžně ukazuje, kolik peněz je v zásobách vázáno. Pořízení se shromažďuje na účtu **111 Pořízení materiálu**, přijetí na sklad jde na **112 Materiál na skladě** a do nákladů (**501 Spotřeba materiálu**) se zásoba dostane až při skutečném výdeji.
+U způsobu A prochází každá zásoba skladovými účty. Podklady jsou **příjemka** a **výdejka** a účetnictví průběžně ukazuje, kolik peněz je v zásobách vázáno (otázka [28](28-rizeni-obezneho-majetku-zasoby-pohledavky-a-hotovost.md)). Pořízení se shromažďuje na účtu **111 Pořízení materiálu**, přijetí na sklad jde na **112 Materiál na skladě** a do nákladů (**501 Spotřeba materiálu**) se zásoba dostane až při skutečném výdeji.
 
 | Operace Truhlárny | MD | D | Kč |
 |---|---|---|---|
@@ -83,8 +83,8 @@ Z tabulky plyne logika všech tří druhů zásob. Materiál jde do nákladů p�
 
 U způsobu B se nákup materiálu a zboží účtuje **rovnou do nákladů** (501, 504). Skladové účty se během roku nepoužívají, upraví se jen na konci roku:
 
-- **na začátku roku** je na účtu 112 počáteční stav (u Truhlárny 340 000 Kč),
-- **během roku** se faktury za fošny a dopravu účtují 501 / 321 (740 000 Kč),
+- **na začátku roku** je na účtu 112 počáteční stav (u Truhlárny 340 000 Kč);
+- **během roku** se faktury za fošny a dopravu účtují 501 / 321 (740 000 Kč);
 - **na konci roku** se počáteční stav převede do spotřeby (501 / 112, 340 000 Kč) a konečný stav podle inventury se z nákladů vrátí na sklad (112 / 501, 180 000 Kč).
 
 > **Výpočet: spotřeba podle inventury.** Počáteční stav 340 000 + nákupy 740 000 − konečný stav 180 000 = **900 000 Kč**. Vyšlo stejně jako u způsobu A. Rozdíl je v tom, co Tomáš neví: kdyby mu během roku někdo odnesl fošny za 50 000 Kč, způsob B by je bez skladové evidence schoval do spotřeby.
@@ -108,18 +108,18 @@ Zásoby vlastní výroby se u způsobu B také upraví jen jednou ročně podle 
 
 Krátkodobý finanční majetek a peněžní prostředky jsou nejlikvidnější část aktiv. Účtují se v **účtové třídě 2**:
 
-- **211 Peněžní prostředky v pokladně**: hotovost, podle pokladní knihy a příjmových a výdajových dokladů,
-- **213 Ceniny**: poštovní známky, kolky, papírové stravenky,
-- **221 Peněžní prostředky na účtech**: podle bankovních výpisů,
-- **261 Peníze na cestě**: převody mezi pokladnou a bankou, které ještě nedorazily,
-- **251, 253 a 256 Cenné papíry**: akcie a dluhopisy k obchodování a krátkodobé dluhopisy držené do splatnosti,
+- **211 Peněžní prostředky v pokladně**: hotovost, podle pokladní knihy a příjmových a výdajových dokladů;
+- **213 Ceniny**: poštovní známky, kolky, papírové stravenky;
+- **221 Peněžní prostředky na účtech**: podle bankovních výpisů;
+- **261 Peníze na cestě**: převody mezi pokladnou a bankou, které ještě nedorazily;
+- **251, 253 a 256 Cenné papíry**: akcie a dluhopisy k obchodování a krátkodobé dluhopisy držené do splatnosti;
 - **231 Krátkodobé úvěry** a **241 Emitované krátkodobé dluhopisy**: ve třídě 2 jsou kvůli úzké vazbě na peníze, ale jde o **pasiva**, tedy cizí zdroje.
 
 > **Příklad: volné peníze Truhlárny.**
 >
-> - **výběr 30 000 Kč z banky do pokladny**: 261 / 221, pak 211 / 261,
-> - **nákup akcií za 100 000 Kč a poplatek obchodníkovi 500 Kč**: oboje je pořizovací cena, 251 / 221 (100 500 Kč),
-> - **přecenění k rozvahovému dni** reálnou hodnotou: zisk 664 Výnosy z přecenění cenných papírů, ztráta 564,
+> - **výběr 30 000 Kč z banky do pokladny**: 261 / 221, pak 211 / 261;
+> - **nákup akcií za 100 000 Kč a poplatek obchodníkovi 500 Kč**: oboje je pořizovací cena, 251 / 221 (100 500 Kč);
+> - **přecenění k rozvahovému dni** reálnou hodnotou: zisk 664 Výnosy z přecenění cenných papírů, ztráta 564;
 > - **prodej akcií**: prodejní cena 221 / 661 Výnosy z prodaných cenných papírů, vyřazení v pořizovací ceně 561 / 251.
 
 **Častá chyba:** tvrdit, že se při způsobu B skladová evidence nevede. Vede se, jen se neúčtuje, protože firma musí znát množství a ceny zásob kvůli inventuře a ocenění konečného stavu. Druhá chyba je řadit krátkodobý úvěr 231 mezi aktiva. Je ve třídě 2 kvůli vazbě na peníze, ale v rozvaze patří mezi cizí zdroje.

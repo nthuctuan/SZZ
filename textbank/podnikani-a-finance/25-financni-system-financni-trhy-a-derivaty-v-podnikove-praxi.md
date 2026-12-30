@@ -14,10 +14,10 @@ Modelová Truhlárna Dub s.r.o. má u banky provozní účet, splácí úvěr 1,
 
 Finanční systém je soubor **trhů, institucí, nástrojů a pravidel**, přes které se v ekonomice přesouvají peníze. Na jedné straně stojí subjekty s přebytkem (domácnosti spoří), na druhé subjekty s nedostatkem (firmy investují, stát má deficit).
 
-- **alokační funkce**: úspory se dostanou k investicím, které slibují nejvyšší výnos,
-- **platební funkce**: převody, karty, zúčtování mezi bankami,
-- **transformační funkce**: zprostředkovatel mění **lhůty** (krátkodobé vklady → dlouhodobé úvěry), **objem** (mnoho malých vkladů → jeden velký úvěr) a **riziko** (vkladatel nenese riziko jednoho dlužníka),
-- **řízení rizik**: pojištění, rozložení investic, deriváty,
+- **alokační funkce**: úspory se dostanou k investicím, které slibují nejvyšší výnos;
+- **platební funkce**: převody, karty, zúčtování mezi bankami;
+- **transformační funkce**: zprostředkovatel mění **lhůty** (krátkodobé vklady → dlouhodobé úvěry), **objem** (mnoho malých vkladů → jeden velký úvěr) a **riziko** (vkladatel nenese riziko jednoho dlužníka);
+- **řízení rizik**: pojištění, rozložení investic, deriváty;
 - **informační funkce**: tržní ceny a úrokové sazby říkají, kolik stojí kapitál a jak trh hodnotí riziko.
 
 ## Přímé a nepřímé financování
@@ -31,9 +31,9 @@ Rozdíl je v tom, kdo nese riziko, že dlužník nezaplatí.
 
 ## Primární a sekundární trh
 
-- **primární trh**: emitent prodává **nové** cenné papíry prvním kupcům a získá peníze (IPO, nová emise dluhopisů),
-- **sekundární trh**: investoři si přeprodávají **již vydané** cenné papíry. Firma z obchodu nic nedostane, ale sekundární trh dává jejím cenným papírům **likviditu** a **tržní cenu**,
-- **burzovní trh** (v Česku Burza cenných papírů Praha, pevná pravidla a standardní obchody) a **mimoburzovní trh** (OTC, přímé smlouvy mezi stranami).
+- **primární trh**: emitent prodává **nové** cenné papíry prvním kupcům a získá peníze (IPO, nová emise dluhopisů);
+- **sekundární trh**: investoři si přeprodávají **již vydané** cenné papíry. Firma z obchodu nic nedostane, ale sekundární trh dává jejím cenným papírům **likviditu** a **tržní cenu**;
+- **burzovní trh** (v Česku Burza cenných papírů Praha, otázka [21](../ekonomie/21-mezinarodni-menovy-system-parita-kupni-sily-euro-cenne.md) z okruhu Ekonomie, pevná pravidla a standardní obchody) a **mimoburzovní trh** (OTC, přímé smlouvy mezi stranami).
 
 > **Z praxe: zbrojovka CSG na burze, leden 2026.** Czechoslovak Group vstoupila na burzu v Amsterdamu s cenou 25 eur za akcii. Prodaly se akcie za 3,8 miliardy eur, ale jen 750 milionů připadlo na nové akcie a přišlo do firmy. Zbytek dostal dosavadní vlastník za akcie, které už měl. První den cena stoupla na 32,85 eura. Z tohoto růstu firma nezískala nic, vydělali kupci.
 
@@ -41,8 +41,8 @@ Rozdíl je v tom, kdo nese riziko, že dlužník nezaplatí.
 
 Každou investici popisují tři vlastnosti, které jdou proti sobě, proto se mluví o **magickém trojúhelníku**.
 
-- **výnosnost**: kolik investice přinese (úrok, dividenda, růst ceny),
-- **riziko**: jak moc se skutečný výnos může lišit od očekávaného,
+- **výnosnost**: kolik investice přinese (úrok, dividenda, růst ceny);
+- **riziko**: jak moc se skutečný výnos může lišit od očekávaného;
 - **likvidita**: jak rychle a bez ztráty lze investici prodat.
 
 → Vyšší výnos se platí vyšším rizikem nebo nižší likviditou.
@@ -51,8 +51,8 @@ Každou investici popisují tři vlastnosti, které jdou proti sobě, proto se m
 
 Členění investic:
 
-- **reálné** (hmotné: stroje, budovy; nehmotné: software, licence) a **finanční** (cenné papíry, vklady, podíly),
-- podle doby **krátkodobé** a **dlouhodobé**,
+- **reálné** (hmotné: stroje, budovy; nehmotné: software, licence) a **finanční** (cenné papíry, vklady, podíly);
+- podle doby **krátkodobé** a **dlouhodobé**;
 - podle cíle **strategické** (podíl s vlivem na řízení firmy) a **portfoliové** (jen kvůli výnosu).
 
 ## Peněžní a kapitálový trh
@@ -69,31 +69,31 @@ Každou investici popisují tři vlastnosti, které jdou proti sobě, proto se m
 
 ## Rozdělení finančních zprostředkovatelů
 
-- **bankovní**: komerční banky a stavební spořitelny; blízko k nim mají spořitelní a úvěrní družstva (kampeličky),
-- **nebankovní**: pojišťovny, penzijní společnosti, investiční společnosti a fondy, obchodníci s cennými papíry, leasingové a faktoringové společnosti,
-- **infrastruktura trhu**: burza, centrální depozitář (eviduje zaknihované cenné papíry a vypořádává obchody), platební systémy,
+- **bankovní**: komerční banky a stavební spořitelny; blízko k nim mají spořitelní a úvěrní družstva (kampeličky);
+- **nebankovní**: pojišťovny, penzijní společnosti, investiční společnosti a fondy, obchodníci s cennými papíry, leasingové a faktoringové společnosti;
+- **infrastruktura trhu**: burza, centrální depozitář (eviduje zaknihované cenné papíry a vypořádává obchody), platební systémy;
 - **dohled**: **Česká národní banka** jako jednotný regulátor celého finančního trhu.
 
 ## Dokumenty peněžního trhu (druhy směnek, druhy vkladů) a cash pooling
 
 **Směnka** je cenný papír, ve kterém se dlužník bezpodmínečně zavazuje zaplatit určitou částku. Má přísné náležitosti podle zákona směnečného a šekového a vymáhá se rychleji než běžná faktura.
 
-- **vlastní směnka** (solo): výstavce sám slibuje, že zaplatí,
-- **cizí směnka** (trata): výstavce přikazuje směnečníkovi, aby zaplatil majiteli směnky (remitentovi),
-- podle účelu **obchodní** (odběratel zaplatí dodavateli později), **finanční** a **zajišťovací**; **bianco směnka** má část údajů nevyplněnou a doplní se podle dohody,
+- **vlastní směnka** (solo): výstavce sám slibuje, že zaplatí;
+- **cizí směnka** (trata): výstavce přikazuje směnečníkovi, aby zaplatil majiteli směnky (remitentovi);
+- podle účelu **obchodní** (odběratel zaplatí dodavateli později), **finanční** a **zajišťovací**; **bianco směnka** má část údajů nevyplněnou a doplní se podle dohody;
 - **eskont**: banka směnku koupí před splatností a vyplatí částku sníženou o diskont.
 
 > **Výpočet: směnka proměněná v peníze.** Odběratel zaplatí Truhlárně směnkou na 200 000 Kč se splatností 90 dní. Tomáš peníze potřebuje hned, a tak směnku prodá bance s diskontní sazbou 8 % ročně. Diskont je 200 000 × 0,08 × 90 / 360 = 4 000 Kč a banka vyplatí 196 000 Kč.
 
 **Vklady**:
 
-- **netermínované**: běžný a spořicí účet, peníze jsou k dispozici hned, úrok je nízký,
-- **termínované**: peníze jsou uložené na pevnou dobu, úrok je vyšší, předčasný výběr banka sankcionuje,
+- **netermínované**: běžný a spořicí účet, peníze jsou k dispozici hned, úrok je nízký;
+- **termínované**: peníze jsou uložené na pevnou dobu, úrok je vyšší, předčasný výběr banka sankcionuje;
 - **depozitní certifikát**: převoditelný doklad o termínovaném vkladu.
 
 **Cash pooling** je společné řízení hotovosti ve skupině firem. Přebytek jedné firmy kryje schodek druhé, takže skupina nemusí čerpat drahý kontokorent a zároveň nenechává peníze ležet.
 
-- **reálný (zero balancing)**: zůstatky se každý den fyzicky převádí na hlavní účet,
+- **reálný (zero balancing)**: zůstatky se každý den fyzicky převádí na hlavní účet;
 - **fiktivní (notional pooling)**: peníze zůstávají na účtech a banka jen úročí jejich součet.
 
 > **Výpočet: co skupině ušetří pooling.** V modelové skupině má jedna firma na účtu 5 mil. Kč při úroku 1 %, druhá čerpá kontokorent 4 mil. Kč při 7 %. Ročně první získá 50 000 Kč a druhá zaplatí 280 000 Kč, skupina tedy tratí 230 000 Kč. Po spojení zbude přebytek 1 mil. Kč a úrok 10 000 Kč. Úspora je 240 000 Kč. Obě firmy si ale musí ohlídat úrok za vnitřní půjčku, jinak ho zpochybní finanční úřad.
@@ -102,9 +102,9 @@ Každou investici popisují tři vlastnosti, které jdou proti sobě, proto se m
 
 - **akcie**: podíl na základním kapitálu akciové společnosti. Dává právo na **dividendu**, **hlasování** na valné hromadě a **podíl na likvidačním zůstatku**. Nemá splatnost a výnos není jistý.
 - **dluhopis**: dlužnický cenný papír. Emitent v den splatnosti vrátí **jmenovitou hodnotu** a mezitím platí **kupón**. Věřitel má při úpadku přednost před akcionáři.
-- **podílový list**: podíl na majetku otevřeného investičního fondu,
+- **podílový list**: podíl na majetku otevřeného investičního fondu;
 - **zbožové cenné papíry**: dokládají právo na **zboží**, ne na peníze:
-  - **náložný list (konosament)**: dopravce potvrzuje převzetí zboží k námořní přepravě; kdo list drží, převezme zboží v cílovém přístavu,
+  - **náložný list (konosament)**: dopravce potvrzuje převzetí zboží k námořní přepravě; kdo list drží, převezme zboží v cílovém přístavu;
   - **skladištní list**: skladovatel potvrzuje převzetí zboží do skladu; zboží lze prodat nebo zastavit převodem listu, aniž by opustilo sklad.
 
 ## Finanční deriváty v podnikové praxi a jejich význam
@@ -116,9 +116,9 @@ Každou investici popisují tři vlastnosti, které jdou proti sobě, proto se m
 - **opce**: **právo, ne povinnost** koupit (**call**) nebo prodat (**put**) za **realizační cenu**. Kupující platí **opční prémii**. Prodávající (vypisovatel) prémii inkasuje a musí plnit, když kupující opci uplatní. Evropskou opci lze uplatnit jen v den splatnosti, americkou kdykoli do ní.
 - **swap**: výměna plateb, například **úrokový swap** (pohyblivá sazba úvěru za pevnou) nebo **měnový swap**.
 - **opční strategie**: kombinace opcí a podkladového aktiva:
-  - **ochranný put** (aktivum + koupený put): pojistka proti poklesu ceny,
-  - **krytý call** (aktivum + prodaný call): přivýdělek z prémie za cenu omezeného zisku,
-  - **collar** (koupený put + prodaný call): prémie se zčásti nebo úplně vyruší,
+  - **ochranný put** (aktivum + koupený put): pojistka proti poklesu ceny;
+  - **krytý call** (aktivum + prodaný call): přivýdělek z prémie za cenu omezeného zisku;
+  - **collar** (koupený put + prodaný call): prémie se zčásti nebo úplně vyruší;
   - **straddle** (koupený call + put se stejnou realizační cenou): vydělá při velkém pohybu kterýmkoli směrem.
 
 > **Výpočet: forward, nebo opce?** Truhlárna dostane za tři měsíce 40 000 EUR (kurzy a prémie jsou modelové).

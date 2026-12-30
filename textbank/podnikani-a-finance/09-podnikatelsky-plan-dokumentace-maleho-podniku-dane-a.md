@@ -14,8 +14,8 @@ Tomáš Dub z modelové Truhlárny po třech letech v garáži přijímá první
 
 **Podnikatelský plán** je písemný dokument, který popisuje všechny podstatné vnější i vnitřní okolnosti podnikání: cíle, trh, zdroje, postup a očekávané výsledky. Přirovnává se k autoatlasu, protože odpovídá na otázky kde jsem, kam jedu a jak se tam dostanu. Pojmy se používají nejednotně:
 
-- **podnikatelský záměr** je jádro: co nabízím, v čem je to nové a proč by to zákazník chtěl,
-- **podnikatelský plán** je celek: jak to provedu, s kým a za kolik,
+- **podnikatelský záměr** je jádro: co nabízím, v čem je to nové a proč by to zákazník chtěl;
+- **podnikatelský plán** je celek: jak to provedu, s kým a za kolik;
 - **podnikatelský projekt** je konkrétní, časově a rozpočtově ohraničený krok, například stavba haly.
 
 **Účel** je dvojí. **Interně** podnikatel odhalí slabá místa dřív, než ho stojí peníze, a získá měřítko pro kontrolu plánu se skutečností. **Externě** plán přesvědčuje ty, kdo mají dát peníze, zboží na fakturu nebo svou kariéru. Podnikatelé ho často sestaví, až když ho chce banka, ačkoli nejvíc poslouží jim samým.
@@ -24,14 +24,14 @@ Tomáš Dub z modelové Truhlárny po třech letech v garáži přijímá první
 
 Pevná osnova neexistuje, obvyklý **obsah** je tento:
 
-1. **titulní strana a souhrn**: jedna až dvě strany, které se píšou nakonec a čtou první,
-2. **popis podniku a produktu**: právní forma, vlastníci, co a komu firma nabízí a v čem je lepší,
-3. **analýza trhu a konkurence**: cíloví zákazníci, konkurenti a jejich silné a slabé stránky,
-4. **marketingový plán**: cena, distribuce, propagace a prodejní cíle,
-5. **organizace a tým**: kdo firmu řídí a jaké má zkušenosti,
-6. **realizační plán**: harmonogram kroků a milníků,
-7. **finanční plán**: plánovaný výkaz zisku a ztráty, rozvaha a **cash flow** na 3 až 5 let, potřeba kapitálu, zdroje financování a **bod zvratu**,
-8. **rizika a scénáře**: co se stane, když tržby budou o 20 % nižší,
+1. **titulní strana a souhrn**: jedna až dvě strany, které se píšou nakonec a čtou první;
+2. **popis podniku a produktu**: právní forma, vlastníci, co a komu firma nabízí a v čem je lepší;
+3. **analýza trhu a konkurence**: cíloví zákazníci, konkurenti a jejich silné a slabé stránky;
+4. **marketingový plán**: cena, distribuce, propagace a prodejní cíle;
+5. **organizace a tým**: kdo firmu řídí a jaké má zkušenosti;
+6. **realizační plán**: harmonogram kroků a milníků;
+7. **finanční plán**: plánovaný výkaz zisku a ztráty, rozvaha a **cash flow** na 3 až 5 let, potřeba kapitálu, zdroje financování a **bod zvratu** (otázka [23](23-naklady-v-manazerskem-ucetnictvi-a-analyza-bodu-zvratu.md));
+8. **rizika a scénáře**: co se stane, když tržby budou o 20 % nižší;
 9. **přílohy**: životopisy, smlouvy, průzkumy, výkresy.
 
 Dobrý plán je stručný, pravdivý a reálný a nezamlčuje rizika.
@@ -55,10 +55,10 @@ Dobrý plán je stručný, pravdivý a reálný a nezamlčuje rizika.
 
 Malá firma potřebuje stejné druhy dokumentů jako velká, jen v menším objemu:
 
-- **doklady o vzniku a oprávnění**: výpis z živnostenského nebo obchodního rejstříku, společenská smlouva, doklad o sídle,
-- **účetní a daňové doklady**: **účetnictví** (povinné pro právnické osoby a fyzické osoby s obratem nad 25 mil. Kč) nebo **daňová evidence**; faktury, evidence majetku, daňová přiznání,
-- **smlouvy**: nájem, odběratelé a dodavatelé, úvěry, pojištění,
-- **personální a mzdová agenda**: pracovní smlouvy a dohody, mzdové listy, evidence pracovní doby,
+- **doklady o vzniku a oprávnění**: výpis z živnostenského nebo obchodního rejstříku, společenská smlouva, doklad o sídle;
+- **účetní a daňové doklady**: **účetnictví** (povinné pro právnické osoby a fyzické osoby s obratem nad 25 mil. Kč) nebo **daňová evidence**; faktury, evidence majetku, daňová přiznání;
+- **smlouvy**: nájem, odběratelé a dodavatelé, úvěry, pojištění;
+- **personální a mzdová agenda**: pracovní smlouvy a dohody, mzdové listy, evidence pracovní doby;
 - **provozní dokumentace**: BOZP a požární ochrana, GDPR, interní směrnice.
 
 Úřady s podnikatelem komunikují přes **datovou schránku**, kterou mají podnikající fyzické osoby automaticky od roku 2023. Doklady se archivují zpravidla 5 až 10 let, mzdové listy 30 let.
@@ -68,9 +68,9 @@ Malá firma potřebuje stejné druhy dokumentů jako velká, jen v menším obje
 | Instituce | Co od podnikatele chce |
 |---|---|
 | **finanční úřad** | registraci k daním, daň z příjmů, **DPH** (21 % a 12 %; povinná registrace po překročení obratu 2 mil. Kč za kalendářní rok), daň z nemovitých věcí, silniční daň u nákladních vozidel, spotřební a srážkové daně |
-| **OSSZ** | pojistné na sociální zabezpečení; OSVČ v hlavní činnosti v roce 2027 minimální zálohu **5 281 Kč** měsíčně a roční přehled |
+| **ČSSZ** | pojistné na sociální zabezpečení; OSVČ v hlavní činnosti v roce 2027 minimální zálohu **5 281 Kč** měsíčně a roční přehled |
 | **zdravotní pojišťovna** | zdravotní pojištění; OSVČ v roce 2027 minimální zálohu **3 488 Kč** měsíčně a roční přehled |
-| **úřad práce** | povinnosti zaměstnavatele: povinný podíl osob se zdravotním postižením, hlášení o cizincích |
+| **úřad práce** | povinnosti zaměstnavatele: povinný podíl osob se zdravotním postižením; nástup cizince se od dubna 2026 hlásí už jen přes ČSSZ |
 
 OSVČ může daň i pojistné nahradit jedinou měsíční platbou v **paušálním režimu** (2027 v prvním pásmu asi 9 660 Kč), pokud příjmy nepřesáhnou 2 mil. Kč ročně. **Poplatky** se platí za úkon: 1 000 Kč za ohlášení živnosti a místní poplatky obcím, například za odpad.
 
@@ -82,24 +82,24 @@ OSVČ může daň i pojistné nahradit jedinou měsíční platbou v **paušáln
 
 *Popis grafu:* sloupce řadí povinnosti podle toho, kdy přicházejí: jednou při přijetí zaměstnance, pak každý měsíc, nakonec jednou za rok. Barva řádku říká, které instituci povinnost patří.
 
-**Registrace.** Do **8 dnů** od nástupu prvního zaměstnance se zaměstnavatel přihlásí do registru zaměstnavatelů u **OSSZ** a zaměstnance přihlásí k pojištění. Do 8 dnů oznámí nástup i **zdravotní pojišťovně**. Do **15 dnů** od začátku výplaty mezd se registruje u **finančního úřadu** jako plátce daně ze závislé činnosti.
+**Registrace.** Nejpozději **2 pracovní dny před nástupem** prvního zaměstnance se zaměstnavatel přihlásí do evidence zaměstnavatelů u **ČSSZ**. Samotného zaměstnance přihlásí **ještě před nástupem**, nejdříve 8 dnů předem. **Zdravotní pojišťovně** oznámí nástup do **8 dnů** po něm. U **finančního úřadu** se jako plátce daně ze závislé činnosti od dubna 2026 zvlášť neregistruje, stačí evidence u ČSSZ.
 
 **Každý měsíc.**
 
 > **Výpočet: kam jde mzda prvního truhláře.** Z hrubé mzdy 40 000 Kč Tomáš srazí:
-> - **zálohu na daň** 15 % po odečtení slevy na poplatníka 2 570 Kč, tedy 6 000 − 2 570 = **3 430 Kč**,
-> - **sociální pojištění zaměstnance** 7,1 %, tedy **2 840 Kč**,
+> - **zálohu na daň** 15 % po odečtení slevy na poplatníka 2 570 Kč, tedy 6 000 − 2 570 = **3 430 Kč**;
+> - **sociální pojištění zaměstnance** 7,1 %, tedy **2 840 Kč**;
 > - **zdravotní pojištění zaměstnance** 4,5 %, tedy **1 800 Kč**.
 >
 > Truhláři zbude 31 930 Kč. Tomáš sám přidá **24,8 %** na sociální (9 920 Kč) a **9 %** na zdravotní pojištění (3 600 Kč), takže ho zaměstnanec stojí 53 520 Kč.
 
-Do **20. dne** následujícího měsíce odvede pojistné OSSZ a pojišťovně a zálohu na daň finančnímu úřadu. Pojišťovně pošle **přehled o platbě pojistného**. Od dubna 2026 k tomu podává **jednotné měsíční hlášení zaměstnavatele** ČSSZ. Ta si z jeho údajů sama sestavuje **evidenční list důchodového pojištění**.
+Do **20. dne** následujícího měsíce odvede pojistné ČSSZ a pojišťovně a zálohu na daň finančnímu úřadu. Pojišťovně pošle **přehled o platbě pojistného**. Od dubna 2026 k tomu podává **jednotné měsíční hlášení zaměstnavatele** ČSSZ. Ta si z jeho údajů sama sestavuje **evidenční list důchodového pojištění**.
 
-> **Poznámka: co ve starších učebnicích už neplatí.** Evidenční listy zaměstnavatel sám nevyplňuje a hlášení volných míst úřadu práce je od roku 2012 dobrovolné. Místo jednoduchého účetnictví se vede daňová evidence.
+> **Poznámka: co ve starších učebnicích už neplatí.** Do poloviny roku 2026 stačilo přihlásit zaměstnance do 8 dnů po nástupu, teď musí být přihlášený předem. Evidenční listy zaměstnavatel sám nevyplňuje a hlášení volných míst úřadu práce je od roku 2012 dobrovolné. Místo jednoduchého účetnictví se vede daňová evidence (otázka [16](16-podvojne-ucetnictvi-danova-evidence-uctovani-individualniho.md)).
 
-**Jednou za rok.** Na žádost zaměstnance do 15. února provede zaměstnavatel do 31. března **roční zúčtování záloh** a přeplatek vrátí ve mzdě. Finančnímu úřadu podá **vyúčtování daně z příjmů ze závislé činnosti**, elektronicky do 20. března. Platí **zákonné pojištění odpovědnosti za pracovní úraz a nemoc z povolání**, čtvrtletně u Kooperativy nebo Generali České pojišťovny. Zaměstnavatel s **více než 25 zaměstnanci** musí zaměstnávat **4 % osob se zdravotním postižením**, nebo odebírat jejich výrobky, nebo platit odvod, a plnění hlásí **úřadu práce** do 15. února.
+**Jednou za rok.** Na žádost zaměstnance do 15. února provede zaměstnavatel do 31. března **roční zúčtování záloh** a přeplatek vrátí ve mzdě. Finančnímu úřadu podá **vyúčtování daně z příjmů ze závislé činnosti**, elektronicky do 20. března. Naposledy to udělá za rok 2026, od roku 2027 ho nahradí měsíční hlášení. Platí **zákonné pojištění odpovědnosti za pracovní úraz a nemoc z povolání**, čtvrtletně u Kooperativy nebo Generali České pojišťovny. Zaměstnavatel s **více než 25 zaměstnanci** musí zaměstnávat **4 % osob se zdravotním postižením**, nebo odebírat jejich výrobky, nebo platit odvod. Plnění za rok 2026 hlásí **úřadu práce** do 15. února 2027.
 
-**Častá chyba:** tvrdit, že pojistné platí jen zaměstnanec. Platí obě strany a zaměstnavatel výrazně víc, 33,8 % proti 11,6 % hrubé mzdy. Druhá chyba je zapomenout na zdravotní pojišťovnu, protože se zaměstnavatel hlásí zvlášť jí a zvlášť OSSZ.
+**Častá chyba:** tvrdit, že pojistné platí jen zaměstnanec. Platí obě strany a zaměstnavatel výrazně víc, 33,8 % proti 11,6 % hrubé mzdy. Druhá chyba je zapomenout na zdravotní pojišťovnu, protože se zaměstnavatel hlásí zvlášť jí a zvlášť ČSSZ.
 
 **Na co se komise může zeptat:**
 
@@ -114,6 +114,9 @@ Do **20. dne** následujícího měsíce odvede pojistné OSSZ a pojišťovně a
 - Studijní opora Malé a střední podnikání (VŠPP), kap. Podnikatelský záměr a podnikatelský plán; Srpová, J. a kol. Podnikatelský plán a strategie. Grada, 2011; Fotr, J., Souček, I. Podnikatelský záměr a investiční rozhodování. Grada, 2015.
 - ČSSZ, sazby pojistného: https://www.cssz.gov.cz/vyse-a-sazba
 - ČSSZ a MPSV, jednotné měsíční hlášení zaměstnavatele (zákon č. 323/2025 Sb., od 1. 4. 2026): https://www.cssz.gov.cz/-/eportal-cssz-bude-pro-podani-jednotneho-mesicniho-hlaseni-dostupny-od-1-4-2026
+- Přihlášení zaměstnavatele a zaměstnance před nástupem (§ 17 a § 19 zákona č. 323/2025 Sb.): https://www.zakonyprolidi.cz/cs/2025-323
+- Zrušení registrace plátce daně a vyúčtování ze závislé činnosti: https://podnikatel.cz/clanky/jmhz-a-zmeny-v-danich-z-prijmu/
+- MPSV, hlášení nástupu cizinců přes JMHZ od 1. 4. 2026: https://mpsv.gov.cz/hlaseni-nastupu-do-zamestnani-nebo-k-vykonu-prace-cizich-statnich-prislusniku-pres-jmhz-od-1-dubna-2026-1
 - ČSSZ, přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027 (průměrná mzda 51 663 Kč): https://www.cssz.gov.cz/documents/20143/3256204/tz-prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027.pdf
 - Minimální zálohy OSVČ a paušální daň 2027: https://www.businessinfo.cz/clanky/kdo-plati-minimalni-a-kdo-vyssi-zalohy-na-povinna-pojisteni-co-se-meni-od-roku-2027/
 - Finanční správa, vyúčtování daně ze závislé činnosti: https://portal.gov.cz/sluzby-vs/vyuctovani-dane-z-prijmu-fyzickych-osob-ze-zavisle-cinnosti-S20035

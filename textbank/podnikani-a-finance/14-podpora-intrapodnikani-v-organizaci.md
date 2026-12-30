@@ -14,11 +14,11 @@ Konstruktérka Iveta z modelové firmy Kolo s.r.o. (otázka [13](13-lidsky-fakto
 
 Eesley a Longenecker zjistili, co lidé ve firmách vnímají jako největší brzdy:
 
-- **tresty za riziko a chyby** spojené s novými nápady,
-- **nápady, které nevedou k akci**: vedení naslouchá, ale nic se nestane,
-- **selhání při schvalování a podpoře**, chybějící zmocnění,
-- **nezdravá vnitropolitika**: půtky a nedostatek spolupráce,
-- **špatná komunikace**, která brání toku informací,
+- **tresty za riziko a chyby** spojené s novými nápady;
+- **nápady, které nevedou k akci**: vedení naslouchá, ale nic se nestane;
+- **selhání při schvalování a podpoře**, chybějící zmocnění;
+- **nezdravá vnitropolitika**: půtky a nedostatek spolupráce;
+- **špatná komunikace**, která brání toku informací;
 - nejasné poslání a priority, nedostatek skutečné podpory vedení, neodměňování zlepšení a nedostatek času či zdrojů.
 
 > **Z praxe: digitální fotoaparát, který Kodak nechtěl.** Inženýr Steve Sasson postavil v Kodaku první digitální fotoaparát už v roce 1975. Vedení bylo skeptické. Když v roce 1989 vyvinul model blízký dnešním přístrojům, marketing ho odmítl prodávat, protože by ubral prodeje filmů. Kodak na patentu vydělával do roku 2007, na digitální trh ale vstoupil pozdě a v roce 2012 požádal o ochranu před věřiteli. Nápad ani odbornost firmě nechyběly. Chyběla ochota ohrozit vlastní zavedený výrobek.
@@ -31,12 +31,12 @@ Morris a Kuratko třídí překážky do **šesti skupin**:
 
 Vedle obecných bariér intrapodnikatele zastaví konkrétní nedostatky:
 
-- **politické prozíravosti**: nezná lidi, na kterých rozhodnutí závisí,
-- **času**: běžná práce nenechá prostor experimentovat; jen málo firem, jako 3M se svým pravidlem 15 % pracovní doby na vlastní projekty, ho dává formálně,
-- **odměn za inovace**: hodnocení výkonu je nezahrnuje,
-- **kvalitních finančních návrhů**: vedení neinvestuje bez prokázaného potenciálu zisku,
-- **leadershipu**: autoritativní řízení podle teorie X a syndrom **„to není můj nápad“**,
-- **legitimity**: neprověřený nápad od neprověřeného člověka dostane peníze jen výjimečně,
+- **politické prozíravosti**: nezná lidi, na kterých rozhodnutí závisí;
+- **času**: běžná práce nenechá prostor experimentovat; jen málo firem, jako 3M se svým pravidlem 15 % pracovní doby na vlastní projekty, ho dává formálně;
+- **odměn za inovace**: hodnocení výkonu je nezahrnuje;
+- **kvalitních finančních návrhů**: vedení neinvestuje bez prokázaného potenciálu zisku;
+- **leadershipu**: autoritativní řízení podle teorie X a syndrom **„to není můj nápad“**;
+- **legitimity**: neprověřený nápad od neprověřeného člověka dostane peníze jen výjimečně;
 - **počátečního kapitálu**.
 
 Intrapodnikatel si proto u každé překážky klade otázky: lze ji **překonat**, **obejít a pracovat s ní**, **odstranit**, **proměnit v podporu**, nebo ji musím **přijmout**?
@@ -47,12 +47,12 @@ Intrapodnikatel si proto u každé překážky klade otázky: lze ji **překonat
 
 Kultura je složitě uchopitelná, a přitom rozhoduje: může být nositelem inovací, nebo jejich brzdou. Kuratko, Morris a Covin shrnují **prvky podnikavé kultury**:
 
-- **zaměření na lidi a zmocňování**,
-- **cenění tvorby skrze inovaci a změnu**,
-- **praktický management** (vedení zná provoz z první ruky),
-- **dělání správné věci**, ne jen věcí správně,
-- **svoboda růst a neuspět**,
-- **angažovanost a osobní odpovědnost**,
+- **zaměření na lidi a zmocňování**;
+- **cenění tvorby skrze inovaci a změnu**;
+- **praktický management** (vedení zná provoz z první ruky);
+- **dělání správné věci**, ne jen věcí správně;
+- **svoboda růst a neuspět**;
+- **angažovanost a osobní odpovědnost**;
 - **důraz na budoucnost, smysl a naléhavost**.
 
 Podnikavá kultura vyvažuje **individualismus a kolektivismus**: oceňuje jednotlivce, který nápad prosadí, i tým, bez kterého by neuspěl. Jinak vnímá **neúspěch**: jako zdroj poučení, ne důvod k trestu. V Hofstedeho dimenzích jí sedí **malá vzdálenost moci** (na šéfa se dá jít s nápadem) a **nízká míra vyhýbání se nejistotě**.
@@ -61,8 +61,8 @@ Inovativní kultura je podle Lukášové a Nového plná **paradoxů**. Snižuje
 
 Inovacím podle Chandlera, Kellera a Lyona pomáhají tři **organizační charakteristiky**:
 
-1. **podpora zaměstnanců ze strany managementu**: buduje důvěru, že za poctivý neúspěch nepřijde trest,
-2. **stimulační systém podporující inovace**: inovativní aktivity rostou, jen když je systém skutečně odměňuje,
+1. **podpora zaměstnanců ze strany managementu**: buduje důvěru, že za poctivý neúspěch nepřijde trest;
+2. **stimulační systém podporující inovace**: inovativní aktivity rostou, jen když je systém skutečně odměňuje;
 3. **optimální tlak pracovní zátěže**: bez času, informací a materiálu inovativní chování uhasne.
 
 Zda kultura inovace podporuje, prověří jednoduchý checklist: Kolik prostoru dostávají zaměstnanci? Odměňuje se inovativní chování, nebo jen pozitivní výsledky? Do jaké míry se tolerují chyby? Jak obtížně se získávají zdroje pro nové řešení?
