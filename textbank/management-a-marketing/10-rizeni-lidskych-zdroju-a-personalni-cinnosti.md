@@ -36,12 +36,12 @@ Péče o lidi ve firmách začala s **průmyslovou revolucí** a tovární výro
 
 Řízení lidských zdrojů se od starších pojetí liší hlavně **strategickým přístupem**: neptá se, jak vyplnit formuláře, ale jaké lidi firma potřebuje pro svou strategii za tři roky a jak je získá, udrží a rozvine. **Typické znaky** podle Bláhy jsou:
 
-- **strategický přístup** k lidským zdrojům, sladěný se strategií firmy,
-- **aktivní účast všech manažerů**, vedle personálního útvaru,
-- **sladění a integrace** personálních politik do jednoho celku: výběr, hodnocení a odměňování musí táhnout stejným směrem,
-- **efektivní vnitřní komunikace**,
-- úsilí o **konkurenční výhodu** prostřednictvím lidí,
-- **součinnost** manažerů a zaměstnanců pro synergický efekt,
+- **strategický přístup** k lidským zdrojům, sladěný se strategií firmy;
+- **aktivní účast všech manažerů**, vedle personálního útvaru;
+- **sladění a integrace** personálních politik do jednoho celku: výběr, hodnocení a odměňování musí táhnout stejným směrem;
+- **efektivní vnitřní komunikace**;
+- úsilí o **konkurenční výhodu** prostřednictvím lidí;
+- **součinnost** manažerů a zaměstnanců pro synergický efekt;
 - odklon od manipulace k **odpovědnosti, participaci a tvořivosti**.
 
 Přidává se k nim **spravedlnost a rovné příležitosti** v personálních procesech a **pružnost**, se kterou ŘLZ reaguje na nové technologie a změny na trhu práce.
@@ -52,15 +52,15 @@ Typickým rysem je **dvojí odpovědnost**: na ŘLZ se podílejí personalisté 
 
 Personální činnosti sledují zaměstnance od chvíle, kdy firma zjistí, že ho potřebuje, až po jeho odchod. Podle Koubka a Dvořákové k nim patří:
 
-- **analýza práce a vytváření pracovních míst**: co má člověk na místě dělat a co k tomu potřebuje,
-- **plánování lidských zdrojů**: kolik a jakých lidí bude firma potřebovat a odkud je vezme,
-- **získávání, výběr a adaptace**: přilákat uchazeče, vybrat nejvhodnějšího a zapracovat ho,
-- **rozmísťování a ukončování pracovního poměru** a **interní mobilita**: povýšení, převedení, propuštění, odchod do důchodu,
-- **organizace práce a pracovní podmínky**, **bezpečnost a ochrana zdraví při práci**,
-- **řízení pracovního výkonu a hodnocení zaměstnanců**,
-- **vzdělávání a rozvoj**, včetně řízení kariéry,
-- **odměňování a zaměstnanecké výhody**,
-- **pracovní vztahy a kolektivní vyjednávání**, **péče o zaměstnance**, **komunikace a informování**,
+- **analýza práce a vytváření pracovních míst**: co má člověk na místě dělat a co k tomu potřebuje (otázka [12](12-vytvareni-a-analyza-pracovnich-mist-ziskavani-pracovniku.md));
+- **plánování lidských zdrojů**: kolik a jakých lidí bude firma potřebovat a odkud je vezme (otázka [11](11-strategie-a-politika-rlz-planovani-lidskych-zdroju.md));
+- **získávání, výběr a adaptace**: přilákat uchazeče, vybrat nejvhodnějšího a zapracovat ho (otázky [12](12-vytvareni-a-analyza-pracovnich-mist-ziskavani-pracovniku.md) a [13](13-vyber-prijimani-a-adaptace-pracovniku.md));
+- **rozmísťování a ukončování pracovního poměru** a **interní mobilita**: povýšení, převedení, propuštění, odchod do důchodu;
+- **organizace práce a pracovní podmínky**, **bezpečnost a ochrana zdraví při práci**;
+- **řízení pracovního výkonu a hodnocení zaměstnanců** (otázka [15](15-hodnoceni-pracovniku-rizeni-pracovniho-vykonu-a-odmenovani.md));
+- **vzdělávání a rozvoj**, včetně řízení kariéry (otázka [14](14-rozvoj-kariery-nadbytecnost-a-vzdelavani-pracovniku.md));
+- **odměňování a zaměstnanecké výhody** (otázka [15](15-hodnoceni-pracovniku-rizeni-pracovniho-vykonu-a-odmenovani.md));
+- **pracovní vztahy a kolektivní vyjednávání**, **péče o zaměstnance**, **komunikace a informování**;
 - **personální informační systém**: evidence a data o lidech.
 
 Činnosti se musí **vzájemně podporovat**.

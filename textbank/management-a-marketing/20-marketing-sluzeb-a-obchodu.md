@@ -8,7 +8,7 @@
 
 *Osnova: služby a jejich význam → klasifikace služeb → specifické vlastnosti → mix 7P → obchod a jeho členění → formy obchodu → trendy → mix v obchodě.*
 
-Modelová firma Kolo s.r.o. vyrábí nákladní elektrokola, ale stále víc vydělává na servisu, na pronájmu kol kurýrům (otázky PaF 13 až 15) a na vlastní prodejně s e-shopem. Servis je služba: zákazník si ho nemůže prohlédnout předem, nejde vyrobit do zásoby a jeho kvalita závisí na mechanikovi. Prodejna je obchod: kolo sama nevyrábí, jen ho dostane k zákazníkovi. Co musí firma v marketingu změnit, když místo kola prodává opravu, a co, když se z výrobce stane i obchodník?
+Modelová firma Kolo s.r.o. vyrábí nákladní elektrokola, ale stále víc vydělává na servisu, na pronájmu kol kurýrům (otázky [13](../podnikani-a-finance/13-lidsky-faktor-v-intrapodnikani.md) až [15](../podnikani-a-finance/15-mereni-a-hodnoceni-intrapodnikatelskych-aktivit.md) z okruhu Podnikání a finance) a na vlastní prodejně s e-shopem. Servis je služba: zákazník si ho nemůže prohlédnout předem, nejde vyrobit do zásoby a jeho kvalita závisí na mechanikovi. Prodejna je obchod: kolo sama nevyrábí, jen ho dostane k zákazníkovi. Co musí firma v marketingu změnit, když místo kola prodává opravu, a co, když se z výrobce stane i obchodník?
 
 ## Specifika marketingu ve službách, klasifikace služeb
 
@@ -16,11 +16,11 @@ Podle Kotlera je **služba** jakákoli činnost nebo výhoda, kterou jedna stran
 
 Klasifikace služeb:
 
-- **podle sektoru**: **veřejné** (zdravotnictví, školství, obrana) a **soukromé**, ty dále **ziskové** a **neziskové**,
-- **podle podílu služby na nabídce** (Kotler): **ryzí hmotné zboží** (sůl), **hmotné zboží s doprovodnými službami** (kolo se zárukou), **hybrid** (restaurace), **dominantní služba s doprovodným zbožím** (letecká doprava s občerstvením), **ryzí služba** (hlídání dětí, poradenství),
-- **podle předmětu**: služby **lidem** (kadeřnictví, doprava osob) a služby **věcem** (oprava kola, úklid), služby **hmotné** a **nehmotné** (vzdělávání, bankovnictví),
-- **podle kontaktu se zákazníkem**: s **vysokým kontaktem** (lékař, hotel) a s **nízkým kontaktem** (internetové bankovnictví),
-- **podle standardizace**: **rutinní** (mytí auta) a **individuální** (poradenství, návrh interiéru),
+- **podle sektoru**: **veřejné** (zdravotnictví, školství, obrana) a **soukromé**, ty dále **ziskové** a **neziskové**;
+- **podle podílu služby na nabídce** (Kotler): **ryzí hmotné zboží** (sůl), **hmotné zboží s doprovodnými službami** (kolo se zárukou), **hybrid** (restaurace), **dominantní služba s doprovodným zbožím** (letecká doprava s občerstvením), **ryzí služba** (hlídání dětí, poradenství);
+- **podle předmětu**: služby **lidem** (kadeřnictví, doprava osob) a služby **věcem** (oprava kola, úklid), služby **hmotné** a **nehmotné** (vzdělávání, bankovnictví);
+- **podle kontaktu se zákazníkem**: s **vysokým kontaktem** (lékař, hotel) a s **nízkým kontaktem** (internetové bankovnictví);
+- **podle standardizace**: **rutinní** (mytí auta) a **individuální** (poradenství, návrh interiéru);
 - **podle zákazníka**: služby spotřebitelům (B2C) a firmám (B2B).
 
 ![Kontinuum od zboží ke službě na příkladu Kolo s.r.o.](../../assets/grafy/MaM_20_kontinuum.png)
@@ -45,12 +45,12 @@ Klasifikace služeb:
 
 Klasické 4P se u služeb upravují a doplňují o tři další nástroje:
 
-- **produkt**: jádro služby a doplňkové služby, úroveň kvality, značka (servis, prohlídka, výměna baterie),
-- **cena**: často jediný hmatatelný signál kvality, cenové rozlišení podle času a zákazníka (paušál, předplatné),
-- **distribuce (místo)**: dostupnost provozovny, otevírací doba, služba u zákazníka nebo online (mobilní servis přijede za kurýrní firmou),
-- **komunikace**: reference, recenze a doporučení, protože službu nelze předvést,
-- **lidé (people)**: zaměstnanci i ostatní zákazníci; jejich chování je pro zákazníka službou,
-- **materiální prostředí (physical evidence)**: vzhled provozovny, vybavení, oblečení personálu, web, doklady,
+- **produkt**: jádro služby a doplňkové služby, úroveň kvality, značka (servis, prohlídka, výměna baterie);
+- **cena**: často jediný hmatatelný signál kvality, cenové rozlišení podle času a zákazníka (paušál, předplatné);
+- **distribuce (místo)**: dostupnost provozovny, otevírací doba, služba u zákazníka nebo online (mobilní servis přijede za kurýrní firmou);
+- **komunikace**: reference, recenze a doporučení, protože službu nelze předvést;
+- **lidé (people)**: zaměstnanci i ostatní zákazníci; jejich chování je pro zákazníka službou;
+- **materiální prostředí (physical evidence)**: vzhled provozovny, vybavení, oblečení personálu, web, doklady;
 - **procesy (processes)**: postupy, jimiž se služba poskytuje (objednání online, termín do 48 hodin, SMS při dokončení).
 
 Kvalitu služeb měří model **SERVQUAL** v pěti dimenzích: spolehlivost, ochota, jistota, empatie a hmotné prvky. Nespokojenost vzniká, když skutečnost zaostane za očekáváním zákazníka.
@@ -63,50 +63,50 @@ Kvalitu služeb měří model **SERVQUAL** v pěti dimenzích: spolehlivost, och
 
 Funkce obchodu:
 
-- přeměna **výrobního sortimentu na obchodní** (z velkých dodávek od mnoha výrobců vznikne nabídka pro zákazníka),
-- překonání **prostorového** rozdílu mezi výrobou a spotřebou,
-- překonání **časového** rozdílu (skladování),
-- zajištění **množství a kvality**,
-- **ovlivňování výroby** informacemi o poptávce,
+- přeměna **výrobního sortimentu na obchodní** (z velkých dodávek od mnoha výrobců vznikne nabídka pro zákazníka);
+- překonání **prostorového** rozdílu mezi výrobou a spotřebou;
+- překonání **časového** rozdílu (skladování);
+- zajištění **množství a kvality**;
+- **ovlivňování výroby** informacemi o poptávce;
 - **financování** (včasná úhrada dodavatelům, prodej na splátky).
 
 Členění obchodu:
 
-- **podle území**: **vnitřní** a **zahraniční** (vývoz, dovoz, tranzit),
-- **podle stupně**: **velkoobchod** (nakupuje od výrobců a prodává dalším podnikatelům, například cash & carry, dodavatelský nebo specializovaný velkoobchod) a **maloobchod** (prodává konečným spotřebitelům),
-- **podle sortimentu**: potravinářský a nepotravinářský, smíšený a specializovaný,
+- **podle území**: **vnitřní** a **zahraniční** (vývoz, dovoz, tranzit);
+- **podle stupně**: **velkoobchod** (nakupuje od výrobců a prodává dalším podnikatelům, například cash & carry, dodavatelský nebo specializovaný velkoobchod) a **maloobchod** (prodává konečným spotřebitelům);
+- **podle sortimentu**: potravinářský a nepotravinářský, smíšený a specializovaný;
 - **podle formy prodeje**: pultový prodej, samoobsluha, prodej přes internet, zásilkový, automaty, trhy a stánky, podomní prodej.
 
 ## Formy obchodu
 
-- **specializované prodejny**: úzký a hluboký sortiment (prodejna Kolo s.r.o.),
-- **supermarkety** (zhruba 400 až 2 500 m²) a **hypermarkety** (nad 2 500 m², potraviny i nepotraviny),
-- **diskontní prodejny**: omezený sortiment, nízké ceny, jednoduché vybavení,
-- **obchodní domy** a **nákupní centra**: mnoho obchodů a služeb pod jednou střechou,
-- **specializované velkoprodejny (category killers)**: obrovský výběr v jedné kategorii, například hobbymarkety,
-- **večerky a čerpací stanice** (convenience), **outlety**, **franšízové prodejny**,
+- **specializované prodejny**: úzký a hluboký sortiment (prodejna Kolo s.r.o.);
+- **supermarkety** (zhruba 400 až 2 500 m²) a **hypermarkety** (nad 2 500 m², potraviny i nepotraviny);
+- **diskontní prodejny**: omezený sortiment, nízké ceny, jednoduché vybavení;
+- **obchodní domy** a **nákupní centra**: mnoho obchodů a služeb pod jednou střechou;
+- **specializované velkoprodejny (category killers)**: obrovský výběr v jedné kategorii, například hobbymarkety;
+- **večerky a čerpací stanice** (*convenience*), **outlety**, **franšízové prodejny**;
 - **e-shopy** a **tržiště (marketplace)**, na kterých prodává mnoho obchodníků přes jednu platformu.
 
 ## Trendy v sektoru obchodu
 
-- **koncentrace a internacionalizace**: trhu potravin v ČR dominuje několik nadnárodních řetězců,
-- **omnichannel**: propojení kamenné prodejny, e-shopu, aplikace a výdejních boxů (objednám online, vyzvednu v prodejně),
-- **e-commerce a rychlé doručení**: doručení do několika hodin, sociální obchod přes sociální sítě a influencery,
-- **privátní značky** obchodníků s nižší cenou,
-- **digitalizace a automatizace**: samoobslužné pokladny, elektronické cenovky, personalizované nabídky v aplikacích, dynamické ceny,
-- **udržitelnost**: bezobalový prodej, lokální produkty, prodej z druhé ruky, opravy a půjčování,
-- **zákaznická zkušenost a věrnost**: věrnostní aplikace a prodejna jako zážitek,
+- **koncentrace a internacionalizace**: trhu potravin v ČR dominuje několik nadnárodních řetězců;
+- **omnichannel**: propojení kamenné prodejny, e-shopu, aplikace a výdejních boxů (objednám online, vyzvednu v prodejně);
+- **e-commerce a rychlé doručení**: doručení do několika hodin, sociální obchod přes sociální sítě a influencery;
+- **privátní značky** obchodníků s nižší cenou;
+- **digitalizace a automatizace**: samoobslužné pokladny, elektronické cenovky, personalizované nabídky v aplikacích, dynamické ceny;
+- **udržitelnost**: bezobalový prodej, lokální produkty, prodej z druhé ruky, opravy a půjčování;
+- **zákaznická zkušenost a věrnost**: věrnostní aplikace a prodejna jako zážitek;
 - **regulace**: od roku 2023 musí obchodník u slevy uvádět nejnižší cenu za posledních 30 dní.
 
 ## Marketingový mix v obchodu
 
-Mix obchodníka (retail mix) vychází ze 4P, ale přizpůsobuje se tomu, že obchod nevyrábí:
+Mix obchodníka (*retail mix*) vychází ze 4P, ale přizpůsobuje se tomu, že obchod nevyrábí:
 
-- **sortiment (co?)**: šíře a hloubka, výběr značek, privátní značky, doplňkové služby,
-- **cena (za kolik?)**: obchodní marže, strategie stále nízkých cen (EDLP) nebo střídání akcí (high-low), psychologické ceny,
-- **místo (kde?)**: lokalita a dostupnost prodejny, parkování, dosah e-shopu; v kamenném obchodě rozhoduje hlavně umístění,
-- **komunikace (jak?)**: letáky, věrnostní programy, sociální sítě, podpora prodeje v prodejně,
-- **prostředí prodejny a merchandising**: rozmístění zboží, atmosféra, vystavení v zorném poli,
+- **sortiment (co?)**: šíře a hloubka, výběr značek, privátní značky, doplňkové služby;
+- **cena (za kolik?)**: obchodní marže, strategie stále nízkých cen (EDLP) nebo střídání akcí (*high-low*), psychologické ceny;
+- **místo (kde?)**: lokalita a dostupnost prodejny, parkování, dosah e-shopu; v kamenném obchodě rozhoduje hlavně umístění;
+- **komunikace (jak?)**: letáky, věrnostní programy, sociální sítě, podpora prodeje v prodejně;
+- **prostředí prodejny a merchandising**: rozmístění zboží, atmosféra, vystavení v zorném poli;
 - **personál a služby**: poradenství, montáž, doprava, servis, vrácení zboží.
 
 > **Příklad: proč Klára nakoupila v prodejně.** Zákaznice Klára si nákladní kolo vybrala na webu a na sobotu si rezervovala zkušební jízdu. V prodejně kolo naložila oběma dětmi, prodavač jí nastavil sedlo a poradil s pláštěnkou. Kolo pak objednala z domova a vyzvedla si ho seřízené. E-shop dodal informace, prodejna jistotu. Kdyby Kolo s.r.o. prodejnu zrušilo, ušetřilo by nájem a přišlo by o krok, který u kola za 89 990 Kč rozhoduje.

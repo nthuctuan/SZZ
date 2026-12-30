@@ -4,7 +4,7 @@
 
 **Znění otázky:** Produkt jako součást marketingového mixu, produktový (výrobkový) mix jako nástroj práce marketéra. Proces a organizace vývoje nových výrobků z pohledu marketingu. Koncepce totálního produktu a jeho aplikace. Tržní cyklus životnosti produktu a jeho aplikace.
 
-> **Shrnutí.** Produkt je cokoli, co lze nabídnout na trhu k uspokojení potřeby nebo přání: výrobek, služba, zážitek, místo, osoba i myšlenka. Zákazník přitom nekupuje věc, ale užitek. Produkt je první a nejdůležitější nástroj marketingového mixu, ostatní P se od něj odvíjejí. Produktový mix (sortiment) je soubor všech produktů firmy. Popisuje ho šířka (počet produktových řad), délka (celkový počet položek), hloubka (počet variant položky) a konzistence (příbuznost řad). Marketér s ním pracuje tak, že řady rozšiřuje, doplňuje, zužuje a modernizuje a hodnotí je metodou ABC a maticí BCG. Vývoj nového výrobku probíhá v osmi fázích: vytváření nápadů, hodnocení a třídění, vývoj a testování koncepce, marketingová strategie, podnikatelská analýza, vývoj prototypu, tržní testy a komercializace. Mezi fázemi stojí rozhodovací brány (stage-gate). Organizačně ho zajišťují produktoví manažeři, výbory, oddělení nebo meziútvarové týmy. Totální produkt má tři vrstvy: jádro (základní užitek), vlastní produkt (kvalita, funkce, design, značka, obal) a rozšířený produkt (služby, záruka, servis). Životní cyklus produktu má čtyři etapy: zavádění, růst, zralost a útlum. V každé se mění prodej, zisk i strategie mixu.
+> **Shrnutí.** Produkt je cokoli, co lze nabídnout na trhu k uspokojení potřeby nebo přání: výrobek, služba, zážitek, místo, osoba i myšlenka. Zákazník přitom nekupuje věc, ale užitek. Produkt je první a nejdůležitější nástroj marketingového mixu, ostatní P se od něj odvíjejí. Produktový mix (sortiment) je soubor všech produktů firmy. Popisuje ho šířka (počet produktových řad), délka (celkový počet položek), hloubka (počet variant položky) a konzistence (příbuznost řad). Marketér s ním pracuje tak, že řady rozšiřuje, doplňuje, zužuje a modernizuje a hodnotí je metodou ABC a maticí BCG. Vývoj nového výrobku probíhá v osmi fázích: vytváření nápadů, hodnocení a třídění, vývoj a testování koncepce, marketingová strategie, podnikatelská analýza, vývoj prototypu, tržní testy a komercializace. Mezi fázemi stojí rozhodovací brány (*stage-gate*). Organizačně ho zajišťují produktoví manažeři, výbory, oddělení nebo meziútvarové týmy. Totální produkt má tři vrstvy: jádro (základní užitek), vlastní produkt (kvalita, funkce, design, značka, obal) a rozšířený produkt (služby, záruka, servis). Životní cyklus produktu má čtyři etapy: zavádění, růst, zralost a útlum. V každé se mění prodej, zisk i strategie mixu.
 
 *Osnova: produkt a jeho klasifikace → produktový mix → totální produkt → vývoj nových výrobků → životní cyklus produktu.*
 
@@ -16,8 +16,8 @@ Podle Kotlera je produkt vše, co lze nabídnout na trhu ke koupi, užívání n
 
 Klasifikace produktů:
 
-- **podle trvanlivosti**: zboží krátkodobé spotřeby (potraviny), dlouhodobé spotřeby (kolo, lednička) a služby,
-- **spotřební produkty**: **běžné** (rychle a bez rozmýšlení, pečivo), **výběrové** (srovnává se cena a kvalita, kolo, oblečení), **speciální** (jedinečná značka, kvůli které zákazník urazí kus cesty) a **nevyhledávané** (pojištění, pohřební služby),
+- **podle trvanlivosti**: zboží krátkodobé spotřeby (potraviny), dlouhodobé spotřeby (kolo, lednička) a služby;
+- **spotřební produkty**: **běžné** (rychle a bez rozmýšlení, pečivo), **výběrové** (srovnává se cena a kvalita, kolo, oblečení), **speciální** (jedinečná značka, kvůli které zákazník urazí kus cesty) a **nevyhledávané** (pojištění, pohřební služby);
 - **produkty pro firmy**: materiály a díly, investiční položky (stroje, budovy), provozní dodávky a služby.
 
 ## Produktový mix jako nástroj práce marketéra
@@ -35,10 +35,10 @@ Klasifikace produktů:
 
 Rozhodnutí marketéra:
 
-- **rozšíření řady** směrem dolů (levnější model), nahoru (prémiový) nebo oběma směry,
-- **doplnění řady** o další položky ve stejném cenovém pásmu,
-- **zúžení** a vyřazení ztrátových položek,
-- **modernizace** a **diferenciace**, tedy odlišení kvalitou, vlastnostmi nebo image,
+- **rozšíření řady** směrem dolů (levnější model), nahoru (prémiový) nebo oběma směry;
+- **doplnění řady** o další položky ve stejném cenovém pásmu;
+- **zúžení** a vyřazení ztrátových položek;
+- **modernizace** a **diferenciace**, tedy odlišení kvalitou, vlastnostmi nebo image;
 - **sortimentní analýzy**: **metoda ABC** podle Paretova pravidla (přibližně 20 % položek tvoří 80 % zisku) a **matice BCG** (otazníky, hvězdy, dojné krávy, bídní psi).
 
 > **Výpočet: které příslušenství si zaslouží místo.** Z deseti položek příslušenství vydělávají sedačky a plachty dohromady 800 000 Kč ročně, zbylých osm položek 200 000 Kč. Dvě položky z deseti tedy tvoří 80 % zisku. Firma u nich hlídá, aby nikdy nechyběly na skladě. U zbytku se ptá, zda ho má držet. Helmy vydělají málo, ale rodina s dětmi bez nich z prodejny neodjede, a proto v nabídce zůstanou. Metoda ABC tak dá podklad, rozhodnout musí člověk.
@@ -63,7 +63,7 @@ Stejné tři vrstvy najdete i u služby. V kosmetickém studiu je jádrem to, ž
 
 ## Vývoj nových výrobků z pohledu marketingu
 
-**Nový výrobek** přináší zákazníkovi vnímatelnou pozitivní změnu. Může být zcela nový pro svět, nová řada, rozšíření řady, zlepšení, přemístění na jiný trh (repositioning) nebo levnější verze. Zcela nových produktů je jen malá část. Firma ho získá **vlastním vývojem**, nebo **koupí** (akvizice, licence).
+**Nový výrobek** přináší zákazníkovi vnímatelnou pozitivní změnu. Může být zcela nový pro svět, nová řada, rozšíření řady, zlepšení, přemístění na jiný trh (*repositioning*) nebo levnější verze. Zcela nových produktů je jen malá část. Firma ho získá **vlastním vývojem**, nebo **koupí** (akvizice, licence).
 
 Fáze procesu vývoje:
 
@@ -71,12 +71,12 @@ Fáze procesu vývoje:
 2. **Hodnocení a třídění nápadů**: vyřadit slabé nápady brzy a silné nezahodit.
 3. **Vývoj a testování koncepce**: popis produktu z pohledu zákazníka a jeho ověření na cílové skupině.
 4. **Marketingová strategie**: cílový trh, positioning, cena, distribuce, rozpočet na první rok a dlouhodobé cíle.
-5. **Podnikatelská analýza**: odhad prodeje, nákladů, zisku a bodu zvratu.
+5. **Podnikatelská analýza**: odhad prodeje, nákladů, zisku a bodu zvratu (otázka [22](22-cena-v-marketingovem-mixu-cenove-strategie-a-metody-tvorby.md)).
 6. **Vývoj a testování prototypu**: funkční a spotřebitelské testy (alfa a beta).
 7. **Tržní testy**: prodej v omezeném regionu nebo simulovaný test.
 8. **Komercializace**: kdy, kde, komu a jak produkt uvést.
 
-Mezi fázemi jsou **brány (stage-gate)**, kde vedení rozhodne, zda projekt pokračuje. Proces řídí **produktový manažer**, **manažer nových produktů**, **výbor pro nové produkty**, **oddělení nových produktů** nebo **meziútvarový tým** (venture team), jak ukázala otázka [16](16-tymy-a-tymova-prace.md) na týmu nového modelu. Dnes ho zrychluje agilní přístup s minimálním životaschopným produktem (MVP).
+Mezi fázemi jsou **brány (stage-gate)**, kde vedení rozhodne, zda projekt pokračuje. Proces řídí **produktový manažer**, **manažer nových produktů**, **výbor pro nové produkty**, **oddělení nových produktů** nebo **meziútvarový tým** (*venture team*), jak ukázala otázka [16](16-tymy-a-tymova-prace.md) na týmu nového modelu. Dnes ho zrychluje agilní přístup s minimálním životaschopným produktem (MVP).
 
 > **Z praxe: New Coke.** Coca-Cola v dubnu 1985 změnila recepturu. Podle firmy novou chuť předtím v testech upřednostnila většina z téměř 200 000 lidí. Zákazníci přesto protestovali a po 79 dnech se původní nápoj vrátil jako Coca-Cola Classic. Testy se ptaly na chuť, nezjistily ale, jak silně jsou lidé k původní značce připoutaní. I pečlivě otestovaný výrobek tedy selže, když se firma zeptá na špatnou věc.
 
@@ -93,9 +93,9 @@ Mezi fázemi jsou **brány (stage-gate)**, kde vedení rozhodne, zda projekt pok
 
 → Stejný mix nemůže fungovat po celý život produktu. V zavádění si firma volí ze **čtyř strategií** podle ceny a výdajů na propagaci:
 
-- **rychlé sbírání smetany**: vysoká cena, vysoká propagace,
-- **pomalé sbírání smetany**: vysoká cena, nízká propagace,
-- **rychlé pronikání (penetrace)**: nízká cena, vysoká propagace,
+- **rychlé sbírání smetany**: vysoká cena, vysoká propagace;
+- **pomalé sbírání smetany**: vysoká cena, nízká propagace;
+- **rychlé pronikání (penetrace)**: nízká cena, vysoká propagace;
 - **pomalé pronikání**: nízká cena, nízká propagace.
 
 Ve zralosti prodlužuje firma život produktu **modifikací trhu** (neuživatelé, zákazníci konkurence, častější a nové užití, nové segmenty), **modifikací produktu** (kvalita, vlastnosti, styl) a **modifikací mixu**. Samotná zralost má tři fáze: růstovou, stabilní a slábnoucí. V útlumu firma volí mezi udržením investic, jejich výběrovým snížením, sklizní a odchodem z trhu. Vedle klasické křivky existují i jiné průběhy: **styl**, **móda**, **výstřelek** a **opakovaný cyklus** po oživení.

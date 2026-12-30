@@ -16,11 +16,11 @@ Distribuce se ze všech nástrojů mixu mění nejpomaleji. Cenu firma upraví z
 
 Distribuční politika rozhoduje o těchto oblastech:
 
-- **typ cesty**: přímá, nebo nepřímá,
-- **délka a šířka kanálu**: počet úrovní mezičlánků a počet mezičlánků na každé úrovni,
-- **typ distributorů**: velkoobchod, maloobchod, agenti a zprostředkovatelé, e-shopy a platformy,
-- **intenzita a exkluzivita**: kolik a kteří prodejci budou produkt nabízet,
-- **fyzická distribuce (logistika)**: doprava, sklady, zásoby, vyřizování objednávek,
+- **typ cesty**: přímá, nebo nepřímá;
+- **délka a šířka kanálu**: počet úrovní mezičlánků a počet mezičlánků na každé úrovni;
+- **typ distributorů**: velkoobchod, maloobchod, agenti a zprostředkovatelé, e-shopy a platformy;
+- **intenzita a exkluzivita**: kolik a kteří prodejci budou produkt nabízet;
+- **fyzická distribuce (logistika)**: doprava, sklady, zásoby, vyřizování objednávek;
 - **řízení kanálu**: výběr, motivace a hodnocení partnerů, řešení konfliktů.
 
 ## Řízení a organizace obchodní činnosti firmy
@@ -53,9 +53,9 @@ Distribuční politika rozhoduje o těchto oblastech:
 
 **Distribuční systémy** podle míry spolupráce členů:
 
-- **tradiční (konvenční) kanál**: nezávislí členové, každý maximalizuje vlastní zisk, časté konflikty,
-- **vertikální marketingový systém (VMS)**: členové jednají jako jeden celek. **Integrovaný** (korporátní) má jednoho vlastníka, například výrobce s vlastními prodejnami. **Administrovaný** stojí na síle dominantního člena, například obchodního řetězce. **Smluvní** spojuje členy smlouvami, jde o dobrovolné řetězce velkoobchodu, nákupní družstva maloobchodníků a **franšízy**,
-- **horizontální marketingový systém**: spolupráce dvou nebo více nespřízněných firem na stejné úrovni, například banka s bankomatem v síti obchodů,
+- **tradiční (konvenční) kanál**: nezávislí členové, každý maximalizuje vlastní zisk, časté konflikty;
+- **vertikální marketingový systém (VMS)**: členové jednají jako jeden celek. **Integrovaný** (korporátní) má jednoho vlastníka, například výrobce s vlastními prodejnami. **Administrovaný** stojí na síle dominantního člena, například obchodního řetězce. **Smluvní** spojuje členy smlouvami, jde o dobrovolné řetězce velkoobchodu, nákupní družstva maloobchodníků a **franšízy**;
+- **horizontální marketingový systém**: spolupráce dvou nebo více nespřízněných firem na stejné úrovni, například banka s bankomatem v síti obchodů;
 - **hybridní (vícekanálový) systém**: jedna firma oslovuje různé segmenty různými kanály.
 
 **Konflikty v kanálu** vznikají horizontálně (mezi prodejci) a vertikálně (výrobce prodává levněji na e-shopu než jeho prodejci). Řeší se jasnými pravidly, společnými cíli a spravedlivým rozdělením marží.
@@ -70,17 +70,17 @@ Mezičlánky existují, protože některé práce zvládnou levněji a lépe ne�
 
 **Funkce kanálu:**
 
-- **transakční (obchodní)**: nákup, prodej, vyjednávání ceny, převzetí rizika,
-- **logistické**: doprava, skladování, **přeměna výrobního sortimentu na obchodní** (výrobce dělá jeden druh ve velkém, zákazník chce malé množství od mnoha výrobců), překonání prostorového a časového nesouladu výroby a spotřeby,
+- **transakční (obchodní)**: nákup, prodej, vyjednávání ceny, převzetí rizika;
+- **logistické**: doprava, skladování, **přeměna výrobního sortimentu na obchodní** (výrobce dělá jeden druh ve velkém, zákazník chce malé množství od mnoha výrobců), překonání prostorového a časového nesouladu výroby a spotřeby;
 - **podpůrné**: financování (obchodní úvěr, splátky), informace o trhu, propagace, servis a záruka kvality.
 
 **Toky v kanálu:**
 
-- **fyzický tok** zboží (výrobce → zákazník),
-- **tok vlastnictví** (přechod vlastnického práva),
-- **platební tok** (zákazník → výrobce),
-- **informační tok** (oběma směry, například data o prodejích z pokladen),
-- **propagační tok** (reklama, podpora prodeje směrem k zákazníkovi),
+- **fyzický tok** zboží (výrobce → zákazník);
+- **tok vlastnictví** (přechod vlastnického práva);
+- **platební tok** (zákazník → výrobce);
+- **informační tok** (oběma směry, například data o prodejích z pokladen);
+- **propagační tok** (reklama, podpora prodeje směrem k zákazníkovi);
 - **objednávkový tok** a **tok rizika**.
 
 ![Toky v marketingovém kanálu Kolo s.r.o.](../../assets/grafy/MaM_21_toky.png)
@@ -89,7 +89,7 @@ Mezičlánky existují, protože některé práce zvládnou levněji a lépe ne�
 
 ## Hodnotové sítě
 
-**Hodnotový řetězec** (Porter) popisuje činnosti jedné firmy, které vytvářejí hodnotu. **Hodnotová síť** je širší: systém partnerství a aliancí, který firma vytvoří se svými dodavateli, dodavateli dodavatelů, distributory a zákazníky, aby společně vytvořili a doručili hodnotu.
+**Hodnotový řetězec** (Porter, otázka [25](25-marketing-jako-proces-tvorby-hodnoty-pro-zakaznika-pridana.md)) popisuje činnosti jedné firmy, které vytvářejí hodnotu. **Hodnotová síť** je širší: systém partnerství a aliancí, který firma vytvoří se svými dodavateli, dodavateli dodavatelů, distributory a zákazníky, aby společně vytvořili a doručili hodnotu.
 
 - **Směrem proti proudu (upstream)**: dodavatelé motorů, baterií a rámů.
 - **Směrem po proudu (downstream)**: distributoři, prodejny, servisy, leasingové společnosti, zákazníci.
@@ -105,14 +105,14 @@ Postup návrhu kanálu podle Kotlera:
 2. **Stanovení cílů a omezení**: požadované pokrytí trhu a úroveň služeb. Omezení vyplývají z produktu (rychle se kazící, objemný, technicky složitý), mezičlánků, konkurence, firmy a prostředí (legislativa).
 3. **Určení hlavních variant**: typy mezičlánků, jejich počet a vzájemné povinnosti (ceny, území, služby).
 4. **Hodnocení variant** podle tří kritérií:
-   - **ekonomická**: tržby a náklady jednotlivých variant, často přes bod zvratu,
-   - **kontrolní**: míra vlivu výrobce na cenu, prezentaci a servis,
+   - **ekonomická**: tržby a náklady jednotlivých variant, často přes bod zvratu;
+   - **kontrolní**: míra vlivu výrobce na cenu, prezentaci a servis;
    - **adaptační**: jak snadno lze kanál změnit, když se trh vyvíjí.
 
 **Intenzita distribuce:**
 
-- **intenzivní**: co nejvíc prodejních míst, u běžného zboží (nápoje, drogerie),
-- **selektivní**: vybraní prodejci podle kvality a servisu, u výběrového zboží (kola, elektronika),
+- **intenzivní**: co nejvíc prodejních míst, u běžného zboží (nápoje, drogerie);
+- **selektivní**: vybraní prodejci podle kvality a servisu, u výběrového zboží (kola, elektronika);
 - **exkluzivní**: jeden prodejce na území s výhradním právem, u luxusního a speciálního zboží (auta, značkové hodinky).
 
 > **Příklad: proč Kolo s.r.o. není v hypermarketu.** Hypermarket by firmě nabídl stovky zákazníků denně. Nákladní kolo ale potřebuje zkušební jízdu, poradenství a servis, a to zvládne jen specializovaná prodejna. Firma proto volí **selektivní distribuci** a přidává vlastní e-shop pro zákazníky, kteří už vědí, co chtějí. Platí za to menším pokrytím: v okrese bez smluvní prodejny si kolo nikdo nevyzkouší.

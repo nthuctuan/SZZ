@@ -18,9 +18,9 @@ Pojmu **management** odpovídá český výraz **řízení**. V užším smyslu 
 
 Moderní **systémy managementu** popisují, jak organizace uspořádá své struktury a procesy, aby jednala systematicky a dosahovala plánovaných výsledků. Většina z nich, včetně norem ISO 9001, 14001 a 45001, stojí na **cyklu PDCA** (Demingův cyklus):
 
-1. **Plan**: stanovit, čeho dosáhnout a jakými cestami,
-2. **Do**: uskutečnit, co bylo naplánováno (implementace),
-3. **Check**: zjistit, zda výsledky odpovídají plánu (kontrola),
+1. **Plan**: stanovit, čeho dosáhnout a jakými cestami;
+2. **Do**: uskutečnit, co bylo naplánováno (implementace);
+3. **Check**: zjistit, zda výsledky odpovídají plánu (kontrola);
 4. **Act**: zlepšit procesy a postupy, zvýšit kvalitu, snížit zmetkovitost.
 
 > **Příklad: PDCA na jedné reklamaci.** Modelové Kolo s.r.o. vyrábí nákladní elektrokola a zákazníci si stěžují na povolené brzdy. **Plan:** montáž přidá kontrolu brzd momentovým klíčem. **Do:** měsíc to zkouší jedna linka. **Check:** reklamací z této linky ubyde z deseti na dvě. **Act:** postup převezmou všechny linky a další kolo se zaměří na zbylé dvě reklamace. Cyklus tak začíná tím, co ukázala předchozí kontrola.
@@ -29,10 +29,10 @@ Moderní **systémy managementu** popisují, jak organizace uspořádá své str
 
 **Systém** je soubor prvků a vazeb mezi nimi, který sleduje určitý cíl a je oddělen od okolí. Systém řízení má tyto **prvky**:
 
-- **cíl řízení**: žádoucí stav, například plán, standard nebo norma; u termostatu 21 stupňů, v Kolo s.r.o. měsíční plán 120 prodaných nákladních kol,
-- **řídicí subjekt**: manažer nebo řídicí orgán; sleduje stav, chování a výsledky řízeného objektu a porovnává je s cílem,
-- **řízený objekt**: lidé, tým, útvar, proces nebo celá organizace,
-- **okolí**: zdroj vstupů i **poruch**, které vychylují objekt od cíle (pokles poptávky, výpadek dodavatele, nemoc pracovníka, nový zákon),
+- **cíl řízení**: žádoucí stav, například plán, standard nebo norma; u termostatu 21 stupňů, v Kolo s.r.o. měsíční plán 120 prodaných nákladních kol;
+- **řídicí subjekt**: manažer nebo řídicí orgán; sleduje stav, chování a výsledky řízeného objektu a porovnává je s cílem;
+- **řízený objekt**: lidé, tým, útvar, proces nebo celá organizace;
+- **okolí**: zdroj vstupů i **poruch**, které vychylují objekt od cíle (pokles poptávky, výpadek dodavatele, nemoc pracovníka, nový zákon);
 - **vstupy a výstupy**: zdroje, které do procesu vstupují, a výsledky, které z něj vycházejí.
 
 Řídicí subjekt pracuje se **třemi druhy informací**: o žádaném cíli, o stavu řízeného objektu a o poruše, která na objekt působí. Když jedna z nich chybí, řídí manažer zčásti naslepo.
@@ -43,9 +43,9 @@ Moderní **systémy managementu** popisují, jak organizace uspořádá své str
 
 **Vazby** propojují prvky do celku:
 
-- **přímá vazba** vede od subjektu k objektu a nese řídicí působení: rozhodnutí, plány, pokyny, motivaci, přidělení zdrojů,
-- **zpětná vazba** vede od objektu k subjektu a nese informace o skutečném stavu a výsledcích,
-- **dopředná vazba (feedforward)** umožní reagovat na poruchu dřív, než se projeví ve výsledku: předpověď poptávky, preventivní údržba, školení před zavedením nového stroje,
+- **přímá vazba** vede od subjektu k objektu a nese řídicí působení: rozhodnutí, plány, pokyny, motivaci, přidělení zdrojů;
+- **zpětná vazba** vede od objektu k subjektu a nese informace o skutečném stavu a výsledcích;
+- **dopředná vazba (feedforward)** umožní reagovat na poruchu dřív, než se projeví ve výsledku: předpověď poptávky, preventivní údržba, školení před zavedením nového stroje;
 - **vazby s okolím** přinášejí informace o trhu, legislativě a konkurenci.
 
 Systém se zpětnou vazbou je **uzavřený regulační obvod**, protože se řídí podle skutečného výsledku. Systém bez zpětné vazby je **otevřený**: vydává pokyny a nikdy nezjistí, zda fungují. Manažer, který rozdá úkoly a nekontroluje je, řídí otevřenou smyčkou.
@@ -56,15 +56,15 @@ Systém se zpětnou vazbou je **uzavřený regulační obvod**, protože se ří
 
 Zpětná vazba je **základní regulační mechanismus složitých systémů**. Princip je vždy stejný: porovnat plánovanou hodnotu se skutečnou, a když se liší, provést **korekci**. Rozlišují se dva typy:
 
-- **negativní (vyrovnávací) zpětná vazba** odchylku zmenšuje a drží systém u cíle; zásoba baterií klesne pod minimum a automaticky odejde objednávka,
+- **negativní (vyrovnávací) zpětná vazba** odchylku zmenšuje a drží systém u cíle; zásoba baterií klesne pod minimum a automaticky odejde objednávka;
 - **pozitivní (zesilující) zpětná vazba** odchylku zvětšuje; může vést k růstu (úspěch přiláká investory a schopné lidi), ale i k rozpadu (odchod jednoho mechanika přetíží ostatní a odejdou další).
 
 > **Poznámka: „negativní“ neznamená kritika.** V běžné řeči je negativní zpětná vazba výtka. V teorii řízení je to každá informace, která zmenšuje odchylku od cíle. Negativní zpětnou vazbou proto může být i pochvala, pokud člověka udrží u toho, co dělá správně.
 
 V managementu se zpětná vazba uplatňuje ve třech rovinách:
 
-1. **kontrola**: zpětná vazba o splnění úkolů a povinností, nazývaná „siamské dvojče“ plánování; postup je standard → měření → odchylka → rozbor příčin → korekce (otázka [7](07-implementace-a-kontrola-rizeni-zmen-pdca-a-dmaic.md)),
-2. **zpětná vazba lidem**: hodnocení výkonu, pochvala, kritika a rozvojové rozhovory; bez ní lidé nevědí, co dělají dobře a co mají zlepšit,
+1. **kontrola**: zpětná vazba o splnění úkolů a povinností, nazývaná „siamské dvojče“ plánování; postup je standard → měření → odchylka → rozbor příčin → korekce (otázka [7](07-implementace-a-kontrola-rizeni-zmen-pdca-a-dmaic.md));
+2. **zpětná vazba lidem**: hodnocení výkonu, pochvala, kritika a rozvojové rozhovory; bez ní lidé nevědí, co dělají dobře a co mají zlepšit;
 3. **zpětná vazba od zákazníků a trhu**: reklamace, recenze, NPS a data o prodeji.
 
 Kvalitní zpětná vazba umožní včasnou korekci, zvyšuje výkon i motivaci, buduje důvěru a učí organizaci. Chybějící nebo zkreslená zpětná vazba vede k rozhodování podle dojmu a k opakování stejných chyb.
@@ -75,23 +75,23 @@ Kvalitu zpětné vazby nelze posoudit jedním číslem. Nejdřív je potřeba v�
 
 **Kritéria kvality:**
 
-- **včasnost**: přijde dřív, než je na korekci pozdě; týdenní přehled, ne roční audit,
-- **přesnost a spolehlivost**: data odpovídají skutečnosti,
-- **konkrétnost**: popisuje chování a výsledek, ne osobu; „objednávka odešla o dva dny později“, ne „jsi nespolehlivý“,
-- **relevance a úplnost**: týká se cílů a nic podstatného nechybí,
-- **srozumitelnost**: příjemce ví, co z ní plyne,
-- **obousměrnost**: příjemce může reagovat a vzniká dialog,
+- **včasnost**: přijde dřív, než je na korekci pozdě; týdenní přehled, ne roční audit;
+- **přesnost a spolehlivost**: data odpovídají skutečnosti;
+- **konkrétnost**: popisuje chování a výsledek, ne osobu; „objednávka odešla o dva dny později“, ne „jsi nespolehlivý“;
+- **relevance a úplnost**: týká se cílů a nic podstatného nechybí;
+- **srozumitelnost**: příjemce ví, co z ní plyne;
+- **obousměrnost**: příjemce může reagovat a vzniká dialog;
 - **akčnost**: vede k opatření a ke změně chování.
 
 **Nástroje měření:**
 
-- **KPI a odchylky plán-skutečnost** (controlling): jak velká odchylka je a jak rychle se ji podaří napravit,
-- **doba reakce**: čas od vzniku problému do jeho zjištění a nápravy; u termostatu minuta, u ročního hodnocení rok,
-- **360° zpětná vazba**: pracovníka hodnotí nadřízený, kolegové, vybraní podřízení i on sám; hodnocení kolegů a podřízených je anonymní, zpracuje ho odborný útvar a hodnocený dostane jen celkový výsledek; s hodnocením od interních či externích zákazníků a dodavatelů jde o **540° zpětnou vazbu**, u které se kvůli nestrannosti vyplatí externí konzultant,
-- **průzkumy spokojenosti a angažovanosti** zaměstnanců (eNPS) a zákazníků (NPS, CSAT),
+- **KPI a odchylky plán-skutečnost** (*controlling*): jak velká odchylka je a jak rychle se ji podaří napravit;
+- **doba reakce**: čas od vzniku problému do jeho zjištění a nápravy; u termostatu minuta, u ročního hodnocení rok;
+- **360° zpětná vazba**: pracovníka hodnotí nadřízený, kolegové, vybraní podřízení i on sám; hodnocení kolegů a podřízených je anonymní, zpracuje ho odborný útvar a hodnocený dostane jen celkový výsledek; s hodnocením od interních či externích zákazníků a dodavatelů jde o **540° zpětnou vazbu**, u které se kvůli nestrannosti vyplatí externí konzultant;
+- **průzkumy spokojenosti a angažovanosti** zaměstnanců (eNPS) a zákazníků (NPS, CSAT);
 - **pravidelnost a pokrytí**: kolik lidí dostává zpětnou vazbu a jak často, například měsíční rozhovory mezi vedoucím a pracovníkem.
 
-Pro rozhovor se osvědčuje model **SBI**: popsat **situaci** (situation), **chování** (behaviour) a jeho **dopad** (impact) a domluvit další krok.
+Pro rozhovor se osvědčuje model **SBI**: popsat **situaci** (*situation*), **chování** (behaviour) a jeho **dopad** (impact) a domluvit další krok.
 
 > **Příklad: Jana po prezentaci.** „Dnes u velkého zákazníka (situace) jsi v úvodu spočítal, kolik ušetří za auto (chování), a on se hned doptával (dopad). U ceny servisu ses zasekl a zákazník znejistěl. Příště si ji projdeme předem.“ Obchodník ví, co opakovat, co změnit a kdy. Věta „bylo to docela dobré“ by mu neřekla nic.
 

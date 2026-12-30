@@ -24,21 +24,21 @@ Nejkratší definice zní: **marketing je naplňování potřeb se ziskem** (Kot
 
 Trh prošel třemi etapami:
 
-1. **etapa přežití** (do roku 1750): samozásobení, decentralizovaná a pak centralizovaná směna na tržištích; vznik peněz,
-2. **etapa produktivní** (od parního stroje a průmyslové revoluce do 30. let 20. století): stroje zvyšují produktivitu, ale **poptávka převyšuje nabídku**, zákazník nemá na výběr a výrobce nemusí zjišťovat jeho potřeby,
+1. **etapa přežití** (do roku 1750): samozásobení, decentralizovaná a pak centralizovaná směna na tržištích; vznik peněz;
+2. **etapa produktivní** (od parního stroje a průmyslové revoluce do 30. let 20. století): stroje zvyšují produktivitu, ale **poptávka převyšuje nabídku**, zákazník nemá na výběr a výrobce nemusí zjišťovat jeho potřeby;
 3. **etapa spotřebitelská** (od 50. let 20. století): poválečný růst, nasycení trhů, **nabídka převyšuje poptávku** a z trhu prodávajícího se stává **trh kupujícího**.
 
-Kotler popisuje novější posun jako **Marketing 1.0 až 5.0**: od produktu přes zákazníka a lidské hodnoty k digitálnímu marketingu a k technologiím (umělá inteligence, data) ve službách člověka. Jiné členění mluví o éře výrobní, výrobkové, prodejní a marketingové, po kterých přišla éra **vztahová** a **digitální**.
+Kotler popisuje novější posun jako **Marketing 1.0 až 5.0** (otázka [30](30-marketing-4-0-a-5-0-priciny-a-dusledky-posunu-marketingu-v.md)): od produktu přes zákazníka a lidské hodnoty k digitálnímu marketingu a k technologiím (umělá inteligence, data) ve službách člověka. Jiné členění mluví o éře výrobní, výrobkové, prodejní a marketingové, po kterých přišla éra **vztahová** a **digitální**.
 
 ## Vývoj podnikatelských koncepcí a jejich charakteristiky
 
 Modelová firma Kolo s.r.o. z otázek [11](11-strategie-a-politika-rlz-planovani-lidskych-zdroju.md) až [16](16-tymy-a-tymova-prace.md) vyrábí nákladní elektrokola. Ukažme si, jak by se chovala v každé koncepci:
 
-- **výrobní koncepce**: zákazníci chtějí levné a dostupné výrobky, zisk přinese tlak na náklady; Kolo by vyrábělo jeden levný model ve velkých sériích,
-- **výrobková koncepce**: zákazníci chtějí nejlepší kvalitu a výkon, zisk přinesou inovace; Kolo by vyvíjelo nejlehčí rám na trhu, i když ho nikdo nechce,
-- **prodejní koncepce**: zákazníci sami nekoupí dost, je třeba je přesvědčit; Kolo by tlačilo slevy, telemarketing a prodejní kampaně,
-- **marketingová koncepce**: nejdřív zjistit potřeby cílového trhu a uspokojit je lépe než konkurence; Kolo zjistí, že kurýrní firmy potřebují nosnost 200 kg, servis do 48 hodin a raději si kola pronajmou, než aby je kupovaly (otázka PaF 13),
-- **sociálně-marketingová koncepce**: uspokojit zákazníka tak, aby to zachovalo nebo zlepšilo blaho společnosti; Kolo vykupuje a recykluje baterie,
+- **výrobní koncepce**: zákazníci chtějí levné a dostupné výrobky, zisk přinese tlak na náklady; Kolo by vyrábělo jeden levný model ve velkých sériích;
+- **výrobková koncepce**: zákazníci chtějí nejlepší kvalitu a výkon, zisk přinesou inovace; Kolo by vyvíjelo nejlehčí rám na trhu, i když ho nikdo nechce;
+- **prodejní koncepce**: zákazníci sami nekoupí dost, je třeba je přesvědčit; Kolo by tlačilo slevy, telemarketing a prodejní kampaně;
+- **marketingová koncepce**: nejdřív zjistit potřeby cílového trhu a uspokojit je lépe než konkurence; Kolo zjistí, že kurýrní firmy potřebují nosnost 200 kg, servis do 48 hodin a raději si kola pronajmou, než aby je kupovaly (otázka [13](../podnikani-a-finance/13-lidsky-faktor-v-intrapodnikani.md) z okruhu Podnikání a finance);
+- **sociálně-marketingová koncepce**: uspokojit zákazníka tak, aby to zachovalo nebo zlepšilo blaho společnosti; Kolo vykupuje a recykluje baterie;
 - **holistická koncepce**: propojit vše výše; záleží na všem.
 
 > **Z praxe: Baťa drtí drahotu.** V roce 1922 koruna rychle posilovala, lidé čekali na nižší ceny a boty zůstávaly ve skladech. Baťa od 1. září zlevnil v průměru na polovinu. Dělníkům musel snížit mzdy asi o 40 % a slíbil jim za to potraviny a další potřeby za poloviční ceny. Lidé vzali prodejny útokem. Jiný výrobce by se ptal, za kolik musí prodávat, aby pokryl náklady. Baťa se ptal, kolik může zákazník zaplatit, a náklady tomu přizpůsobil. Účet za to ovšem zčásti zaplatili zaměstnanci.

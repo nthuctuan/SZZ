@@ -14,8 +14,8 @@ Modelová firma Kolo s.r.o. potřebuje pro novou linku 14 montážníků náklad
 
 Koubek staví celou oblast na třech pojmech:
 
-- **pracovní úkol** je část práce, která se skládá z jedné či více operací a je určená konečným výsledkem: například zapojit kabeláž baterie,
-- **práce** je soubor pracovních úkolů natolik podobných, že je lze spojit a přidělit jednomu pracovníkovi či skupině: montáž elektropohonu,
+- **pracovní úkol** je část práce, která se skládá z jedné či více operací a je určená konečným výsledkem: například zapojit kabeláž baterie;
+- **práce** je soubor pracovních úkolů natolik podobných, že je lze spojit a přidělit jednomu pracovníkovi či skupině: montáž elektropohonu;
 - **pracovní místo** zařazuje jedince do organizační struktury a přiřazuje mu okruh úkolů a odpovědnosti přiměřený jeho schopnostem: montážník elektrokol v dílně B.
 
 > **Poznámka: místo, pozice a role.** V praxi se tyto pojmy volně zaměňují. Pracovní místo existuje, i když je právě neobsazené. Pozicí se často myslí místo, na kterém už někdo pracuje, a rolí to, jak se má člověk chovat a čeho má dosáhnout.
@@ -24,23 +24,23 @@ Koubek staví celou oblast na třech pojmech:
 
 **Vytváření pracovních míst** je podle Koubka proces, při kterém se definují konkrétní úkoly jedince nebo skupiny a seskupují se do pracovních míst, která mají **efektivně uspokojovat potřeby organizace i potřeby pracovníků**. Vychází ze tří skupin podmínek:
 
-- **charakteristiky podniku**: cíle, produkce, technika, technologie, organizační struktura,
-- **charakteristiky pracovníků**: znalosti, dovednosti, osobnost, potřeby,
+- **charakteristiky podniku**: cíle, produkce, technika, technologie, organizační struktura;
+- **charakteristiky pracovníků**: znalosti, dovednosti, osobnost, potřeby;
 - **vnější faktory**: zákony a zvyklosti.
 
 Systém pevných pracovních míst funguje ve stabilním prostředí. Dnes se cení pružnost, proto se firmy posouvají k **pracovním rolím**: role popisuje spíš **chování a očekávané výsledky** než výčet úkolů. Místo popisu a specifikace pak vzniká **profil role** a seznam **schopností** potřebných k jejímu výkonu.
 
 Při vytváření míst existují dva přístupy:
 
-- **mechanistický přístup** (Taylor) dělí práci na úzce specializované operace; nekvalifikovaný pracovník se rychle zaučí a podává vysoký výkon, platí za to jednostrannou zátěží, monotonií a omezeným rozvojem,
+- **mechanistický přístup** (Taylor) dělí práci na úzce specializované operace; nekvalifikovaný pracovník se rychle zaučí a podává vysoký výkon, platí za to jednostrannou zátěží, monotonií a omezeným rozvojem;
 - **motivační přístup** vychází z toho, že **nejlepším motivátorem je práce sama**; dobře navržená práce má **celistvost, rozmanitost, významnost, autonomii a zpětnou vazbu** (model Hackmana a Oldhama).
 
 Motivační přístup používá tyto **formy**:
 
-- **rotace** úkolů a míst: **krátkodobá** v rámci směny nebo týdne proti monotonii a jednostranné zátěži, **dlouhodobá** v řádu měsíců či let pro rozšíření zkušeností,
-- **rozšiřování úkolů** (horizontální integrace): spojení prací se stejnou náročností, například několika montážních operací do jednoho celku,
-- **obohacování úkolů** (vertikální integrace): práce vyžaduje širší znalosti, je celistvější a samostatnější, například montážník si sám kontroluje kvalitu,
-- **posilování pravomocí** (empowerment): trvalé zmocnění rozhodovat a jednat, na rozdíl od jednorázového delegování,
+- **rotace** úkolů a míst: **krátkodobá** v rámci směny nebo týdne proti monotonii a jednostranné zátěži, **dlouhodobá** v řádu měsíců či let pro rozšíření zkušeností;
+- **rozšiřování úkolů** (horizontální integrace): spojení prací se stejnou náročností, například několika montážních operací do jednoho celku;
+- **obohacování úkolů** (vertikální integrace): práce vyžaduje širší znalosti, je celistvější a samostatnější, například montážník si sám kontroluje kvalitu;
+- **posilování pravomocí** (*empowerment*): trvalé zmocnění rozhodovat a jednat, na rozdíl od jednorázového delegování;
 - **tailoring**: šití místa na míru konkrétnímu pracovníkovi, aby optimálně využil své schopnosti a byl motivovaný.
 
 K trendům patří **flexibilní podnik** (výrobní buňky obsluhované autonomními týmy, kmenoví i dočasní pracovníci) a **distanční práce**. Používá se i jiné dělení přístupů: **tradiční** s pevnými popisy, **kompetenční** podle potřebných schopností, **flexibilní** s pružnými týmovými rolemi a **projektový**, kdy se lidé přidělují do projektů.
@@ -55,10 +55,10 @@ K trendům patří **flexibilní podnik** (výrobní buňky obsluhované autonom
 
 **Postup analýzy** má obvykle pět kroků:
 
-1. **určit účel** analýzy (nábor, hodnocení, odměňování) a místa, která se budou analyzovat,
-2. **shromáždit informace** od pracovníka na místě, jeho **nadřízeného**, **spolupracovníků**, **odborníků** a z **písemných materiálů**,
-3. použít vhodné **metody**: **analýzu dokumentů** (předpisy, technologické postupy, dosavadní popisy), **pozorování** pracovníka při práci, **dotazník** a **rozhovor**,
-4. informace **zpracovat a ověřit**, nejlépe s pracovníkem i nadřízeným, a podle potřeby místo **ohodnotit** (náročnost, odpovědnost) pro odměňování,
+1. **určit účel** analýzy (nábor, hodnocení, odměňování) a místa, která se budou analyzovat;
+2. **shromáždit informace** od pracovníka na místě, jeho **nadřízeného**, **spolupracovníků**, **odborníků** a z **písemných materiálů**;
+3. použít vhodné **metody**: **analýzu dokumentů** (předpisy, technologické postupy, dosavadní popisy), **pozorování** pracovníka při práci, **dotazník** a **rozhovor**;
+4. informace **zpracovat a ověřit**, nejlépe s pracovníkem i nadřízeným, a podle potřeby místo **ohodnotit** (náročnost, odpovědnost) pro odměňování;
 5. sepsat **výstupy** a průběžně je **aktualizovat**.
 
 ![Analýza pracovního místa a využití jejích výstupů](../../assets/grafy/MaM_12_analyza.png)
@@ -86,7 +86,7 @@ Odezvu na nabídku ovlivňují **ovlivnitelné faktory**: obsah a způsob inform
 |---|---|---|
 | nástroje | řízení následnictví, interní výběrové řízení, vnitřní mobilita | inzerce, úřad práce, job servery a web firmy, personální agentury, školy, profesní organizace, veletrhy, doporučení zaměstnanců |
 | výhody | firma uchazeče zná, levnější a rychlejší, vyšší spokojenost a morálka, nižší fluktuace, zachování kultury | širší výběr, nové myšlenky a zkušenosti, nutné při růstu nebo pro chybějící kvalifikaci |
-| nevýhody | omezený výběr, provozní slepota, uvolní se další místo, rivalita mezi kolegy | dražší a pomalejší, delší adaptace, vyšší riziko omylu, může demotivovat vlastní lidi |
+| nevýhody | omezený výběr, provozní slepota, uvolní se další místo, rivalita mezi kolegy | dražší a pomalejší, delší adaptace (otázka [13](13-vyber-prijimani-a-adaptace-pracovniku.md)), vyšší riziko omylu, může demotivovat vlastní lidi |
 
 → Oba zdroje se doplňují: vnitřní posiluje loajalitu a kulturu, vnější přináší počet a nové know-how.
 

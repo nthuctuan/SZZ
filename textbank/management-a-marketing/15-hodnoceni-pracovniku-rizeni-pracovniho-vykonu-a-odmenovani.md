@@ -16,21 +16,21 @@ V modelové firmě Kolo s.r.o. berou montážníci Ondřej (ten, který v otázc
 
 **Řízení pracovního výkonu** je podle Dvořákové „systematický proces zlepšování pracovního výkonu organizace pomocí rozvíjení výkonů jedinců a týmů“. Na rozdíl od jednorázového hodnocení stojí na **participaci**: cíle se domlouvají, ne nařizují. Firemní cíle se **kaskádují** na útvary, týmy a jednotlivce, takže každý ví, jak jeho práce přispívá k celku. Koubek popisuje **fáze**:
 
-1. **definování role** pracovníka (úkoly, odpovědnosti, potřebné schopnosti),
-2. **dohoda o pracovním výkonu** (ústní nebo písemná),
-3. **dohoda o rozvoji schopností**,
-4. **řízení výkonu v průběhu období** (průběžná zpětná vazba, úprava cílů),
+1. **definování role** pracovníka (úkoly, odpovědnosti, potřebné schopnosti);
+2. **dohoda o pracovním výkonu** (ústní nebo písemná);
+3. **dohoda o rozvoji schopností**;
+4. **řízení výkonu v průběhu období** (průběžná zpětná vazba, úprava cílů);
 5. **závěrečné posouzení** výkonu, které otevírá další cyklus.
 
 ## Metody hodnocení pracovníků
 
-- **řízení podle cílů (MBO)**: na začátku se stanoví měřitelné cíle, na konci se posoudí jejich splnění,
-- **srovnání se standardním výkonem**: s normou (v Kolo s.r.o. čtyři kola na montéra za měsíc, otázka [11](11-strategie-a-politika-rlz-planovani-lidskych-zdroju.md)),
-- **hodnoticí stupnice**: posouzení kritérií na škále, například 1 až 5; varianta **BARS** popisuje každý stupeň konkrétním chováním,
-- **metoda kritických případů**: hodnotitel zaznamenává výrazně dobré a špatné situace během roku,
-- **srovnávání pracovníků**: pořadí nebo párové srovnání,
-- **sebehodnocení**: pracovník hodnotí sám sebe a podklad se porovná s hodnocením nadřízeného,
-- **development centre**: simulace a úkoly zaměřené na rozvojový potenciál,
+- **řízení podle cílů (MBO)**: na začátku se stanoví měřitelné cíle, na konci se posoudí jejich splnění;
+- **srovnání se standardním výkonem**: s normou (v Kolo s.r.o. čtyři kola na montéra za měsíc, otázka [11](11-strategie-a-politika-rlz-planovani-lidskych-zdroju.md));
+- **hodnoticí stupnice**: posouzení kritérií na škále, například 1 až 5; varianta **BARS** popisuje každý stupeň konkrétním chováním;
+- **metoda kritických případů**: hodnotitel zaznamenává výrazně dobré a špatné situace během roku;
+- **srovnávání pracovníků**: pořadí nebo párové srovnání;
+- **sebehodnocení**: pracovník hodnotí sám sebe a podklad se porovná s hodnocením nadřízeného;
+- **development centre**: simulace a úkoly zaměřené na rozvojový potenciál;
 - **360° zpětná vazba**: hodnotí nadřízený, kolegové, podřízení, případně zákazníci.
 
 Nejdůležitější částí je **hodnoticí rozhovor**: připravený, v klidu, založený na faktech z celého období, s prostorem pro názor pracovníka a s dohodou o dalších krocích. Hodnotitelé dělají typické **chyby**: **haló efekt** (jedna výrazná vlastnost přebije ostatní), **centrální tendence** (všichni „průměrní“), **předpojatost a efekt zakotvení**, **kumulativní chyba** (zátěž z minulosti), **chyba kontrastu**, **negativismus** a **favorizace**.
@@ -41,15 +41,15 @@ Nejdůležitější částí je **hodnoticí rozhovor**: připravený, v klidu, 
 
 **Výstupy hodnocení** podle Dvořákové:
 
-- určit **úroveň výkonu** a kvality práce a **potenciál** pracovníka,
-- určit **silné a slabé stránky**,
-- umožnit **zlepšení výkonu**,
-- získat **podklady pro odměňování**,
-- identifikovat **potřeby vzdělávání a možnosti postupu** (otázka [14](14-rozvoj-kariery-nadbytecnost-a-vzdelavani-pracovniku.md)),
-- zvýšit **motivaci**, identifikaci s cíli firmy a loajalitu,
+- určit **úroveň výkonu** a kvality práce a **potenciál** pracovníka;
+- určit **silné a slabé stránky**;
+- umožnit **zlepšení výkonu**;
+- získat **podklady pro odměňování**;
+- identifikovat **potřeby vzdělávání a možnosti postupu** (otázka [14](14-rozvoj-kariery-nadbytecnost-a-vzdelavani-pracovniku.md));
+- zvýšit **motivaci**, identifikaci s cíli firmy a loajalitu;
 - získat **zpětnou vazbu** od pracovníků.
 
-**Dohoda o pracovním výkonu** určuje, **jakých cílů** má pracovník v období dosáhnout, **jaké prostředky a kompetence** k tomu dostane a **jak bude odměněn**. Cíle mají být **SMART**: specifické, měřitelné, dosažitelné, relevantní a časově ohraničené.
+**Dohoda o pracovním výkonu** určuje, **jakých cílů** má pracovník v období dosáhnout, **jaké prostředky a kompetence** k tomu dostane a **jak bude odměněn**. Cíle mají být **SMART** (otázka [6](06-rozhodovani-a-planovani.md)): specifické, měřitelné, dosažitelné, relevantní a časově ohraničené.
 
 > **Příklad: na čem se dohodla Lenka s Pavlem.** Pavel dnes smontuje tři kola měsíčně. Do konce pololetí má zvládnout čtyři, mít za celou dobu nejvýš jednu reklamaci a do června projít kurzem montáže baterií. Firma mu dá zaučení od Ondřeje a zaplatí kurz. Když cíle splní, dostane prémii 10 % základní mzdy, tedy 3 400 Kč měsíčně. Pavel u stolu upozornil, že mu chybí momentový klíč, a Lenka ho objednala. Kdyby cíle jen přišly e-mailem, nedozvěděla by se to.
 
@@ -57,10 +57,10 @@ Nejdůležitější částí je **hodnoticí rozhovor**: připravený, v klidu, 
 
 Firma potřebuje **filozofii odměňování**: co je hlavním důvodem rozdílů ve mzdách (znalosti, výkon, způsobilosti), jakým nástrojem stanoví individuální mzdu, jaký podíl **pohyblivé složky** považuje za motivační a jaké pravomoci svěří vedoucím. Z ní vychází **mzdová politika** s pěti **cíli**:
 
-- **získat a stabilizovat** pracovníky,
-- **stimulovat k výkonu**,
-- udržet objem mezd v **efektivním poměru k produktivitě práce**,
-- prosazovat **odůvodněnou diferenciaci** mezd,
+- **získat a stabilizovat** pracovníky;
+- **stimulovat k výkonu**;
+- udržet objem mezd v **efektivním poměru k produktivitě práce**;
+- prosazovat **odůvodněnou diferenciaci** mezd;
 - zajistit **konkurenceschopnost** mezd na trhu.
 
 **Diferenciace mezd** jsou objektivně odůvodněné rozdíly ve mzdách. Patří k nejcitlivějším tématům, protože rozhoduje o tom, zda lidé považují mzdy za spravedlivé, a definitivní řešení nemá. Výši mzdy určují **vnitřní mzdotvorné faktory** (náročnost a postavení pracovního místa, výsledky a chování, pracovní podmínky) a **vnější** (trh práce, legislativa: minimální mzda od 1. 1. 2027 **24 900 Kč**). Platí **princip rovného zacházení**: stejná odměna za stejnou práci nebo práci stejné hodnoty.

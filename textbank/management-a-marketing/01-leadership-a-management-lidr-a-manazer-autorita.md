@@ -37,29 +37,29 @@ Manažer i lídr pracují s lidmi, ale každý potřebuje trochu jinou výbavu.
 
 **Manažer** potřebuje podle **Katzova modelu** tři skupiny dovedností:
 
-- **technické (odborné)**: znalost oboru, metod, technologií, trhu, ekonomiky a práva,
-- **lidské (interpersonální)**: komunikace, motivace, zpětná vazba, řešení konfliktů,
+- **technické (odborné)**: znalost oboru, metod, technologií, trhu, ekonomiky a práva;
+- **lidské (interpersonální)**: komunikace, motivace, zpětná vazba, řešení konfliktů;
 - **koncepční**: vidět organizaci jako celek a myslet strategicky.
 
 ![Podíl dovedností podle úrovně řízení](../../assets/grafy/MaM_01_katz.png)
 
 *Popis grafu:* čím výš v hierarchii, tím víc váží koncepční dovednosti a tím méně technické. Lidské dovednosti jsou stejně důležité na všech úrovních. Jana jako obchodnice vynikala v technických dovednostech, jako vedoucí musí rychle přidat lidské.
 
-K manažerské práci patří **manažerské funkce** (plánování, organizování, personalistika, vedení, kontrola a rozhodování, viz otázky [5](05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md) až [9](09-organizovani-a-prace-s-informacemi-organizacni-struktury.md)) a **role podle Mintzberga**:
+K manažerské práci patří **manažerské funkce** (plánování, organizování, personalistika, vedení, kontrola a rozhodování, viz otázky [6](06-rozhodovani-a-planovani.md) až [10](10-rizeni-lidskych-zdroju-a-personalni-cinnosti.md)) a **role podle Mintzberga**:
 
-- **interpersonální**: představitel, vedoucí, spojovatel,
-- **informační**: monitor (sbírá informace), šiřitel, mluvčí,
+- **interpersonální**: představitel, vedoucí, spojovatel;
+- **informační**: monitor (sbírá informace), šiřitel, mluvčí;
 - **rozhodovací**: podnikatel (iniciuje změny), řešitel problémů, alokátor zdrojů, vyjednavač.
 
 K nim se přidává role **administrativní**, tedy správa agendy a rozpočtu. Vlastnosti manažera se dělí na **vrozené**, jako přirozenou schopnost organizovat, empatii a ochotu převzít odpovědnost, a **získané**, jako znalosti, zkušenosti a vyjednávací dovednosti.
 
 **Lídr** potřebuje hlavně:
 
-- **vizi** a schopnost ji srozumitelně sdělit,
-- **komunikaci a aktivní naslouchání**,
-- **emoční inteligenci** (D. Goleman): sebeuvědomění, sebeřízení, empatie a sociální dovednosti,
-- **důvěryhodnost**: dělá, co říká,
-- schopnost **inspirovat, delegovat a rozvíjet druhé** (koučink, mentoring),
+- **vizi** a schopnost ji srozumitelně sdělit;
+- **komunikaci a aktivní naslouchání**;
+- **emoční inteligenci** (D. Goleman): sebeuvědomění, sebeřízení, empatie a sociální dovednosti;
+- **důvěryhodnost**: dělá, co říká;
+- schopnost **inspirovat, delegovat a rozvíjet druhé** (koučink, mentoring);
 - **odvahu** rozhodnout a nést odpovědnost i za chybu.
 
 Seznamy se zčásti překrývají. Komunikaci, rozhodování a delegování potřebují oba. Rozdíl je v těžišti: manažer víc plánuje a kontroluje, lídr víc přesvědčuje a rozvíjí.
@@ -70,8 +70,8 @@ Nejjednodušší rozdíl je v tom, odkud se moc bere. **Manažer je jmenován** 
 
 Z toho plynou další rozdíly:
 
-- **manažer spravuje** a udržuje systém v chodu, **lídr mění** směr a přesvědčuje lidi, aby změnu přijali,
-- **manažer má podřízené**, **lídr následovníky**,
+- **manažer spravuje** a udržuje systém v chodu, **lídr mění** směr a přesvědčuje lidi, aby změnu přijali;
+- **manažer má podřízené**, **lídr následovníky**;
 - manažer, který není lídrem, dosáhne poslušnosti, ale ne zapálení; lídr bez manažerských dovedností nadchne, ale výsledky nedotáhne.
 
 Ideálem je **manažer-lídr**, který podle situace volí řízení, nebo vedení. V krizi, rutinním provozu a s nezkušeným týmem pomůže pevné řízení. Při změně, tvořivé práci a se zkušeným týmem je lepší vést a nechat lidem prostor. Tuto myšlenku rozvíjí **situační vedení** (Hersey a Blanchard) a **manažerská mřížka** (Blake a Moutonová).

@@ -20,7 +20,7 @@ Firma, která chce uspět, potřebuje **strategický záměr**. Ten tvoří **vi
 
 Dvořáková rozlišuje dva druhy strategie ŘLZ:
 
-- **celková strategie** (někdy „komplexní“) míří na změnu celé organizace: chce ovlivnit myšlení, hodnoty a firemní kulturu, například přechod od kultury rozkazů ke kultuře odpovědnosti,
+- **celková strategie** (někdy „komplexní“) míří na změnu celé organizace: chce ovlivnit myšlení, hodnoty a firemní kulturu, například přechod od kultury rozkazů ke kultuře odpovědnosti;
 - **specifická strategie** se zaměřuje na jednu personální činnost: **strategii získávání**, **strategii rozvoje**, **strategii pracovních vztahů**, odměňování a podobně.
 
 Strategie bývá zakotvena v dokumentu, který obsahuje i analýzy a předpovědi vnějších vlivů (politický, inflační, mzdový a demografický vývoj), hodnocení technických, sociálních a legislativních trendů, analýzu hlavních oblastí ŘLZ a odhad budoucích požadavků na personalisty. **Strategické řízení lidských zdrojů** je pak konkrétní úsilí o dosažení cílů personální strategie a jeho nástrojem je **strategické personální plánování**.
@@ -29,7 +29,7 @@ Strategie bývá zakotvena v dokumentu, který obsahuje i analýzy a předpověd
 
 **Politika řízení lidských zdrojů** jsou **pravidla řízení a organizace personálních činností**, podle Koubka systém **relativně stabilních zásad** a soubor opatření v oblasti práce a pracovníků. Vychází z **hodnot** firmy a klade důraz na spravedlivé, slušné a zásadové jednání se zaměstnanci. Členíme ji dvojím způsobem:
 
-- podle formy je **formalizovaná** (psaná, souhrnný dokument nebo samostatné dokumenty pro jednotlivé činnosti), nebo **nepsaná** (sdílená, případně vynucovaná managementem),
+- podle formy je **formalizovaná** (psaná, souhrnný dokument nebo samostatné dokumenty pro jednotlivé činnosti), nebo **nepsaná** (sdílená, případně vynucovaná managementem);
 - podle oblasti se skládá z **dílčích politik**: politiky získávání a výběru, odměňování, vzdělávání, hodnocení, pracovních vztahů a péče o zaměstnance.
 
 **Význam formalizované politiky**: vymezuje postupy, dává manažerům společnou základnu pro řízení lidí a je dokladem odpovědnosti firmy při auditu. Koubek dodává, že **upevňuje identifikaci zaměstnanců s firmou, vytváří příznivé klima a omezuje konflikty**. Podmínkou je, aby ji zaměstnanci znali a aby firma brala vážně jejich připomínky.
@@ -53,7 +53,7 @@ Strategie bývá zakotvena v dokumentu, který obsahuje i analýzy a předpověd
 
 **Předpověď poptávky po práci** ovlivňují změny ve vnějším prostředí, rozhodnutí firmy a změny způsobené zaměstnanci. Vychází z ročního rozpočtu a objemu činnosti a používá dvě skupiny metod:
 
-- **intuitivní**: **odborné odhady** (formální průzkum mezi manažery) a **delfská metoda** (několik kol anonymních odhadů expertů, dokud se nesblíží),
+- **intuitivní**: **odborné odhady** (formální průzkum mezi manažery) a **delfská metoda** (několik kol anonymních odhadů expertů, dokud se nesblíží);
 - **kvantitativní**: **extrapolace** (minulý trend se prodlouží do budoucnosti) a **indexování** (počet lidí se váže na ukazatel, například jeden servisní technik na 500 prodaných kol).
 
 Nejlepší bývá **kombinace** obou. Celkový počet lidí, který z předpovědi vyjde, je **hrubá potřeba**.
@@ -66,7 +66,7 @@ Nejlepší bývá **kombinace** obou. Celkový počet lidí, který z předpově
 
 *Popis grafu:* sloupce vedou zleva od dnešního stavu přes odchody k lidem, kteří ve firmě zůstanou. Přeškolení a vnější nábor je pak doplní až na hrubou potřebu. Šipka ukazuje čistou potřebu.
 
-**Metody pro podporu plánování.** Pro odhad pokrytí potřeby slouží **bilanční metoda** (intuitivní) a **markovovská analýza** (kvantitativní): matice pravděpodobností, s jakou pracovníci přecházejí mezi pozicemi, zůstávají nebo odcházejí. Zvláštní oblastí je **plánování následnictví**, spojené s **řízením talentů**: jeho nástroji jsou **schémata následnictví** (kdo může nahradit koho) a **seznamy manažerských rezerv**.
+**Metody pro podporu plánování.** Pro odhad pokrytí potřeby slouží **bilanční metoda** (intuitivní) a **markovovská analýza** (kvantitativní): matice pravděpodobností, s jakou pracovníci přecházejí mezi pozicemi, zůstávají nebo odcházejí. Zvláštní oblastí je **plánování následnictví**, spojené s **řízením talentů** (otázka [14](14-rozvoj-kariery-nadbytecnost-a-vzdelavani-pracovniku.md)): jeho nástroji jsou **schémata následnictví** (kdo může nahradit koho) a **seznamy manažerských rezerv**.
 
 > **Z praxe: nový šéf týž den.** V dubnu 2004 náhle zemřel Jim Cantalupo, předseda představenstva a generální ředitel McDonald's. Správní rada ještě ten den jmenovala jeho nástupcem Charlieho Bella, který s ním šestnáct měsíců úzce spolupracoval a o kterém se jako o nástupci mluvilo. Firma nemusela měsíce hledat. Stejně uvažuje i Kolo s.r.o., kde mistr montáže odejde za dva roky do důchodu.
 

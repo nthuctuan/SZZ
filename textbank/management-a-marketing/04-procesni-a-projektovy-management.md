@@ -12,17 +12,17 @@ Modelové Kolo s.r.o. vyřídí ročně přes tisíc objednávek nákladních el
 
 ## Procesní management
 
-**Proces** je soubor činností, který vyžaduje jeden nebo více vstupů a vytváří výstup, jenž má pro zákazníka hodnotu (Hammer a Champy). Zákazníkem může být vnější odběratel i další útvar uvnitř firmy. Procesy se dělí na hlavní, podpůrné a řídicí (otázka PaF 3).
+**Proces** je soubor činností, který vyžaduje jeden nebo více vstupů a vytváří výstup, jenž má pro zákazníka hodnotu (Hammer a Champy). Zákazníkem může být vnější odběratel i další útvar uvnitř firmy. Procesy se dělí na hlavní, podpůrné a řídicí (otázka [3](../podnikani-a-finance/03-podnikove-procesy-vyroba-zasobovani-a-odbyt.md) z okruhu Podnikání a finance).
 
 **Procesní management** je soubor činností pro plánování, sledování a zlepšování výkonnosti procesů. Místo funkčního pohledu, kde každé oddělení dělá své, sleduje celý tok práce **napříč útvary** od požadavku zákazníka po jeho uspokojení. Zákazníka totiž nezajímá, že sklad svou část udělal rychle, když pak kolo týden čeká na montáž.
 
 **Čím se vyznačuje:**
 
-- **opakovatelnost a standardizace**: stejná kvalita bez ohledu na to, kdo práci dělá, a lepší zastupitelnost pracovníků,
-- **vlastník procesu**: odpovědná osoba napříč útvary,
-- **měření**: ukazatele výkonnosti (KPI) a cílové hodnoty,
-- **neustálé zlepšování**: cyklus PDCA, Kaizen, štíhlé řízení (lean), Six Sigma; normy ISO stojí na zlepšování procesů podle zkušeností z minula,
-- **mapování a dokumentace**: procesní mapy, směrnice a postupy,
+- **opakovatelnost a standardizace**: stejná kvalita bez ohledu na to, kdo práci dělá, a lepší zastupitelnost pracovníků;
+- **vlastník procesu**: odpovědná osoba napříč útvary;
+- **měření**: ukazatele výkonnosti (KPI) a cílové hodnoty;
+- **neustálé zlepšování**: cyklus PDCA, Kaizen, štíhlé řízení (lean), Six Sigma; normy ISO stojí na zlepšování procesů podle zkušeností z minula;
+- **mapování a dokumentace**: procesní mapy, směrnice a postupy;
 - při potřebě radikální změny **reengineering (BPR)**: přepracování procesu od základu.
 
 Jednoduchým nástrojem pro zmapování procesu je **SIPOC** (Supplier, Input, Process, Output, Customer).
@@ -43,18 +43,18 @@ Jednoduchým nástrojem pro zmapování procesu je **SIPOC** (Supplier, Input, P
 
 Od výroby stále téhož produktu se projektová práce liší pěti znaky:
 
-- **změna**: projekty slouží k zavádění změn v organizaci,
-- **nejistota**: s úkolem je málo zkušeností,
-- **dočasnost**: projekt má začátek a konec,
-- **jedinečnost**: výsledek se nevyrábí rutinně,
+- **změna**: projekty slouží k zavádění změn v organizaci;
+- **nejistota**: s úkolem je málo zkušeností;
+- **dočasnost**: projekt má začátek a konec;
+- **jedinečnost**: výsledek se nevyrábí rutinně;
 - **polyfunkčnost**: projekt potřebuje lidi s různými dovednostmi, často i z více firem.
 
 **Projektový management** je aplikace znalostí, dovedností, nástrojů a technik na projektové činnosti tak, aby projekt dosáhl cílů. Projekt prochází **životním cyklem**:
 
-1. předprojektová fáze: myšlenka, studie proveditelnosti, podnikatelský záměr,
-2. zahájení: cíle, zadání, tým,
-3. plánování: rozsah, harmonogram, rozpočet, rizika,
-4. realizace a kontrola: kontrolní dny, řízení změn,
+1. předprojektová fáze: myšlenka, studie proveditelnosti, podnikatelský záměr;
+2. zahájení: cíle, zadání, tým;
+3. plánování: rozsah, harmonogram, rozpočet, rizika;
+4. realizace a kontrola: kontrolní dny, řízení změn;
 5. ukončení: předání, vyhodnocení, poučení pro příště.
 
 K nástrojům patří logický rámec, struktura prací (WBS), Ganttův diagram, metoda kritické cesty, milníky, analýza rizik a matice odpovědnosti. U nejistých projektů, například vývoje softwaru, se používá agilní přístup s krátkými iteracemi (Scrum).
@@ -88,21 +88,21 @@ Oba přístupy se přitom doplňují. Výsledkem projektu je často nový nebo z
 
 Obecně se úspěšnost managementu posuzuje podle dvou kritérií:
 
-- **účelnost (effectiveness)**: dosáhnout právě toho, co bylo očekáváno,
+- **účelnost (effectiveness)**: dosáhnout právě toho, co bylo očekáváno;
 - **efektivnost (efficiency)**: dosáhnout cíle s minimem nákladů, času a zdrojů.
 
-> **Poznámka: české překlady se liší.** Effectiveness najdete jako účelnost i efektivnost, efficiency jako efektivnost i účinnost. Dvě učebnice tak mohou stejným slovem myslet opak. Bezpečnější je říct obsah: dělat správné věci (effectiveness) a dělat věci správně (efficiency).
+> **Poznámka: české překlady se liší.** Effectiveness najdete jako účelnost i efektivnost, efficiency jako efektivnost i účinnost. Dvě učebnice tak mohou stejným slovem myslet opak. Bezpečnější je říct obsah: dělat správné věci (*effectiveness*) a dělat věci správně (*efficiency*).
 
 **Úspěšnost procesu** se měří **průběžně** pomocí KPI:
 
-- čas: doba průběhu objednávky, dodržení slíbeného termínu,
-- náklady: náklady na jedno provedení, produktivita,
-- kvalita: chybovost, podíl kol, která projdou testem napoprvé,
+- čas: doba průběhu objednávky, dodržení slíbeného termínu;
+- náklady: náklady na jedno provedení, produktivita;
+- kvalita: chybovost, podíl kol, která projdou testem napoprvé;
 - zákazník: spokojenost (NPS), reklamace.
 
 **Úspěšnost projektu** se měří **jednorázově** po skončení, ve dvou rovinách:
 
-- **úspěch řízení projektu**: projekt skončil v termínu, v rozpočtu, v rozsahu a kvalitě; během projektu se průběžně sleduje metodou vydělané hodnoty,
+- **úspěch řízení projektu**: projekt skončil v termínu, v rozpočtu, v rozsahu a kvalitě; během projektu se průběžně sleduje metodou vydělané hodnoty;
 - **úspěch projektu**: zda přinesl očekávané **přínosy**, například nové tržby nebo úspory.
 
 Projekt může skončit včas a v rozpočtu, a přesto selhat, pokud nový model nikdo nekupuje. 
@@ -125,8 +125,8 @@ Oba potřebují podobné měkké dovednosti, jako je komunikace a empatie. Liš�
 
 **Další praktické příklady:**
 
-- **proces ve velké firmě**: výrobní systém Toyoty se standardizovanou prací a odstraňováním plýtvání,
-- **projekt**: uvedení nového nákladního kola s rozpočtem, harmonogramem a týmem z vývoje, nákupu a obchodu; po zahájení sériové výroby se projekt uzavře a montáž přejde do běžného procesu,
+- **proces ve velké firmě**: výrobní systém Toyoty se standardizovanou prací a odstraňováním plýtvání;
+- **projekt**: uvedení nového nákladního kola s rozpočtem, harmonogramem a týmem z vývoje, nákupu a obchodu; po zahájení sériové výroby se projekt uzavře a montáž přejde do běžného procesu;
 - **další projekty**: zavedení informačního systému ERP, stavba haly nebo zavedení ISO 9001, jehož výsledkem jsou popsané a řízené procesy.
 
 **Častá chyba:** označit za projekt každou velkou nebo důležitou činnost. Rozhoduje jedinečnost a dočasnost. Roční účetní závěrka je důležitá, ale opakuje se, a je proto procesem.

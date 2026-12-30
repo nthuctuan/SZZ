@@ -14,33 +14,33 @@ Modelová firma Kolo s.r.o. zvolila segment rodin ve městě a pozici „bezpeč
 
 Strategie (STP, otázka [27](27-nediferencovany-diferencovany-a-koncentrovany-marketing-stp.md), a strategie růstu a konkurence, otázka [28](28-marketingovy-management-a-strategie-ansoff-porter-kotlerovy.md)) říká, co chce firma dosáhnout. Mix říká, co konkrétně udělá, aby to zákazník poznal.
 
-- **definice (Kotler)**: soubor taktických marketingových nástrojů, které firma kombinuje, aby vyvolala požadovanou odezvu cílového trhu,
-- **vztah ke strategii**: mixu vždy předchází segmentace, cílení a positioning; mix je taktika, ne strategie,
-- **pro každý cílový segment** se sestavuje vlastní mix (u diferencovaného marketingu několik mixů),
+- **definice (Kotler)**: soubor taktických marketingových nástrojů, které firma kombinuje, aby vyvolala požadovanou odezvu cílového trhu;
+- **vztah ke strategii**: mixu vždy předchází segmentace, cílení a positioning; mix je taktika, ne strategie;
+- **pro každý cílový segment** se sestavuje vlastní mix (u diferencovaného marketingu několik mixů);
 - **účinný mix**: nástroje se navzájem podporují a dávají zákazníkovi nejvyšší hodnotu při splnění cílů firmy.
 
 ## Proces implementace a formulace mixu
 
 Implementace převádí plán do činností a zajišťuje, že se skutečně provedou.
 
-1. **marketingové cíle** z plánu: tržby, podíl, znalost značky, počet zákazníků (SMART),
-2. **sestavení mixu** pro cílový segment v souladu s pozicí,
-3. **akční plán (marketingový program)**: konkrétní úkoly, odpovědné osoby, termíny a **rozpočet**,
-4. **realizace**: organizace marketingu, lidé, systémy (CRM, e-shop), spolupráce s obchodem, výrobou a partnery,
+1. **marketingové cíle** z plánu: tržby, podíl, znalost značky, počet zákazníků (SMART);
+2. **sestavení mixu** pro cílový segment v souladu s pozicí;
+3. **akční plán (marketingový program)**: konkrétní úkoly, odpovědné osoby, termíny a **rozpočet**;
+4. **realizace**: organizace marketingu, lidé, systémy (CRM, e-shop), spolupráce s obchodem, výrobou a partnery;
 5. **kontrola**:
-   - **kontrola ročního plánu** (tržby, podíl, náklady na marketing vůči tržbám),
-   - **kontrola ziskovosti** (podle produktů, segmentů, kanálů),
-   - **kontrola efektivnosti** (reklamy, prodejního týmu, distribuce),
-   - **strategická kontrola** (marketingový audit),
+   - **kontrola ročního plánu** (tržby, podíl, náklady na marketing vůči tržbám);
+   - **kontrola ziskovosti** (podle produktů, segmentů, kanálů);
+   - **kontrola efektivnosti** (reklamy, prodejního týmu, distribuce);
+   - **strategická kontrola** (marketingový audit);
 6. **korekce**: úprava mixu nebo plánu podle výsledků.
 
 > **Příklad: od cíle k úkolu na úterý.** Cíl zní prodat 400 rodinných kol ročně (otázka [22](22-cena-v-marketingovem-mixu-cenove-strategie-a-metody-tvorby.md)). Marketérka ho rozepíše na 12 měsíců s rozpočtem 1,8 mil. Kč na komunikaci. V březnu proběhnou zkušební jízdy u deseti školek, zodpovídá za ně Jana a mají přinést 30 objednávek. Když jich po čtvrtletí přijde 12, firma ví, který krok nefunguje, a může ho změnit dřív, než utratí zbytek peněz.
 
 ## Nástroje mixu 4P a jejich sladění
 
-- **produkt** (otázka [19](19-produkt-produktovy-mix-vyvoj-novych-vyrobku-a-zivotni-cyklus.md)): jádro, vlastní produkt (kvalita, design, značka, obal) a rozšířený produkt (servis, záruka, financování),
-- **cena** (otázka [22](22-cena-v-marketingovem-mixu-cenove-strategie-a-metody-tvorby.md)): cenová strategie, slevy, platební podmínky; musí odpovídat pozici a vnímané hodnotě,
-- **distribuce (místo)** (otázka [21](21-distribuce-a-distribucni-politika-marketingove-kanaly.md)): kanály, pokrytí trhu, logistika,
+- **produkt** (otázka [19](19-produkt-produktovy-mix-vyvoj-novych-vyrobku-a-zivotni-cyklus.md)): jádro, vlastní produkt (kvalita, design, značka, obal) a rozšířený produkt (servis, záruka, financování);
+- **cena** (otázka [22](22-cena-v-marketingovem-mixu-cenove-strategie-a-metody-tvorby.md)): cenová strategie, slevy, platební podmínky; musí odpovídat pozici a vnímané hodnotě;
+- **distribuce (místo)** (otázka [21](21-distribuce-a-distribucni-politika-marketingove-kanaly.md)): kanály, pokrytí trhu, logistika;
 - **marketingová komunikace** (otázka [23](23-marketingova-komunikace-a-komunikacni-mix.md)): reklama, podpora prodeje, PR, osobní prodej, přímý a digitální marketing.
 
 > **Příklad: mix rodinného kola.**
@@ -58,16 +58,16 @@ Implementace převádí plán do činností a zajišťuje, že se skutečně pro
 
 Pojetí mixu se měnilo s tím, jak se marketing přesouval od výrobku ke službám, zákazníkovi a vztahům.
 
-- **J. Culliton (konec 40. let)**: manažer jako „mixér ingrediencí“, který kombinuje různé postupy,
-- **N. H. Borden (1964, článek The Concept of the Marketing Mix)**: pojem marketingový mix, dlouhý seznam prvků (plánování produktu, cena, značka, distribuce, osobní prodej, reklama, balení…),
-- **R. Clewett a E. J. McCarthy (1960)**: zjednodušení na **4P** (product, price, place, promotion); McCarthy nahradil „distribution“ pojmem „place“,
-- **B. Booms a M. J. Bitnerová (1981)**: **7P služeb**, k 4P přidali **lidi** (people), **procesy** (process) a **materiální prostředí** (physical evidence), protože služba je nehmotná a vzniká při kontaktu se zákazníkem,
-- **R. Lauterborn (1990), přejal Kotler**: **4C** z pohledu zákazníka,
-  - produkt → **hodnota pro zákazníka** (customer value),
-  - cena → **náklady zákazníka** (cost), včetně času a úsilí,
-  - místo → **pohodlí** (convenience),
-  - propagace → **komunikace** (communication), obousměrná,
-- **P. Kotler (holistický marketing, 2012)**: **nová 4P**: **lidé** (zaměstnanci i zákazníci), **procesy**, **programy** (původní 4P a další aktivity), **výkonnost** (finanční i nefinanční výsledky, značka, společenská odpovědnost),
+- **J. Culliton (konec 40. let)**: manažer jako „mixér ingrediencí“, který kombinuje různé postupy;
+- **N. H. Borden (1964, článek The Concept of the Marketing Mix)**: pojem marketingový mix, dlouhý seznam prvků (plánování produktu, cena, značka, distribuce, osobní prodej, reklama, balení…);
+- **R. Clewett a E. J. McCarthy (1960)**: zjednodušení na **4P** (*product, price, place, promotion*); McCarthy nahradil „distribution“ pojmem „place“;
+- **B. Booms a M. J. Bitnerová (1981)**: **7P služeb** (otázka [20](20-marketing-sluzeb-a-obchodu.md)), k 4P přidali **lidi** (*people*), **procesy** (*process*) a **materiální prostředí** (*physical evidence*), protože služba je nehmotná a vzniká při kontaktu se zákazníkem;
+- **R. Lauterborn (1990), přejal Kotler**: **4C** z pohledu zákazníka;
+  - produkt → **hodnota pro zákazníka** (*customer value*);
+  - cena → **náklady zákazníka** (*cost*), včetně času a úsilí;
+  - místo → **pohodlí** (*convenience*);
+  - propagace → **komunikace** (*communication*), obousměrná;
+- **P. Kotler (holistický marketing, 2012)**: **nová 4P**: **lidé** (zaměstnanci i zákazníci), **procesy**, **programy** (původní 4P a další aktivity), **výkonnost** (finanční i nefinanční výsledky, značka, společenská odpovědnost);
 - **hodnotové pojetí**: volba, poskytování a komunikace hodnoty; **3V** N. Kumara (hodnotný zákazník, hodnotná nabídka, hodnototvorná síť, otázka [25](25-marketing-jako-proces-tvorby-hodnoty-pro-zakaznika-pridana.md)).
 
 ![Vývoj marketingového mixu](../../assets/grafy/MaM_29_vyvoj_mixu.png)
@@ -86,7 +86,7 @@ Základních 4P zůstává, ale v jednotlivých odvětvích se přidávají prvk
 |---|---|---|
 | spotřební výrobky | 4P | standardní produkt, masová distribuce a komunikace |
 | služby | 6P (Hesková), 7P (Booms a Bitnerová) | lidé, procesy, u 7P i materiální prostředí: služba je nehmotná a neoddělitelná od poskytovatele |
-| cestovní ruch a pohostinství | 8P | lidé, balíčky (packaging), programování (program pobytu), partnerství (spolupráce v destinaci) |
+| cestovní ruch a pohostinství | 8P | lidé, balíčky (*packaging*), programování (program pobytu), partnerství (spolupráce v destinaci) |
 | školství | 8P | participanti (studenti, učitelé), pedagogické přístupy, participační aktivizace, atmosféra školy |
 | bankovnictví | 6P | lidé (poradci), procesy (rychlost, bezpečnost, digitální kanály) |
 | obchod | 7P | produkt rozložený do tří složek (sortiment, značky, doprovodné služby) a lidé (personál): obchodník prodává cizí výrobky, odlišuje se nabídkou a obsluhou |
@@ -95,8 +95,8 @@ Základních 4P zůstává, ale v jednotlivých odvětvích se přidávají prvk
 
 Další specifika:
 
-- **B2B trhy**: důraz na **osobní prodej**, technickou podporu, dlouhodobé vztahy, cenu stanovenou vyjednáváním a spolehlivost dodávek,
-- **digitální trhy a e-commerce**: personalizace produktu, dynamické ceny, přímý prodej online, obsahový a výkonnostní marketing; blízko pohledu 4C,
+- **B2B trhy**: důraz na **osobní prodej**, technickou podporu, dlouhodobé vztahy, cenu stanovenou vyjednáváním a spolehlivost dodávek;
+- **digitální trhy a e-commerce**: personalizace produktu, dynamické ceny, přímý prodej online, obsahový a výkonnostní marketing; blízko pohledu 4C;
 - **neziskový a veřejný sektor**: místo zisku společenský cíl; k mixu se přidávají partnerství, politika (legislativa) a financování (dárci, dotace).
 
 > **Příklad: servis má sedm P.** Kolo je výrobek, jeho oprava je služba. Zákazník si ji nemůže předem prohlédnout, a proto ji hodnotí podle toho, co vidí. Kolo s.r.o. tedy školí mechaniky (lidé), zavede rezervaci přes internet a náhradní kolo (procesy) a předá protokol o opravě v čisté dílně (materiální prostředí). Pokud mechanik zapomene zavolat, že je hotovo, nepomůže ani dokonalá oprava.

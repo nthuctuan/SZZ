@@ -28,12 +28,12 @@ MIS je podle Kotlera soubor **lidí, zařízení a informačních technologií**
 ## Data mining a marketingová inteligence
 
 - **data mining** („dolování dat“): hledání vzorců ve velkých souborech dat pomocí výkonné techniky a složitých programů. Podle Kotlera a Kellera má čtyři hlavní využití:
-  - **získání zákazníků** (kdo se podobá dnešním dobrým zákazníkům),
-  - **udržení zákazníků a jejich věrnosti**,
-  - **odchod zákazníků** (kdo pravděpodobně odejde a proč),
+  - **získání zákazníků** (kdo se podobá dnešním dobrým zákazníkům);
+  - **udržení zákazníků a jejich věrnosti**;
+  - **odchod zákazníků** (kdo pravděpodobně odejde a proč);
   - **analýza nákupního koše** (co lidé kupují spolu).
 - **marketingová inteligence** (AMA): systém, který marketingová data shromáždí, zpracuje, vyhodnotí a zpřístupní v podobě, ve které manažerům slouží k plánování a rozhodování. Data se tím mění v poznatky.
-  - v praxi zahrnuje **sledování konkurence** (competitive intelligence), **sledování sociálních sítí** (social listening) a nástroje **business intelligence** (přehledové panely, reporty).
+  - v praxi zahrnuje **sledování konkurence** (*competitive intelligence*), **sledování sociálních sítí** (*social listening*) a nástroje **business intelligence** (přehledové panely, reporty).
 
 → Rozdíl: interní systém říká, **co se stalo**, zpravodajský systém, **co se děje**, výzkum odpovídá na otázku **proč a co by se stalo, kdyby**.
 
@@ -43,12 +43,12 @@ Marketingový výzkum je **systematické určování, shromažďování, analyzo
 
 Předmět výzkumu:
 
-- **trh**: velikost, potenciál, tržní podíly, trendy,
-- **zákazníci**: potřeby, chování, postoje, spokojenost, segmenty,
-- **produkt**: test konceptu, názvu, obalu, nového výrobku,
-- **cena**: cenová citlivost, ochota platit,
-- **distribuce**: dostupnost, výkonnost prodejců,
-- **komunikace**: předtesty a posttesty reklamy, znalost značky,
+- **trh**: velikost, potenciál, tržní podíly, trendy;
+- **zákazníci**: potřeby, chování, postoje, spokojenost, segmenty;
+- **produkt**: test konceptu, názvu, obalu, nového výrobku;
+- **cena**: cenová citlivost, ochota platit;
+- **distribuce**: dostupnost, výkonnost prodejců;
+- **komunikace**: předtesty a posttesty reklamy, znalost značky;
 - **konkurence** a **makroprostředí**.
 
 → **Průzkum trhu** je jen jedna část marketingového výzkumu, i když nejznámější.
@@ -67,11 +67,11 @@ Předmět výzkumu:
 
 **Podle účelu**:
 
-- **monitorovací**: soustavně sleduje interní (ceny, objednávky, podíly) a externí údaje (vývoj ekonomiky, poptávky),
-- **explorativní (průzkumný)**: pomáhá porozumět nejasné situaci a formulovat hypotézy; používá dostupné studie, pozorování a rozhovory s experty,
-- **deskriptivní (popisný)**: popisuje trh, jak je (velikost, struktura zákazníků, postoje),
-- **kauzální (příčinný)**: ověřuje hypotézy o vztahu příčiny a následku, typicky experimentem,
-- **prognostický**: odhaduje budoucí vývoj z údajů deskriptivního a kauzálního výzkumu,
+- **monitorovací**: soustavně sleduje interní (ceny, objednávky, podíly) a externí údaje (vývoj ekonomiky, poptávky);
+- **explorativní (průzkumný)**: pomáhá porozumět nejasné situaci a formulovat hypotézy; používá dostupné studie, pozorování a rozhovory s experty;
+- **deskriptivní (popisný)**: popisuje trh, jak je (velikost, struktura zákazníků, postoje);
+- **kauzální (příčinný)**: ověřuje hypotézy o vztahu příčiny a následku, typicky experimentem;
+- **prognostický**: odhaduje budoucí vývoj z údajů deskriptivního a kauzálního výzkumu;
 - **koncepční**: přidává data o celé ekonomice a usiluje o ucelený obraz.
 
 > **Poznámka: informativní, nebo explorativní?** Starší překlady Kotlera uvádějí jen tři typy cílů výzkumu: informativní, deskriptivní a kauzální. Informativní výzkum je totéž co explorativní. Má upřesnit problém a navrhnout hypotézy, takže obvykle stojí na začátku.
@@ -90,18 +90,18 @@ Další členění: podle **rozsahu vzorku** (vyčerpávající, reprezentativn�
 
 ## Metody sběru primárních dat
 
-- **dotazování**: osobní (PAPI na papíře, CAPI s tabletem), telefonické (CATI), online (CAWI), písemné,
-- **pozorování**: chování v prodejně, mystery shopping, sledování pohledu (eye-tracking), analýza chování na webu,
-- **experiment**: změní se jedna proměnná a měří se účinek; laboratorní, terénní, **A/B test** na webu,
+- **dotazování**: osobní (PAPI na papíře, CAPI s tabletem), telefonické (CATI), online (CAWI), písemné;
+- **pozorování**: chování v prodejně, mystery shopping, sledování pohledu (*eye-tracking*), analýza chování na webu;
+- **experiment**: změní se jedna proměnná a měří se účinek; laboratorní, terénní, **A/B test** na webu;
 - **kvalitativní techniky**: hloubkový rozhovor, skupinová diskuse (focus group, 6 až 10 lidí s moderátorem), projektivní techniky (doplňování vět, asociace).
 
 ## Proces marketingového výzkumu
 
 1. **definice problému a cílů**: nejdůležitější krok. Špatně položená otázka znehodnotí celý výzkum.
-2. **plán výzkumu**: zdroje dat, metoda, nástroj (dotazník), výběr vzorku (náhodný, kvótní, záměrný), rozpočet, harmonogram,
-3. **sběr dat**: v terénu nebo z databází; nejdražší fáze a největší zdroj chyb,
-4. **analýza**: kontrola a třídění dat, statistické zpracování,
-5. **prezentace výsledků**: závěry a doporučení srozumitelné pro management,
+2. **plán výzkumu**: zdroje dat, metoda, nástroj (dotazník), výběr vzorku (náhodný, kvótní, záměrný), rozpočet, harmonogram;
+3. **sběr dat**: v terénu nebo z databází; nejdražší fáze a největší zdroj chyb;
+4. **analýza**: kontrola a třídění dat, statistické zpracování;
+5. **prezentace výsledků**: závěry a doporučení srozumitelné pro management;
 6. **marketingové rozhodnutí**.
 
 > **Příklad: výzkum předplatného krok za krokem.** Zadání zní: „Mají firmy v kraji zájem o předplatné elektrokol a kolik zaplatí?“ Marketérka nejdřív projde dostupné studie a udělá šest rozhovorů s personalisty (explorativní výzkum). Pak rozešle firmám online dotazník (deskriptivní). Nakonec službu vyzkouší u pěti firem za dvě různé ceny (kauzální). Pět firem nic nedokáže statisticky, ale ukáže, jestli lidé opravdu zaplatí to, co v dotazníku slíbili.

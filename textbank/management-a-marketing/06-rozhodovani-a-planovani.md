@@ -38,19 +38,19 @@ Rozhodování může být **individuální**, nebo **skupinové**. Skupina přin
 
 Podle toho, co víme o budoucnosti, se rozhoduje:
 
-- **za jistoty**: víme, jaký stav nastane a jaké budou důsledky každé varianty,
-- **za rizika**: známe možné stavy a jejich **pravděpodobnosti**, ze statistik nebo z odhadů expertů,
+- **za jistoty**: víme, jaký stav nastane a jaké budou důsledky každé varianty;
+- **za rizika**: známe možné stavy a jejich **pravděpodobnosti**, ze statistik nebo z odhadů expertů;
 - **za nejistoty**: stavy známe jen částečně a jejich pravděpodobnosti neznáme.
 
-**Riziko** je spojeno s činností s nejistým výsledkem, který může ovlivnit finanční situaci nebo i ohrozit existenci podniku. Má i druhou stránku: úspěch může zvýšit příjmy a zlepšit pověst. **Nejistota** je neschopnost spolehlivě odhadnout budoucí vývoj faktorů, například prodejních cen nebo poptávky (otázka PaF 6).
+**Riziko** je spojeno s činností s nejistým výsledkem, který může ovlivnit finanční situaci nebo i ohrozit existenci podniku. Má i druhou stránku: úspěch může zvýšit příjmy a zlepšit pověst. **Nejistota** je neschopnost spolehlivě odhadnout budoucí vývoj faktorů, například prodejních cen nebo poptávky (otázka [6](../podnikani-a-finance/06-rizika-podnikani-a-risk-management.md) z okruhu Podnikání a finance).
 
 **Nejistota a riziko vznikají z několika zdrojů:**
 
-- rozhodujeme o **budoucnosti** a čím delší horizont, tím větší nejistota,
-- **informace jsou neúplné a nepřesné** nebo je jejich získání drahé a pomalé,
-- okolí je **složité a proměnlivé**: trhy, technologie, legislativa (otázka [5](05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md)),
-- **jiné subjekty**, tedy konkurenti, zákazníci a dodavatelé, reagují nepředvídatelně,
-- působí **náhodné jevy**: počasí, havárie, pandemie,
+- rozhodujeme o **budoucnosti** a čím delší horizont, tím větší nejistota;
+- **informace jsou neúplné a nepřesné** nebo je jejich získání drahé a pomalé;
+- okolí je **složité a proměnlivé**: trhy, technologie, legislativa (otázka [5](05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md));
+- **jiné subjekty**, tedy konkurenti, zákazníci a dodavatelé, reagují nepředvídatelně;
+- působí **náhodné jevy**: počasí, havárie, pandemie;
 - rozhodovatel má **omezenou racionalitu** (H. Simon): omezený čas, znalosti a schopnost zpracovat informace.
 
 **Rozhodovací matice** ukazuje, jak se vybírá. Kolo s.r.o. volí, jak velkou novou kapacitu postaví. Poptávka po nákladních kolech může být nízká, střední nebo vysoká (zisk v mil. Kč za rok):
@@ -61,7 +61,7 @@ Podle toho, co víme o budoucnosti, se rozhoduje:
 | střední rozšíření | 0 | 5 | 6 | 0 + 2,5 + 1,2 = **3,7** |
 | velké rozšíření | −4 | 4 | 10 | −1,2 + 2,0 + 2,0 = **2,8** |
 
-- **za rizika** se volí nejvyšší očekávaná hodnota, tedy **střední rozšíření**,
+- **za rizika** se volí nejvyšší očekávaná hodnota, tedy **střední rozšíření**;
 - **za nejistoty** záleží na povaze rozhodovatele: pesimista podle pravidla **maximin** vybírá nejlepší z nejhorších výsledků a zvolí malé rozšíření, optimista podle **maximax** velké a **Laplaceovo pravidlo**, které považuje všechny stavy za stejně pravděpodobné, střední.
 
 > **Výpočet: jak vyšlo 3,7 milionu.** U středního rozšíření se každý zisk vynásobí pravděpodobností: 0,3 × 0 + 0,5 × 5 + 0,2 × 6 = 3,7 mil. Kč. Žádný konkrétní rok tak nedopadne, je to průměr, kdyby se situace mnohokrát opakovala. Firma ale staví jen jednou. Kdyby ji ztráta 4 milionů u velkého rozšíření položila, neměla by se na průměr spoléhat.
@@ -76,19 +76,19 @@ Podle povahy rozhodovatele tedy stejná data vedou k malému, střednímu i velk
 
 Rozhodovací proces zahrnuje přípravu, provedení a kontrolu rozhodnutí. Probíhá v navazujících krocích:
 
-1. **analýza rozhodovací situace a definice problému**: najít skutečný problém, ne jen příznak,
-2. **stanovení cílů a kritérií**: náklady, výnos, riziko, čas, dopad na lidi, případně s vahami,
-3. **tvorba variant**: víc možností včetně nekonvenčních a vždy i varianta „nic neměnit“,
-4. **hodnocení variant**: přínosy, náklady a rizika pomocí rozhodovací matice, stromů nebo analýzy citlivosti,
-5. **výběr nejlepší varianty** a jeho zdůvodnění,
-6. **realizace**: komunikace, odpovědnost, zdroje a termíny,
+1. **analýza rozhodovací situace a definice problému**: najít skutečný problém, ne jen příznak;
+2. **stanovení cílů a kritérií**: náklady, výnos, riziko, čas, dopad na lidi, případně s vahami;
+3. **tvorba variant**: víc možností včetně nekonvenčních a vždy i varianta „nic neměnit“;
+4. **hodnocení variant**: přínosy, náklady a rizika pomocí rozhodovací matice, stromů nebo analýzy citlivosti;
+5. **výběr nejlepší varianty** a jeho zdůvodnění;
+6. **realizace**: komunikace, odpovědnost, zdroje a termíny;
 7. **kontrola**, zda byla varianta zvolena správně, a poučení pro příště.
 
 > **Příklad: příznak, nebo problém?** Kolo s.r.o. klesají prodeje v brněnském showroomu. První návrh zní zlevnit. Jana se ale zeptá zákazníků, kteří odešli, a zjistí, že na zkušební jízdu čekali tři týdny. Klesající prodej byl příznak, problémem byla dvě zkušební kola na celý showroom. Sleva by zisk snížila a čekání by nezkrátila.
 
 Rozlišují se dva **rozhodovací modely**:
 
-- **klasický (racionální)** předpokládá přesně definovaný problém, znalost všech variant a jejich výsledků a výběr ekonomicky nejvýhodnějšího řešení; hodí se pro dobře strukturované problémy,
+- **klasický (racionální)** předpokládá přesně definovaný problém, znalost všech variant a jejich výsledků a výběr ekonomicky nejvýhodnějšího řešení; hodí se pro dobře strukturované problémy;
 - **administrativní** popisuje, jak rozhodování skutečně probíhá: cíle jsou vágní a konfliktní, varianty omezené a manažer vybere první **uspokojivé** řešení, i když může existovat lepší; tak se řeší většina špatně strukturovaných problémů.
 
 ## Plánování
@@ -97,26 +97,26 @@ Rozlišují se dva **rozhodovací modely**:
 
 Plán musí odpovědět na čtyři prvky:
 
-- **cíle**: budoucí stavy, které mají být dosaženy, ideálně podle pravidla **SMART** (konkrétní, měřitelné, dosažitelné, realistické a časově vymezené),
-- **akce**: konkrétní činnosti, které k cíli vedou,
-- **zdroje**: omezení, která musí plán respektovat, například rozpočet,
+- **cíle**: budoucí stavy, které mají být dosaženy, ideálně podle pravidla **SMART** (konkrétní, měřitelné, dosažitelné, realistické a časově vymezené);
+- **akce**: konkrétní činnosti, které k cíli vedou;
+- **zdroje**: omezení, která musí plán respektovat, například rozpočet;
 - **implementace**: kdo a jak plán uskuteční.
 
 Podle horizontu jsou plány **strategické, taktické a operativní** (otázka [3](03-strategicky-takticky-a-operativni-management.md)). Postup plánování má čtyři kroky: situační analýza a prognóza, definice cílů a strategie, realizace plánu a kontrola se zpětnou vazbou.
 
 **Pravidla plánování:**
 
-- **návaznost na cíle**: dílčí plány vycházejí z nadřazených cílů a neodporují si,
-- **reálnost**: náročný, ale splnitelný plán podložený zdroji,
-- **komplexnost**: všechny oblasti a jejich vazby (prodej, výroba, nákup, lidé, finance),
-- **flexibilita**: rezervy a varianty, průběžné aktualizace,
-- **kontinuita**: plány na sebe časově navazují,
-- **participace**: zapojení lidí, kteří plán plní, zvyšuje jeho kvalitu i přijetí,
+- **návaznost na cíle**: dílčí plány vycházejí z nadřazených cílů a neodporují si;
+- **reálnost**: náročný, ale splnitelný plán podložený zdroji;
+- **komplexnost**: všechny oblasti a jejich vazby (prodej, výroba, nákup, lidé, finance);
+- **flexibilita**: rezervy a varianty, průběžné aktualizace;
+- **kontinuita**: plány na sebe časově navazují;
+- **participace**: zapojení lidí, kteří plán plní, zvyšuje jeho kvalitu i přijetí;
 - **hospodárnost**: přínos plánování převyšuje jeho náklady.
 
 **Zdroje při plánování** jsou dvojí:
 
-- **informační zdroje**, ze kterých plán vychází: vnitřní data (účetnictví, prodej, výsledky kontroly), analýzy SWOT a PEST, průzkumy trhu, statistiky ČSÚ a prognózy ČNB,
+- **informační zdroje**, ze kterých plán vychází: vnitřní data (účetnictví, prodej, výsledky kontroly), analýzy SWOT a PEST, průzkumy trhu, statistiky ČSÚ a prognózy ČNB;
 - **zdroje, které plán musí zajistit**: lidské, finanční, materiální a technické a čas.
 
 > **Příklad: z rozhodnutí plán.** Vedení Kolo s.r.o. zvolilo střední rozšíření. **Cíl** podle SMART: do konce roku 2028 prodávat 2 000 nákladních kol ročně. **Akce**: nová montážní linka, 14 nových lidí na montáži (otázka [11](11-strategie-a-politika-rlz-planovani-lidskych-zdroju.md)) a smlouva s druhým dodavatelem baterií. **Zdroje**: nejvýš 15 mil. Kč. **Implementace**: odpovídá ředitel výroby a každé čtvrtletí porovná skutečnost s plánem. Když se trh vyvine jinak, plán se upraví.

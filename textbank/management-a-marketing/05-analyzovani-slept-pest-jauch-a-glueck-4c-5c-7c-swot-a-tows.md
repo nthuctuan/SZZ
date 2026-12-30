@@ -14,10 +14,10 @@ Lékař, který předepíše lék bez vyšetření, může pacienta poškodit, i
 
 **Analyzování** je soubor postupů a metod, kterými manažeři získávají spolehlivé poznání o zkoumaných jevech: o okolí organizace, jejích zdrojích a schopnostech a o problémech, které mají řešit. Patří k **sekvenčním manažerským funkcím**, které na sebe navazují:
 
-1. analyzování,
-2. plánování,
-3. rozhodování,
-4. organizování a implementace,
+1. analyzování;
+2. plánování;
+3. rozhodování;
+4. organizování a implementace;
 5. kontrola.
 
 Když manažer chybně pozná situaci, zadá nesprávné postupy a problém řeší neefektivně. Na kvalitě analýzy proto závisí všechno další.
@@ -36,7 +36,7 @@ Obě metody zkoumají **makrookolí**, které podnik neovlivní, ale musí na n�
 | **P** politické | stabilita vlády, hospodářská politika, dotace | dotace na čistou dopravu pro firmy, podpora cyklostezek |
 | **T** technologické | nové technologie, výzkum, digitalizace, umělá inteligence | lehčí baterie s větším dojezdem, sledování vozového parku přes aplikaci |
 
-- **SLEPT** (Social, Legal, Economic, Political, Technological) vyčleňuje legislativu samostatně,
+- **SLEPT** (Social, Legal, Economic, Political, Technological) vyčleňuje legislativu samostatně;
 - **PEST** (Political včetně legislativy, Economic, Social, Technological) má rozšířenou variantu **PESTLE**, která přidává legislativní a ekologické faktory a v praxi se používá nejčastěji.
 
 Postup má čtyři kroky. Vypsat faktory v každé oblasti, odhadnout jejich vývoj a dopad na podnik, označit je jako **příležitost**, nebo **hrozbu** a nejvýznamnější převzít do SWOT. Analýza, která skončí seznamem bez závěrů, nic nepřinese.
@@ -47,7 +47,7 @@ Postup má čtyři kroky. Vypsat faktory v každé oblasti, odhadnout jejich vý
 
 L. R. Jauch a W. F. Glueck člení okolí podniku do pěti sektorů ve dvou skupinách:
 
-- **obecné okolí**: **socioekonomický sektor** (ekonomika, demografie, kultura, sociální trendy), **technologický sektor** (inovace, nové výrobky a postupy) a **vládní sektor** (politika, legislativa, regulace, daně),
+- **obecné okolí**: **socioekonomický sektor** (ekonomika, demografie, kultura, sociální trendy), **technologický sektor** (inovace, nové výrobky a postupy) a **vládní sektor** (politika, legislativa, regulace, daně);
 - **oborové okolí**: **tržní sektor** (zákazníci a konkurence) a **sektor dodavatelů** (suroviny, energie, práce, kapitál).
 
 V každém sektoru se určí hlavní faktory, posoudí se jako příležitost, nebo hrozba, a ohodnotí se jejich síla. Výsledkem je **profil hrozeb a příležitostí okolí**. Glueck ho doplňuje **profilem strategických výhod** podniku, tedy silnými a slabými stránkami ve funkčních oblastech. Obě části tak přímo navazují na SWOT.
@@ -58,27 +58,27 @@ Oproti PEST metoda propojuje makrookolí s odvětvím.
 
 ## Metody 4C, 5C a 7C
 
-- **4C** zkoumá **globalizaci** odvětví a vhodnost vstupu na zahraniční trh: **Customer** (mají zákazníci v různých zemích podobné potřeby?), **Country** (regulace, kultura a stabilita země), **Cost** (lze dosáhnout úspor z rozsahu a levnějších vstupů?) a **Competitors** (jak globálně působí konkurenti?),
-- **5C** je situační analýza podniku na trhu: **Company** (vlastní cíle, zdroje a schopnosti), **Customers** (segmenty, potřeby, nákupní chování), **Competitors** (síla, strategie, podíly), **Collaborators** (dodavatelé, distributoři, partneři) a **Climate** (makrookolí, tedy vlastně PEST),
+- **4C** zkoumá **globalizaci** odvětví a vhodnost vstupu na zahraniční trh: **Customer** (mají zákazníci v různých zemích podobné potřeby?), **Country** (regulace, kultura a stabilita země), **Cost** (lze dosáhnout úspor z rozsahu a levnějších vstupů?) a **Competitors** (jak globálně působí konkurenti?);
+- **5C** je situační analýza podniku na trhu: **Company** (vlastní cíle, zdroje a schopnosti), **Customers** (segmenty, potřeby, nákupní chování), **Competitors** (síla, strategie, podíly), **Collaborators** (dodavatelé, distributoři, partneři) a **Climate** (makrookolí, tedy vlastně PEST);
 - **7C** rozšiřuje 5C o **Country** (národní specifika) a **Cost** (náklady).
 
 > **Příklad: Rakousko, nebo Německo?** Kolo s.r.o. použije 4C. Rakouští řemeslníci mají podobné potřeby jako čeští (Customer). Německá města omezují vjezd aut přísněji (Country), jenže na trhu už působí silní domácí výrobci (Competitors). Doprava a servis prodraží oba trhy, vzdálenější Německo víc (Cost). Firma proto začne Rakouskem.
 
-> **Poznámka: dvě různá 4C.** Stejnou zkratku má i marketingový mix z pohledu zákazníka podle R. Lauterborna: hodnota pro zákazníka, náklady, pohodlí a komunikace. Ten říká, jak výrobek nabídnout. 4C v analýze okolí říká, zda má smysl jít na zahraniční trh.
+> **Poznámka: dvě různá 4C.** Stejnou zkratku má i marketingový mix z pohledu zákazníka podle R. Lauterborna (otázka [29](29-implementace-marketingove-strategie-marketingovym-mixem.md)): hodnota pro zákazníka, náklady, pohodlí a komunikace. Ten říká, jak výrobek nabídnout. 4C v analýze okolí říká, zda má smysl jít na zahraniční trh.
 
 ## Význam a způsob konstrukce matice SWOT
 
 **SWOT** shrnuje výsledky všech předchozích analýz do čtyř kvadrantů:
 
-- **S (Strengths) a W (Weaknesses)**: **vnitřní** faktory, které podnik ovlivňuje, například finance, lidé, technologie, značka a procesy; posuzují se ve srovnání s konkurencí,
-- **O (Opportunities) a T (Threats)**: **vnější** faktory, které podnik neovlivní, jen na ně reaguje; pocházejí z PEST, metody Jaucha a Gluecka a Porterova modelu.
+- **S (Strengths) a W (Weaknesses)**: **vnitřní** faktory, které podnik ovlivňuje, například finance, lidé, technologie, značka a procesy; posuzují se ve srovnání s konkurencí;
+- **O (Opportunities) a T (Threats)**: **vnější** faktory, které podnik neovlivní, jen na ně reaguje; pocházejí z PEST, metody Jaucha a Gluecka a Porterova modelu (otázka [28](28-marketingovy-management-a-strategie-ansoff-porter-kotlerovy.md)).
 
 **Konstrukce SWOT** probíhá v pěti krocích:
 
-1. vymezit předmět a cíl analýzy (podnik, výrobek, trh),
-2. provést analýzu okolí pro příležitosti a hrozby a vnitřní analýzu pro silné a slabé stránky,
-3. vybrat 3–7 nejvýznamnějších a konkrétně formulovaných položek v každém kvadrantu,
-4. případně je ohodnotit vahou a intenzitou,
+1. vymezit předmět a cíl analýzy (podnik, výrobek, trh);
+2. provést analýzu okolí pro příležitosti a hrozby a vnitřní analýzu pro silné a slabé stránky;
+3. vybrat 3–7 nejvýznamnějších a konkrétně formulovaných položek v každém kvadrantu;
+4. případně je ohodnotit vahou a intenzitou;
 5. převést výsledky do strategií pomocí matice TOWS.
 
 | | Kolo s.r.o. |

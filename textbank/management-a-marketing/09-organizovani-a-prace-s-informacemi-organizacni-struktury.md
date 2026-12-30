@@ -16,13 +16,13 @@ Zákazník modelové firmy Kolo s.r.o. napíše, že mu na nákladním kole pře
 
 Manažer při organizování:
 
-- vytvoří **organizační strukturu**: počet úrovní, vztahy mezi útvary a způsob komunikace,
-- vymezí **pracovní pozice** s povinnostmi a požadovanou kvalifikací,
-- **deleguje** a rozděluje úkoly podle schopností lidí,
-- stanoví **pracovní postupy**, standardy a termíny,
+- vytvoří **organizační strukturu**: počet úrovní, vztahy mezi útvary a způsob komunikace;
+- vymezí **pracovní pozice** s povinnostmi a požadovanou kvalifikací;
+- **deleguje** a rozděluje úkoly podle schopností lidí;
+- stanoví **pracovní postupy**, standardy a termíny;
 - sestavuje **týmy**, i napříč odděleními.
 
-Organizování stojí na **dělbě práce, specializaci a koordinaci**. Ernest Dale shrnul jeho zásady zkratkou **OSCAR**: cíle, specializace, koordinace, pravomoc a odpovědnost. Pravomoc a odpovědnost musí jít spolu. Kdo odpovídá za výsledek, musí o něm moci rozhodovat. Při **delegování** přenáší manažer na podřízeného úkol a pravomoc, ale odpovědnost za výsledek mu zůstává. Manažer také volí mezi **centralizací** a **decentralizací** rozhodování.
+Organizování stojí na **dělbě práce, specializaci a koordinaci**. Ernest Dale shrnul jeho zásady zkratkou **OSCAR**: cíle, specializace, koordinace, pravomoc a odpovědnost. Pravomoc a odpovědnost musí jít spolu. Kdo odpovídá za výsledek, musí o něm moci rozhodovat. Při **delegování** (otázka [8](08-rizeni-lidi-a-komunikace-rizeni-vykonu-a-rozvoje.md)) přenáší manažer na podřízeného úkol a pravomoc, ale odpovědnost za výsledek mu zůstává. Manažer také volí mezi **centralizací** a **decentralizací** rozhodování.
 
 **Výstupem** organizování je organizační řád se schématem, popisy pracovních funkcí a organizační směrnice. Struktura působí ve firmě jako **stabilizátor**, plán jako činitel změny.
 
@@ -30,10 +30,10 @@ Organizování stojí na **dělbě práce, specializaci a koordinaci**. Ernest D
 
 Bez informací nelze plánovat, rozhodovat ani kontrolovat, proto je práce s informacemi **průřezovou funkcí**. Manažer informace:
 
-1. **získává** z interních a externích zdrojů,
-2. **zpracovává a analyzuje**: třídí, porovnává, hledá trendy a příčiny,
-3. **ukládá** tak, aby byly dostupné a chráněné,
-4. **předává** správným lidem ve správný čas,
+1. **získává** z interních a externích zdrojů;
+2. **zpracovává a analyzuje**: třídí, porovnává, hledá trendy a příčiny;
+3. **ukládá** tak, aby byly dostupné a chráněné;
+4. **předává** správným lidem ve správný čas;
 5. **využívá** k rozhodnutí a kontrole.
 
 Henry Mintzberg zjistil, že manažer tráví velkou část času v **informačních rolích**: sbírá informace, šíří je dovnitř a mluví za firmu navenek. Kvalitní informace je **relevantní, přesná, včasná, úplná a srozumitelná**. Informace, která přijde pozdě, ztrácí hodnotu, jak ukazuje týdenní cesta reklamace.
@@ -48,7 +48,7 @@ Henry Mintzberg zjistil, že manažer tráví velkou část času v **informačn
 
 **Divizní struktura** dělí firmu na **divize** podle výrobků, zákazníků nebo regionů. Každá má vlastní funkční útvary a odpovídá za svůj zisk. Kolo s.r.o. při vstupu do Rakouska a Německa zvažuje divizi pro domácí trh a divizi pro export. Výhodou je **blízkost zákazníkovi** a jasná odpovědnost, nevýhodou zdvojování činností, vyšší náklady a soupeření divizí o zdroje.
 
-**Maticová struktura** kombinuje funkční linie s projekty. Člověk patří do svého útvaru a zároveň do projektu, takže má **dva nadřízené**. Výhodou je pružnost a sdílení odborníků mezi projekty. Nevýhodou je porušení zásady jednoho šéfa, konflikty o priority a vysoké nároky na komunikaci.
+**Maticová struktura** kombinuje funkční linie s projekty (otázka [4](04-procesni-a-projektovy-management.md)). Člověk patří do svého útvaru a zároveň do projektu, takže má **dva nadřízené**. Výhodou je pružnost a sdílení odborníků mezi projekty. Nevýhodou je porušení zásady jednoho šéfa, konflikty o priority a vysoké nároky na komunikaci.
 
 > **Příklad: konstruktérka se dvěma šéfy.** Iveta pracuje ve vývoji a na polovinu času v projektu nového nákladního kola. Vedoucí vývoje chce do pátku opravu rámu, vedoucí projektu do pátku nový nosič. Iveta stihne jedno. Dokud nikdo neurčí, čí úkol má přednost, rozhoduje podle toho, kdo se ptal naposledy.
 
@@ -83,9 +83,9 @@ Dobrý manažer neformální organizaci nepotírá, ale **využívá**. Získá 
 
 Pojmy tvoří řetězec, ve kterém každý stupeň přidává hodnotu:
 
-- **data**: nezpracovaná fakta, čísla a záznamy bez kontextu; tisíce řádků o reklamacích,
-- **informace**: data zpracovaná pro konkrétní účel; 40 % reklamací se týká nabíjení baterie u jednoho modelu,
-- **znalosti**: informace pochopené v souvislostech a spojené se zkušeností; dodavatel změnil konektor a ten se při vibracích uvolňuje,
+- **data**: nezpracovaná fakta, čísla a záznamy bez kontextu; tisíce řádků o reklamacích;
+- **informace**: data zpracovaná pro konkrétní účel; 40 % reklamací se týká nabíjení baterie u jednoho modelu;
+- **znalosti**: informace pochopené v souvislostech a spojené se zkušeností; dodavatel změnil konektor a ten se při vibracích uvolňuje;
 - **dovednosti**: schopnost znalosti prakticky použít; vyjednat s dodavatelem nápravu a zavést kontrolu při příjmu.
 
 > **Z praxe: sonda, kterou ztratila jednotka.** V září 1999 přišla NASA o sondu Mars Climate Orbiter. Jeden program posílal údaje o tahu motorků v librách, druhý je četl jako newtony. Čísla byla správná, ale chyběla u nich informace, v čem jsou. Sonda se dostala k Marsu příliš nízko a zanikla. Vyšetřovatelé vytkli i to, že chybu nezachytila kontrola.
@@ -94,9 +94,9 @@ Data existují nezávisle na člověku, informace a znalosti vznikají až v hla
 
 ## Hlavní informační zdroje manažerů
 
-- **interní**: účetnictví a výkazy, rozpočty, podnikový informační systém (ERP, CRM), reporty, porady a rozhovory s podřízenými,
-- **externí**: zákazníci a dodavatelé, průzkumy trhu, konkurence, statistiky ČSÚ a Eurostatu, legislativa, odborná média a oborová sdružení,
-- **formální a neformální**: oficiální dokumenty proti rozhovorům a osobním kontaktům,
+- **interní**: účetnictví a výkazy, rozpočty, podnikový informační systém (ERP, CRM), reporty, porady a rozhovory s podřízenými;
+- **externí**: zákazníci a dodavatelé, průzkumy trhu, konkurence, statistiky ČSÚ a Eurostatu, legislativa, odborná média a oborová sdružení;
+- **formální a neformální**: oficiální dokumenty proti rozhovorům a osobním kontaktům;
 - **primární a sekundární**: data sebraná pro daný účel proti datům převzatým.
 
 Mintzberg ukázal, že manažeři dávají přednost **ústním a aktuálním** informacím před písemnými reporty. Je to rychlé, ale riskantní, a dobrý manažer proto kombinuje čísla z informačního systému s tím, co slyší od lidí.

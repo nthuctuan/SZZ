@@ -14,7 +14,7 @@ Inženýr Kodaku sestrojil v roce 1975 první digitální fotoaparát. Vedení h
 
 Podle toho, kdo rozhoduje a o čem, se rozlišují tři úrovně řízení. Každá má své manažery, své plány a odpovídá na jinou otázku.
 
-**Strategický management** je souhrn aktivit, jejichž smyslem je formování dlouhodobých záměrů podniku. Odpovídá na otázku, kam chceme dojít a proč. Patří sem vize a poslání, výběr trhů a oborů, velké investice, akvizice, organizační struktura a firemní kultura. Vykonává ho vrcholové vedení a opírá se o strategickou analýzu PEST, Porterův model a SWOT (otázka [5](05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md)).
+**Strategický management** je souhrn aktivit, jejichž smyslem je formování dlouhodobých záměrů podniku. Odpovídá na otázku, kam chceme dojít a proč. Patří sem vize a poslání, výběr trhů a oborů, velké investice, akvizice, organizační struktura a firemní kultura. Vykonává ho vrcholové vedení a opírá se o strategickou analýzu PEST, Porterův model a SWOT (otázky [5](05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md) a [28](28-marketingovy-management-a-strategie-ansoff-porter-kotlerovy.md)).
 
 **Taktický management** převádí strategické cíle na konkrétní plány útvarů, obvykle na jeden rok, u některých autorů na jeden až tři roky. Patří sem roční rozpočet, marketingový plán, plán výroby a investic a personální plán. Vykonávají ho ředitelé úseků a vedoucí oddělení.
 
@@ -43,8 +43,8 @@ Podle **Katzova modelu** (otázka [1](01-leadership-a-management-lidr-a-manazer-
 
 Čím výš v hierarchii, tím souhrnnější informace manažer potřebuje a tím méně lidí je dostává.
 
-- **strategická úroveň** potřebuje **vysoce agregované** informace: ukazatele za celý podnik, vývoj trhů, konkurence, technologií a legislativy; velký podíl mají **vnější a kvalitativní** informace, odhady a prognózy, často neúplné; dostává je **úzký okruh** lidí a bývají důvěrné,
-- **taktická úroveň** pracuje s **částečně agregovanými** daty za útvary a období: měsíční přehledy, plnění rozpočtu, výsledky kampaní; převažují **vnitřní** číselné údaje a čerpá jak ze strategické, tak z operativní úrovně,
+- **strategická úroveň** potřebuje **vysoce agregované** informace: ukazatele za celý podnik, vývoj trhů, konkurence, technologií a legislativy; velký podíl mají **vnější a kvalitativní** informace, odhady a prognózy, často neúplné; dostává je **úzký okruh** lidí a bývají důvěrné;
+- **taktická úroveň** pracuje s **částečně agregovanými** daty za útvary a období: měsíční přehledy, plnění rozpočtu, výsledky kampaní; převažují **vnitřní** číselné údaje a čerpá jak ze strategické, tak z operativní úrovně;
 - **operativní úroveň** potřebuje **podrobná, přesná a aktuální** data, často v reálném čase: stav zásob, plnění směny, poruchy, konkrétní objednávky; jsou téměř výhradně **vnitřní** a dostává je **mnoho lidí**, kteří s nimi přímo pracují.
 
 Informace tak tečou dvěma směry. **Cíle se rozkládají shora dolů**: strategie, plány útvarů, denní úkoly. **Data se agregují zdola nahoru**: jednotlivé transakce, měsíční přehledy, ukazatele pro vedení. Podniky proto používají informační systémy na více úrovních: transakční a ERP systémy pro operativu, controlling pro taktiku a dashboardy pro strategii. 
@@ -55,8 +55,8 @@ Informace tak tečou dvěma směry. **Cíle se rozkládají shora dolů**: strat
 
 Teorie rozhodování rozlišuje tři **stupně určitosti** podle toho, co víme o důsledcích variant:
 
-- **jistota**: důsledky každé varianty známe,
-- **riziko**: známe možné důsledky i jejich pravděpodobnosti,
+- **jistota**: důsledky každé varianty známe;
+- **riziko**: známe možné důsledky i jejich pravděpodobnosti;
 - **nejistota**: neznáme možné stavy nebo jejich pravděpodobnosti, a rozhoduje proto úsudek, scénáře a zkušenost.
 
 | | Strategický | Taktický | Operativní |
@@ -72,8 +72,8 @@ Teorie rozhodování rozlišuje tři **stupně určitosti** podle toho, co víme
 
 ## Důsledky jednotlivých rozhodnutí
 
-- **strategická rozhodnutí** ovlivňují celou organizaci na roky, vážou velké zdroje a jsou **těžko vratná**; dobrá vytvoří dlouhodobou konkurenční výhodu, špatná mohou ohrozit existenci podniku,
-- **taktická rozhodnutí** ovlivňují útvary v řádu měsíců; chybu lze obvykle napravit v dalším plánovacím období, ale stojí peníze a zpomalí strategii,
+- **strategická rozhodnutí** ovlivňují celou organizaci na roky, vážou velké zdroje a jsou **těžko vratná**; dobrá vytvoří dlouhodobou konkurenční výhodu, špatná mohou ohrozit existenci podniku;
+- **taktická rozhodnutí** ovlivňují útvary v řádu měsíců; chybu lze obvykle napravit v dalším plánovacím období, ale stojí peníze a zpomalí strategii;
 - **operativní rozhodnutí** mají **místní a krátkodobé** důsledky a dají se rychle opravit; opakované drobné chyby se ale sčítají a ve špatně nastaveném procesu může mít jediná chyba obrovský dopad.
 
 Úrovně jsou na sobě závislé. Specializace na nákladní kola je strategie, která se v Kolo s.r.o. projeví až za několik let. Pokud ale ředitel výroby neobjedná včas baterie a mistr nezvládne jarní špičku, zákazníci odejdou ke konkurenci dřív, než se strategie stihne osvědčit.

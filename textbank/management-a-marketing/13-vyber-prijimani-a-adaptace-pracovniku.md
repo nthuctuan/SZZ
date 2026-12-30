@@ -22,16 +22,16 @@ Modelová firma Kolo s.r.o. dostala na inzerát 60 přihlášek montážníků n
 
 **Výběrový rozhovor** ověřuje předpoklady a motivaci uchazeče. Může být:
 
-- **strukturovaný**: předem dané otázky ve stejném pořadí pro všechny, s modelovými odpověďmi a bodováním,
-- **nestrukturovaný**: volný; vede ho buď nezkušený tazatel, nebo naopak velmi zkušený hodnotitel, který rozhovor cíleně řídí,
+- **strukturovaný**: předem dané otázky ve stejném pořadí pro všechny, s modelovými odpověďmi a bodováním;
+- **nestrukturovaný**: volný; vede ho buď nezkušený tazatel, nebo naopak velmi zkušený hodnotitel, který rozhovor cíleně řídí;
 - **polostrukturovaný**: kostra otázek s prostorem pro doplňující dotazy.
 
 Podle počtu účastníků jde o rozhovor **1 + 1**, **před komisí** nebo o **odborný rozhovor** k ověření znalostí. Koubek doporučuje pro strukturovaný rozhovor: vycházet z analýzy pracovního místa, ptát se přesně a jen na práci, připravit modelové odpovědi s lidmi, kteří místo znají, proškolit hodnotitele, klást všem stejné otázky, zapisovat odpovědi a body hodnotitelů zprůměrovat.
 
 Nejvíc prozradí tři typy otázek:
 
-- **situační**: „Na lince se zasekne rám a za vámi stojí tři kolegové. Co uděláte?“,
-- **behaviorální** míří do minulosti a odpověď má mít strukturu **STAR**: **S**ituace (o co šlo), **T**ask (co se od vás čekalo), **A**ction (co jste udělal), **R**esult (jak to dopadlo); konkrétní příběh je cennější než obecné „já jsem pečlivý“,
+- **situační**: „Na lince se zasekne rám a za vámi stojí tři kolegové. Co uděláte?“;
+- **behaviorální** míří do minulosti a odpověď má mít strukturu **STAR**: **S**ituace (o co šlo), **T**ask (co se od vás čekalo), **A**ction (co jste udělal), **R**esult (jak to dopadlo); konkrétní příběh je cennější než obecné „já jsem pečlivý“;
 - **nepřímé**: zdánlivě se ptají na něco jiného, například „Jaký byl váš největší pracovní úspěch?“ prozradí motivaci a hodnoty.
 
 > **Příklad: dvě odpovědi na stejnou otázku.** Personalistka se ptá: „Kdy jste naposledy našel chybu, kterou udělal někdo jiný?“ První uchazeč odpoví, že je pečlivý a chyby vidí vždycky. Druhý vypráví: v servisu přebíral opravené kolo (situace), měl ho jen předat zákazníkovi (úkol), vyzkoušel brzdy a vrátil ho do dílny (akce), zákazník dostal kolo o den později, ale bezpečné (výsledek). Druhá odpověď se dá ověřit a obodovat, první ne.
@@ -40,11 +40,11 @@ Nejvíc prozradí tři typy otázek:
 
 ## Další metody výběru pracovníků
 
-- **dotazníky** (osobní, životopisný) doplňují informace z dokumentů,
-- **testy schopností** měří mechanické a motorické schopnosti, zručnost, prostorovou orientaci i duševní schopnosti,
-- **testy znalostí a dovedností** a **ukázka práce**: montážník smontuje zkušební pohon,
-- **assessment centre**: série simulací typických manažerských činností (případové studie, hraní rolí, manažerské hry, skupinové diskuse), které hodnotí více pozorovatelů; Kolo s.r.o. ho použije při výběru nového mistra,
-- **reference** od předchozích zaměstnavatelů,
+- **dotazníky** (osobní, životopisný) doplňují informace z dokumentů;
+- **testy schopností** měří mechanické a motorické schopnosti, zručnost, prostorovou orientaci i duševní schopnosti;
+- **testy znalostí a dovedností** a **ukázka práce**: montážník smontuje zkušební pohon;
+- **assessment centre**: série simulací typických manažerských činností (případové studie, hraní rolí, manažerské hry, skupinové diskuse), které hodnotí více pozorovatelů; Kolo s.r.o. ho použije při výběru nového mistra;
+- **reference** od předchozích zaměstnavatelů;
 - **zkušební doba**: po novele zákoníku práce z června 2025 nejvýše 4 měsíce, u vedoucích zaměstnanců 8 měsíců.
 
 ## Predikční validita
@@ -69,7 +69,7 @@ Vyplatí se proto **kombinovat** metody s vyšší validitou (strukturovaný roz
 
 Bedrnová rozlišuje dvě prolínající se stránky:
 
-- **pracovní adaptace**: vyrovnávání osobních předpokladů s požadavky práce, včetně zvládání změn v pracovních podmínkách,
+- **pracovní adaptace**: vyrovnávání osobních předpokladů s požadavky práce, včetně zvládání změn v pracovních podmínkách;
 - **sociální adaptace**: začlenění do vztahů v pracovní skupině i do sociálního systému celé firmy.
 
 Nováček, který práci zvládá, ale parta ho nepřijme, odejde stejně jako ten, kdo práci nezvládá.
@@ -78,18 +78,18 @@ Nováček, který práci zvládá, ale parta ho nepřijme, odejde stejně jako t
 
 Koubek popisuje tři **úrovně**:
 
-- **celoorganizační**: obecné informace společné všem (historie, hodnoty, pravidla, benefity); zajišťuje personální útvar,
-- **útvarová (týmová)**: specifika daného útvaru či týmu,
+- **celoorganizační**: obecné informace společné všem (historie, hodnoty, pravidla, benefity); zajišťuje personální útvar;
+- **útvarová (týmová)**: specifika daného útvaru či týmu;
 - **adaptace na konkrétní pracovní místo**: podle obsahu práce; vede přímý nadřízený.
 
 > **Příklad: Markův první den.** Nového montéra Marka přivítá v osm personalistka, projde s ním smlouvu, benefity a pravidla firmy a předá mu složku s kontakty. V devět ho ředitel výroby představí mistrovi montáže. Ten mu ukáže linku, únikový východ a skříňku a seznámí ho s Karlem, který bude dva měsíce jeho mentorem. Oběd si dají společně. Za jediné dopoledne tak Marek projde všemi třemi úrovněmi.
 
 ## Nástroje pro podporu adaptace pracovníků
 
-- **adaptační program**: ve větších firmách formalizovaný, s rámcovou částí pro všechny a specifickou pro jednotlivé skupiny,
-- **mentor**: zkušený člen týmu, který nováčka učí práci i vztahům,
-- **adaptační balíček**: písemné podklady o struktuře a politikách firmy, pracovních podmínkách a odměňování,
-- **školení a účelové kurzy**,
+- **adaptační program**: ve větších firmách formalizovaný, s rámcovou částí pro všechny a specifickou pro jednotlivé skupiny;
+- **mentor**: zkušený člen týmu, který nováčka učí práci i vztahům;
+- **adaptační balíček**: písemné podklady o struktuře a politikách firmy, pracovních podmínkách a odměňování;
+- **školení a účelové kurzy**;
 - **zpětnovazební rozhovory** během zkušební doby.
 
 Výsledkem je **adaptovanost**: odvedené výsledky podle stanovených kritérií a začlenění do vztahů. Posuzuje ji přímý nadřízený, vedoucí útvaru, mentor nebo kolegové, případně i nováček sám.

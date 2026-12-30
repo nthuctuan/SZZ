@@ -16,10 +16,10 @@ Modelové Kolo s.r.o. koupilo skladový systém se čtečkami čárových kódů
 
 **Obsah implementace:**
 
-- rozpad cílů na úkoly, odpovědnosti a termíny: kdo, co, do kdy a s čím,
-- přidělení zdrojů: lidí, peněz, materiálu, informací a času,
-- úprava organizační struktury, procesů a systémů,
-- vedení a motivace lidí a komunikace změn,
+- rozpad cílů na úkoly, odpovědnosti a termíny: kdo, co, do kdy a s čím;
+- přidělení zdrojů: lidí, peněz, materiálu, informací a času;
+- úprava organizační struktury, procesů a systémů (otázka [9](09-organizovani-a-prace-s-informacemi-organizacni-struktury.md));
+- vedení a motivace lidí a komunikace změn (otázka [8](08-rizeni-lidi-a-komunikace-rizeni-vykonu-a-rozvoje.md));
 - koordinace mezi útvary a průběžné řízení postupu.
 
 Úspěch vyžaduje jasné cíle, podporu vedení, dostatek zdrojů, zapojení lidí, kteří budou změnu provádět, a průběžnou kontrolu. Implementace typicky selhává na nejasné odpovědnosti, podceněném odporu, slabé komunikaci a chybějící vazbě na odměňování. Kolo s.r.o. udělalo hned několik z těchto chyb.
@@ -30,10 +30,10 @@ Modelové Kolo s.r.o. koupilo skladový systém se čtečkami čárových kódů
 
 **Kontrolní proces** má pět kroků:
 
-1. **stanovení standardů**: fyzických (kusy), finančních (náklady), časových (termíny) i kvalitativních,
-2. **měření skutečnosti**: získání a ověření informací,
-3. **porovnání** se standardem a zjištění **odchylek**, kladných i záporných,
-4. **analýza příčin** a **nápravná opatření**: oprava procesu, nebo úprava nereálného plánu,
+1. **stanovení standardů**: fyzických (kusy), finančních (náklady), časových (termíny) i kvalitativních;
+2. **měření skutečnosti**: získání a ověření informací;
+3. **porovnání** se standardem a zjištění **odchylek**, kladných i záporných;
+4. **analýza příčin** a **nápravná opatření**: oprava procesu, nebo úprava nereálného plánu;
 5. **zpětná kontrola**, zda opatření zabrala.
 
 | Hledisko | Druhy kontroly |
@@ -55,8 +55,8 @@ Moderní pojetí přesouvá těžiště k **preventivní kontrole** a **sebekont
 
 **Modely řízení změn:**
 
-- **Lewinův model**: **rozmrazení** (uvědomit si potřebu změny), **změna** (nové postupy, školení, podpora) a **zmrazení** (ukotvení ve standardech, odměňování a kultuře),
-- **Kotterův model** v osmi krocích: naléhavost, vůdčí koalice, vize, komunikace vize, odstranění překážek, krátkodobé úspěchy, upevnění a zakotvení v kultuře,
+- **Lewinův model**: **rozmrazení** (uvědomit si potřebu změny), **změna** (nové postupy, školení, podpora) a **zmrazení** (ukotvení ve standardech, odměňování a kultuře);
+- **Kotterův model** v osmi krocích: naléhavost, vůdčí koalice, vize, komunikace vize, odstranění překážek, krátkodobé úspěchy, upevnění a zakotvení v kultuře;
 - **ADKAR**: změna jednotlivce potřebuje uvědomění, touhu, znalost, schopnost a upevnění.
 
 > **Příklad: druhý pokus se čtečkami.** Kolo s.r.o. začne **rozmrazením** a ukáže skladníkům, kolik stojí reklamace kvůli špatně vychystaným dílům. Pak přijde **změna**: dva zkušení skladníci systém měsíc zkoušejí a sami školí ostatní. Nakonec **zmrazení**: papírové karty se zruší a chybovost se promítne do odměn celé směny. Technika je stejná jako napoprvé, změnil se postup.
@@ -71,19 +71,19 @@ Moderní pojetí přesouvá těžiště k **preventivní kontrole** a **sebekont
 
 **PDCA (Demingův cyklus)** slouží k **neustálému zlepšování**:
 
-1. **Plan**: definovat problém, cíl a kroky,
-2. **Do**: vyzkoušet řešení, nejlépe v malém,
-3. **Check**: změřit výsledky a porovnat je s cílem,
+1. **Plan**: definovat problém, cíl a kroky;
+2. **Do**: vyzkoušet řešení, nejlépe v malém;
+3. **Check**: změřit výsledky a porovnat je s cílem;
 4. **Act**: osvědčené **standardizovat** a rozšířit, neosvědčené upravit a začít nový cyklus.
 
 PDCA je jednoduché, hodí se pro malé a opakované změny a pro zapojení všech. Stojí na něm norma ISO 9001.
 
 **DMAIC** je metoda **Six Sigma** pro složitější problém s nejasnou příčinou:
 
-1. **Define**: problém, cíl a měřítka úspěchu,
-2. **Measure**: současný stav a data,
-3. **Analyze**: kořenové příčiny (Ishikawův diagram, Paretova analýza, metoda pěti otázek proč),
-4. **Improve**: navrhnout, otestovat a zavést řešení,
+1. **Define**: problém, cíl a měřítka úspěchu;
+2. **Measure**: současný stav a data;
+3. **Analyze**: kořenové příčiny (Ishikawův diagram, Paretova analýza, metoda pěti otázek proč);
+4. **Improve**: navrhnout, otestovat a zavést řešení;
 5. **Control**: udržet zlepšení pomocí standardů a sledování.
 
 | | PDCA | DMAIC |

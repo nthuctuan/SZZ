@@ -12,7 +12,7 @@ Modelová firma Kolo s.r.o. prodává totéž nákladní elektrokolo třem záka
 
 ## Analýza spotřebních trhů (B2C)
 
-**Spotřební trh** tvoří jednotlivci a domácnosti, kteří kupují zboží a služby **pro osobní spotřebu**. Je velký, roztříštěný a nakupuje často v malých objemech. Firma ho analyzuje, aby věděla, **kdo kupuje, co, proč, kdy, kde a jak**. Výchozím modelem je **model podnětu a reakce**: marketingové podněty (4P) a podněty prostředí vstupují do „černé skříňky“ kupujícího. Tu tvoří jeho vlastnosti a rozhodovací proces a na výstupu je volba výrobku, značky, prodejce a množství.
+**Spotřební trh** tvoří jednotlivci a domácnosti, kteří kupují zboží a služby **pro osobní spotřebu**. Je velký, roztříštěný a nakupuje často v malých objemech. Firma ho analyzuje (otázky [26](26-marketingova-inteligence-marketingovy-informacni-system-a.md) a [27](27-nediferencovany-diferencovany-a-koncentrovany-marketing-stp.md)), aby věděla, **kdo kupuje, co, proč, kdy, kde a jak**. Výchozím modelem je **model podnětu a reakce**: marketingové podněty (4P) a podněty prostředí vstupují do „černé skříňky“ kupujícího. Tu tvoří jeho vlastnosti a rozhodovací proces a na výstupu je volba výrobku, značky, prodejce a množství.
 
 ## Kupní chování spotřebitelů
 
@@ -49,19 +49,19 @@ Modelová firma Kolo s.r.o. prodává totéž nákladní elektrokolo třem záka
 
 **Trh firem a organizací** tvoří subjekty, které kupují zboží a služby pro **výrobu, další prodej nebo provoz**. Patří sem trhy průmyslové, obchodní (zprostředkovatelské), vládní a neziskové. Od spotřebitelských trhů se liší:
 
-- **méně, ale větších zákazníků**, často geograficky soustředěných,
-- **odvozenou poptávkou** (kurýrní firma kupuje kola, protože lidé objednávají jídlo), **nepružnou** v krátkém období a **kolísavou** (malý výkyv konečné poptávky vyvolá velký výkyv investic, princip akcelerace),
-- **profesionálním nákupem** podle specifikací, smluv a výběrových kritérií,
+- **méně, ale větších zákazníků**, často geograficky soustředěných;
+- **odvozenou poptávkou** (kurýrní firma kupuje kola, protože lidé objednávají jídlo), **nepružnou** v krátkém období a **kolísavou** (malý výkyv konečné poptávky vyvolá velký výkyv investic, princip akcelerace);
+- **profesionálním nákupem** podle specifikací, smluv a výběrových kritérií;
 - **těsnými a dlouhodobými vztahy** s dodavateli a vyjednáváním o ceně.
 
 Nakupuje **nákupní centrum (buying center)**, tedy všichni, kdo rozhodování ovlivňují:
 
-- **iniciátoři**: podnět k nákupu (dispečer hlásí, že dodávky v centru nestíhají),
-- **uživatelé**: kurýři, kteří budou jezdit,
-- **ovlivňovatelé**: technik nebo poradce, který píše specifikace,
-- **rozhodovatelé**: kdo vybere dodavatele,
-- **schvalovatelé**: kdo nákup potvrdí (ředitel, finanční ředitel),
-- **nákupčí**: vyjednávají podmínky a objednávají,
+- **iniciátoři**: podnět k nákupu (dispečer hlásí, že dodávky v centru nestíhají);
+- **uživatelé**: kurýři, kteří budou jezdit;
+- **ovlivňovatelé**: technik nebo poradce, který píše specifikace;
+- **rozhodovatelé**: kdo vybere dodavatele;
+- **schvalovatelé**: kdo nákup potvrdí (ředitel, finanční ředitel);
+- **nákupčí**: vyjednávají podmínky a objednávají;
 - **vrátní**: řídí tok informací k ostatním (asistentka, IT oddělení).
 
 **Nákupní situace** jsou **přímý opakovaný nákup** (rutinní doobjednávka u stejného dodavatele), **modifikovaný opakovaný nákup** (mění se cena, specifikace nebo dodavatel) a **nový nákup** (první nákup, nejvyšší riziko a nejvíc účastníků). Nákupní proces má **osm stadií**: rozpoznání problému, obecný popis potřeby, specifikace výrobku (analýza hodnoty), hledání dodavatelů (často přes **e-procurement**), získání nabídek, výběr dodavatele, specifikace objednávky a **hodnocení výkonu dodavatele**. Kupující se liší orientací: na **cenu**, na **řešení**, na **zlatý standard** kvality a na **strategickou hodnotu** dlouhodobého partnerství. Záleží i na tom, co kupuje: jinak se vybírají rutinní a doplňkové výrobky, jinak strategické nebo ty, u kterých hrozí **úzké hrdlo** v zásobování.

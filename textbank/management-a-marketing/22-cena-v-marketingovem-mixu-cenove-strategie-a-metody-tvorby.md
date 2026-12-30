@@ -30,9 +30,9 @@ Cenu ovlivňují **interní faktory** (marketingové cíle, strategie mixu, nák
 
 **Další strategie:**
 
-- **ceny v produktovém mixu**: cenové stupně v produktové řadě (základní, střední, prémiová verze), **volitelné doplňky**, **vázané produkty** (levná tiskárna, drahé náplně), **balíčky** (bundling),
-- **psychologické ceny**: prestižní, prahové a referenční ceny (viz níže),
-- **diskriminační (diferencované) ceny**: různé ceny pro různé segmenty (studenti, senioři), místa (centrum a periferie), časy (sezóna a mimo sezónu) nebo verze (1. a 2. třída),
+- **ceny v produktovém mixu**: cenové stupně v produktové řadě (základní, střední, prémiová verze), **volitelné doplňky**, **vázané produkty** (levná tiskárna, drahé náplně), **balíčky** (*bundling*);
+- **psychologické ceny**: prestižní, prahové a referenční ceny (viz níže);
+- **diskriminační (diferencované) ceny**: různé ceny pro různé segmenty (studenti, senioři), místa (centrum a periferie), časy (sezóna a mimo sezónu) nebo verze (1. a 2. třída);
 - **dynamické ceny**: cena se mění podle aktuální poptávky (letenky, hotely, e-shopy).
 
 ## Metody a postupy stanovení cen z pohledu marketingu
@@ -53,9 +53,9 @@ Cenu ovlivňují **interní faktory** (marketingové cíle, strategie mixu, nák
 
 **Přizpůsobování cen** upravuje základní cenu pro různé situace:
 
-- **slevy a srážky**: množstevní, sezónní, za platbu v hotovosti nebo předem (**skonto**), funkční (obchodní marže pro prodejce), protiúčet při výměně starého zboží,
-- **geografické ceny**: cena franko závod (dopravu platí kupující), jednotná cena s dopravou, zónové ceny,
-- **propagační ceny**: dočasné akce, ztrátové vůdce (lákavé zboží pod cenou), financování na splátky s nulovým úrokem,
+- **slevy a srážky**: množstevní, sezónní, za platbu v hotovosti nebo předem (**skonto**), funkční (obchodní marže pro prodejce), protiúčet při výměně starého zboží;
+- **geografické ceny**: cena franko závod (dopravu platí kupující), jednotná cena s dopravou, zónové ceny;
+- **propagační ceny**: dočasné akce, ztrátové vůdce (lákavé zboží pod cenou), financování na splátky s nulovým úrokem;
 - **diferencované ceny** podle segmentu, místa nebo času.
 
 Od roku 2023 musí obchodník u slevy uvádět i nejnižší cenu za posledních 30 dní, aby nemohl nejdřív cenu zvýšit a pak „zlevnit“.
@@ -64,15 +64,15 @@ Od roku 2023 musí obchodník u slevy uvádět i nejnižší cenu za posledních
 
 **Cenové změny:**
 
-- **snížení ceny**: při volných kapacitách, poklesu podílu nebo snaze ovládnout trh. Riziko: zákazník čeká další slevu, nebo usoudí na horší kvalitu, a konkurence může zahájit cenovou válku,
-- **zvýšení ceny**: při růstu nákladů nebo převisu poptávky. Firma ho zmírní postupným zdražováním, zmenšením balení, zrušením slev nebo oddělením služeb,
+- **snížení ceny**: při volných kapacitách, poklesu podílu nebo snaze ovládnout trh. Riziko: zákazník čeká další slevu, nebo usoudí na horší kvalitu, a konkurence může zahájit cenovou válku;
+- **zvýšení ceny**: při růstu nákladů nebo převisu poptávky. Firma ho zmírní postupným zdražováním, zmenšením balení, zrušením slev nebo oddělením služeb;
 - **reakce na změnu ceny konkurenta**: udržet cenu a zdůraznit kvalitu, zvýšit vnímanou hodnotu, snížit cenu, zvýšit cenu i kvalitu, nebo uvést levnou „bojovou“ značku.
 
 ## Nákladové faktory: bod zvratu a zkušenostní křivka
 
 **Bod zvratu** je objem prodeje, při kterém tržby právě pokryjí celkové náklady a zisk je nulový:
 
-bod zvratu = fixní náklady / (cena − variabilní náklady na kus)
+$$\text{bod zvratu} = \frac{\text{fixní náklady}}{\text{cena} - \text{variabilní náklady na kus}}$$
 
 Rozdíl ceny a variabilních nákladů na kus se jmenuje **příspěvek na úhradu**.
 
@@ -90,13 +90,13 @@ Rozdíl ceny a variabilních nákladů na kus se jmenuje **příspěvek na úhra
 
 ## Tržní faktory stanovení ceny
 
-- **Typ trhu**: v dokonalé konkurenci firma cenu přijímá, v monopolistické konkurenci ji díky diferenciaci částečně určuje, v oligopolu sleduje konkurenty a monopol si cenu volí sám (Eko otázky [6](06-rozhodovani-a-planovani.md) a [7](07-implementace-a-kontrola-rizeni-zmen-pdca-a-dmaic.md)).
+- **Typ trhu**: v dokonalé konkurenci firma cenu přijímá, v monopolistické konkurenci ji díky diferenciaci částečně určuje, v oligopolu sleduje konkurenty a monopol si cenu volí sám (otázky [6](../ekonomie/06-rovnovaha-na-dokonale-konkurencnim-trhu-a-nedokonala.md) a [7](../ekonomie/07-rovnovaha-firmy-v-nedokonale-konkurenci.md) z okruhu Ekonomie).
 - **Cenová elasticita poptávky**: o kolik procent se změní poptávané množství při změně ceny o 1 %. U **elastické** poptávky (nad 1) zvýší tržby snížení ceny, u **neelastické** (léky, pohonné hmoty) naopak zdražení.
 - **Konkurence**: počet konkurentů, jejich ceny, kvalita a pravděpodobná reakce.
 - **Fáze životního cyklu produktu** (otázka [19](19-produkt-produktovy-mix-vyvoj-novych-vyrobku-a-zivotni-cyklus.md)) a **ekonomická situace**: inflace, kupní síla, kurz.
 - **Státní regulace**: regulované ceny (distribuční poplatky za energie, vodné a stočné), DPH, zákaz nekalých praktik a zneužití dominantního postavení.
 
-> **Výpočet: vyšší tržby, nižší zisk.** Kolo s.r.o. odhaduje, že při 90 000 Kč prodá 400 kol a při 80 000 Kč 520 kol. Cena klesne o 11 %, prodej vzroste o 30 %, elasticita je asi 2,7. Tržby se zvýší z 36 na 41,6 mil. Kč. Zisk ale klesne z 3,6 mil. na 520 × 26 000 − 10 800 000 = 2,72 mil. Kč. Elastická poptávka tedy zaručí vyšší tržby, ne vyšší zisk. Firma proto zůstane u 89 990 Kč.
+> **Výpočet: vyšší tržby, nižší zisk.** Kolo s.r.o. odhaduje, že při 90 000 Kč prodá 400 kol a při 80 000 Kč 520 kol. Cena klesne o 11 %, prodej vzroste o 30 %, elasticita je asi 2,7 (otázka [2](../ekonomie/02-poptavka-a-jeji-elasticita.md) z okruhu Ekonomie). Tržby se zvýší z 36 na 41,6 mil. Kč. Zisk ale klesne z 3,6 mil. na 520 × 26 000 − 10 800 000 = 2,72 mil. Kč. Elastická poptávka tedy zaručí vyšší tržby, ne vyšší zisk. Firma proto zůstane u 89 990 Kč.
 
 ## Psychologické faktory stanovení ceny
 

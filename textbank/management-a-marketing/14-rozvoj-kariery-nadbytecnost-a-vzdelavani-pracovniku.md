@@ -14,11 +14,11 @@ V modelové firmě Kolo s.r.o. jde mistr montáže za dva roky do důchodu (otá
 
 **Pracovní kariéra** je podle Bedrnové průběh pracovního zařazení jedince od vstupu do prvního pracovního poměru až do jeho trvalého ukončení. Běžně se jí rozumí pracovní postup. Kariéru klasifikujeme podle několika hledisek:
 
-- **vertikální** (postup v hierarchii) a **horizontální** (pohyb mezi místy na stejné úrovni: rotace, stáže, rozšiřování odbornosti); horizontální kariéra dnes nabývá na významu, protože firmy mají méně řídicích úrovní,
-- **objektivní** (skutečné posuny zachycené v personálních dokumentech nebo posuzované zvenčí) a **subjektivní** (jak úspěšnost svých kariérních fází hodnotí sám člověk),
-- **odborná (specialistická)** a **manažerská**,
-- **tradiční lineární** (předvídatelný postup v jedné firmě) a **moderní nelineární** (změny oborů, rolí a firem),
-- **progresivní** (rychlé skoky) a **stabilní** (dlouhodobá práce v jedné firmě či oboru),
+- **vertikální** (postup v hierarchii) a **horizontální** (pohyb mezi místy na stejné úrovni: rotace, stáže, rozšiřování odbornosti); horizontální kariéra dnes nabývá na významu, protože firmy mají méně řídicích úrovní;
+- **objektivní** (skutečné posuny zachycené v personálních dokumentech nebo posuzované zvenčí) a **subjektivní** (jak úspěšnost svých kariérních fází hodnotí sám člověk);
+- **odborná (specialistická)** a **manažerská**;
+- **tradiční lineární** (předvídatelný postup v jedné firmě) a **moderní nelineární** (změny oborů, rolí a firem);
+- **progresivní** (rychlé skoky) a **stabilní** (dlouhodobá práce v jedné firmě či oboru);
 - **lokální** a **expatriační** (práce v zahraničí, například obchodník, který dva roky otevírá trh v Německu).
 
 Kariéra má i **stupně**: **expandování** na začátku, **vytváření a upevňování dráhy** a **dozrávání**. V každém stupni mají lidé jiné hodnoty a jinak se chovají.
@@ -27,10 +27,10 @@ Kariéra má i **stupně**: **expandování** na začátku, **vytváření a upe
 
 Manažer musí počítat s tím, že lidé mají různé kariérové cíle. **Schein** je popsal jako **kariérové kotvy**, tedy hodnoty, kterých se člověk při volbě kariéry nevzdá:
 
-- **technicko-funkční kompetence**: obsah práce a odbornost; to je Ondřej,
-- **manažerská kompetence**: touha řídit lidi, rozhodovat a řešit problémy,
-- **jistota**: stabilita a bezpečí, práce s jasnými pravidly, nezájem o odpovědnost,
-- **kreativita**: tvořit a prosazovat nové věci, podnikatelské zaměření,
+- **technicko-funkční kompetence**: obsah práce a odbornost; to je Ondřej;
+- **manažerská kompetence**: touha řídit lidi, rozhodovat a řešit problémy;
+- **jistota**: stabilita a bezpečí, práce s jasnými pravidly, nezájem o odpovědnost;
+- **kreativita**: tvořit a prosazovat nové věci, podnikatelské zaměření;
 - **autonomie**: samostatnost a sebeřízení, nechuť k pravidlům a organizačním tlakům.
 
 **Arnold** doplnil **čistou výzvu** (vítězit nad silnou konkurencí a překážkami), **službu a oddanost** (práce vyjadřující společenské či jiné hodnoty) a **integraci životního stylu** (rovnováha práce, rodiny a volného času).
@@ -59,7 +59,7 @@ Manažer musí počítat s tím, že lidé mají různé kariérové cíle. **Sc
 
 ## Vzdělávání a rozvoj pracovníků: vymezení
 
-**Vzdělávání** je podle Bláhy proces, při kterém lidé získávají nebo rozvíjejí znalosti, dovednosti, schopnosti a postoje pro **kompetentní výkon na současné pozici**. **Rozvoj** připravuje na **širší, odpovědnější a náročnější úkoly v budoucnu**. Koubek rozlišuje **odborné vzdělávání**: **adaptaci** nováčků, **doškolování** (prohlubování kvalifikace podle nových požadavků místa) a **přeškolování** (rekvalifikace na jinou práci). **Rozvoj** jde nad rámec současné pozice a formuje osobnost i kariéru. Dospělí se učí jinak než děti: jednorázové školení jim nestačí, nejlépe se učí akcí a prožitkem, potřebují prostor pro chyby a pravidelnou zpětnou vazbu.
+**Vzdělávání** je podle Bláhy proces, při kterém lidé získávají nebo rozvíjejí znalosti, dovednosti, schopnosti a postoje pro **kompetentní výkon na současné pozici**. **Rozvoj** připravuje na **širší, odpovědnější a náročnější úkoly v budoucnu**. Koubek rozlišuje **odborné vzdělávání**: **adaptaci** nováčků (otázka [13](13-vyber-prijimani-a-adaptace-pracovniku.md)), **doškolování** (prohlubování kvalifikace podle nových požadavků místa) a **přeškolování** (rekvalifikace na jinou práci). **Rozvoj** jde nad rámec současné pozice a formuje osobnost i kariéru. Dospělí se učí jinak než děti: jednorázové školení jim nestačí, nejlépe se učí akcí a prožitkem, potřebují prostor pro chyby a pravidelnou zpětnou vazbu.
 
 ## Fáze vzdělávání pracovníků
 
@@ -80,8 +80,8 @@ Za strategické se považují krajní fáze, tedy identifikace potřeb a hodnoce
 
 Dvořáková člení metody do tří skupin:
 
-- **on-the-job (při výkonu práce)**: instruktáž při práci, asistování a stínování, pověření úkolem a práce na projektu, rotace práce, rozšiřování a obohacování úkolů, **koučování**, **mentoring** a counselling,
-- **on-the-job-rim (na rozhraní)**: pracovní porady, samostudium, distanční a on-line vzdělávání, konzultace, action learning, trainee programy,
+- **on-the-job (při výkonu práce)**: instruktáž při práci, asistování a stínování, pověření úkolem a práce na projektu, rotace práce, rozšiřování a obohacování úkolů, **koučování**, **mentoring** a counselling;
+- **on-the-job-rim (na rozhraní)**: pracovní porady, samostudium, distanční a on-line vzdělávání, konzultace, action learning, trainee programy;
 - **off-the-job (mimo pracoviště)**: přednáška a seminář, workshop, případové studie, brainstorming, simulace, hraní rolí, assessment centre, outdoor training.
 
 Volba metody závisí na oblasti vzdělávání, povaze práce a požadovaném výstupu.

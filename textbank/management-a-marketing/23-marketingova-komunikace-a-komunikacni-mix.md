@@ -14,9 +14,9 @@ Modelová firma Kolo s.r.o. z otázek [19](19-produkt-produktovy-mix-vyvoj-novyc
 
 **Komunikace** je proces sdělování a výměny významů mezi zdrojem a příjemcem. Je záměrná, obousměrná a pracuje se symboly (slova, obrazy, barvy značky). **Komunikační proces** má tyto prvky:
 
-- **zdroj** (Kolo s.r.o.) **zakóduje** myšlenku do **sdělení** (slogan, video),
-- sdělení putuje **médiem** (Instagram, prodejna) k **příjemci** (rodina s dětmi), který ho **dekóduje**,
-- příjemce reaguje (**odezva**) a firma se o tom dozví (**zpětná vazba**),
+- **zdroj** (Kolo s.r.o.) **zakóduje** myšlenku do **sdělení** (slogan, video);
+- sdělení putuje **médiem** (Instagram, prodejna) k **příjemci** (rodina s dětmi), který ho **dekóduje**;
+- příjemce reaguje (**odezva**) a firma se o tom dozví (**zpětná vazba**);
 - celý proces ruší **šum**: konkurenční reklamy, nepozornost, nevhodné médium.
 
 ![Komunikační proces](../../assets/grafy/MaM_23_proces.png)
@@ -25,7 +25,7 @@ Modelová firma Kolo s.r.o. z otázek [19](19-produkt-produktovy-mix-vyvoj-novyc
 
 > **Příklad: slogan, který rodiny pochopily jinak.** Kolo s.r.o. zkusilo reklamu se sloganem „Uveze všechno“ a fotkou naložených krabic. Firma tím myslela, že se do kola vejdou děti i nákup. Rodiče si řekli, že je to stroj pro kurýry, a nezastavili se. Firma vyměnila krabice za dvě děti v přilbách a slogan nechala. Chyba nebyla v médiu ani v rozpočtu, ale v kódování.
 
-**Cíle komunikace**: **informovat** (nový produkt), **přesvědčit** (proč právě my), **připomenout** (udržet značku v paměti). Model **AIDA** popisuje cestu zákazníka: **pozornost** (attention) → **zájem** (interest) → **touha** (desire) → **akce** (action).
+**Cíle komunikace**: **informovat** (nový produkt), **přesvědčit** (proč právě my), **připomenout** (udržet značku v paměti). Model **AIDA** popisuje cestu zákazníka: **pozornost** (*attention*) → **zájem** (*interest*) → **touha** (*desire*) → **akce** (*action*).
 
 **Strategie push a pull**: **push** tlačí produkt kanálem přes obchodníky (obchodní slevy, osobní prodej), **pull** vytváří poptávku u konečného zákazníka, který si produkt v obchodě žádá (reklama).
 
@@ -86,7 +86,7 @@ Osobní komunikace je adresná a obousměrná. Umožňuje přizpůsobit sdělen�
 - **Mobilní marketing**: aplikace, lokalizované nabídky, SMS.
 - **Výhody**: přesné zacílení, interakce, okamžité měření (prokliky, konverze).
 
-**Osobní prodej** je osobní prezentace prodejce s cílem uzavřít obchod a budovat vztah. Je nejdražší na kontakt, ale nejúčinnější u drahých, složitých produktů a v B2B.
+**Osobní prodej** je osobní prezentace prodejce s cílem uzavřít obchod a budovat vztah. Je nejdražší na kontakt, ale nejúčinnější u drahých, složitých produktů a v B2B (otázka [18](18-kupni-chovani-na-trzich-b2c-b2b-a-b2g.md)).
 
 - **Prodejní proces**: vyhledání zákazníků, příprava, navázání kontaktu, prezentace a předvedení, řešení námitek, uzavření obchodu, péče po prodeji.
 - **Řízení prodejců**: výběr, školení, motivace (fixní plat a provize), hodnocení výkonu.
@@ -101,7 +101,7 @@ U kola za téměř 90 000 Kč rozhoduje zkušební jízda s odborným prodejcem.
 
 - **Metoda disponibilních zdrojů**: dáme, co zbude. Jednoduchá, ale komunikace pak nemá jistotu a v recesi zmizí.
 - **Procento z obratu**: například 5 % tržeb. Snadno se plánuje, ale obrací příčinu a následek, protože komunikace má prodej vytvářet, ne z něj vyplývat.
-- **Parita s konkurencí**: výdaje na úrovni konkurence nebo podle podílu na trhu (share of voice). Brání komunikační válce, ale přebírá cíle jiných.
+- **Parita s konkurencí**: výdaje na úrovni konkurence nebo podle podílu na trhu (*share of voice*). Brání komunikační válce, ale přebírá cíle jiných.
 - **Metoda cílů a úkolů**: stanovit cíle, určit úkoly k jejich splnění a sečíst náklady. Nejlogičtější, ale náročná na odhad.
 
 > **Výpočet: rozpočet od cíle.** Kolo s.r.o. chce prodat 400 kol a ze zkušenosti ví, že koupí každý pátý, kdo se projede. Potřebuje tedy 2 000 zkušebních jízd.
@@ -116,9 +116,9 @@ U kola za téměř 90 000 Kč rozhoduje zkušební jízda s odborným prodejcem.
 **Vyhodnocení komunikace:**
 
 - **Komunikační účinek**: **předtesty** (před spuštěním kampaně) a **posttesty**, spontánní a podpořená **znalost značky**, zapamatování reklamy, změna postojů a záměru koupit.
-- **Mediální ukazatele**: **zásah** (reach), **frekvence**, **GRP** (zásah × frekvence), cena za tisíc kontaktů (CPT).
+- **Mediální ukazatele**: **zásah** (*reach*), **frekvence**, **GRP** (zásah × frekvence), cena za tisíc kontaktů (CPT).
 - **Online metriky**: míra prokliku (CTR), **konverzní poměr**, cena za získání zákazníka (CPA).
-- **Ekonomický účinek**: růst prodeje a **ROMI** = (příspěvek z prodeje díky kampani − náklady kampaně) / náklady kampaně.
+- **Ekonomický účinek**: růst prodeje a **ROMI** $= \frac{\text{příspěvek z prodeje díky kampani} - \text{náklady kampaně}}{\text{náklady kampaně}}$.
 
 > **Výpočet: vyplatila se kampaň?** Kampaň stála 600 000 Kč a firma odhaduje, že díky ní prodala o 25 kol víc. Každé přispěje 36 000 Kč, dohromady 900 000 Kč. ROMI = (900 000 − 600 000) / 600 000 = 50 %. Nejslabší místo výpočtu je číslo 25, protože nikdo přesně neví, kdo by kolo koupil i bez reklamy. Pomůže srovnání s regionem, kde kampaň neběžela.
 

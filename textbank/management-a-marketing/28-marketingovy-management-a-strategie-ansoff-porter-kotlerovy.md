@@ -16,21 +16,21 @@ Tři autoři nabízejí tři různá hlediska. Ansoff řekne, kudy růst, Porter
 
 Marketingový management převádí marketingovou koncepci do řízení: analyzuje trh, volí strategii, sestavuje mix, realizuje a kontroluje (otázka [24](24-marketing-management-trzni-pozice-a-metody-jejiho-rizeni.md)).
 
-- **marketingový management**: umění a věda volby cílových trhů a získávání, udržení a rozšiřování okruhu zákazníků vytvářením, dodáváním a sdělováním vyšší hodnoty (Kotler),
-- **marketingová strategie**: dlouhodobý plán, jak firma dosáhne marketingových cílů na zvolených trzích,
-  - odpovídá na otázky: komu (segment a pozice), co (hodnotová nabídka), jak růst a jak konkurovat,
-- **úrovně strategie**: podniková (portfolio, směr růstu), obchodní (jak konkurovat v jedné oblasti), funkční (marketingový mix),
+- **marketingový management**: umění a věda volby cílových trhů a získávání, udržení a rozšiřování okruhu zákazníků vytvářením, dodáváním a sdělováním vyšší hodnoty (Kotler);
+- **marketingová strategie**: dlouhodobý plán, jak firma dosáhne marketingových cílů na zvolených trzích;
+  - odpovídá na otázky: komu (segment a pozice), co (hodnotová nabídka), jak růst a jak konkurovat;
+- **úrovně strategie**: podniková (portfolio, směr růstu), obchodní (jak konkurovat v jedné oblasti), funkční (marketingový mix);
 - **východiska**: analýza prostředí (SWOT, otázka [5](05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md)), volba nediferencovaného nebo diferencovaného přístupu a STP proces (otázka [27](27-nediferencovany-diferencovany-a-koncentrovany-marketing-stp.md)).
 
 ## Ansoffovy strategie růstu: charakteristika a uplatnění
 
 Ansoff kombinuje **stávající a nové produkty** se **stávajícími a novými trhy**. Matice ukazuje čtyři cesty růstu a jejich riziko.
 
-- **penetrace trhu** (stávající produkt, stávající trh): víc prodat dosavadním zákazníkům a získat zákazníky konkurence,
-  - nástroje: cenové akce, intenzivnější komunikace, věrnostní programy; nejmenší riziko,
-- **rozvoj trhu** (stávající produkt, nový trh): nové regiony, nové segmenty, nové distribuční cesty,
-- **rozvoj produktu** (nový produkt, stávající trh): inovace a nové varianty pro současné zákazníky,
-- **diverzifikace** (nový produkt, nový trh): největší riziko, firma nemá znalost produktu ani trhu,
+- **penetrace trhu** (stávající produkt, stávající trh): víc prodat dosavadním zákazníkům a získat zákazníky konkurence;
+  - nástroje: cenové akce, intenzivnější komunikace, věrnostní programy; nejmenší riziko;
+- **rozvoj trhu** (stávající produkt, nový trh): nové regiony, nové segmenty, nové distribuční cesty;
+- **rozvoj produktu** (nový produkt, stávající trh): inovace a nové varianty pro současné zákazníky;
+- **diverzifikace** (nový produkt, nový trh): největší riziko, firma nemá znalost produktu ani trhu;
   - **v rámci průmyslového řetězce** (navazující obory) nebo **mimo něj** (horizontální, diagonální).
 
 ![Ansoffova matice Kolo s.r.o.](../../assets/grafy/MaM_28_ansoff.png)
@@ -54,16 +54,16 @@ Matice tak slouží k hledání a srovnání příležitostí. Firma obvykle za�
 
 Porter vychází z toho, že trvalá konkurenční výhoda má jen dva zdroje: **nižší náklady**, nebo **odlišnost**, za kterou zákazník zaplatí. Kombinací s **šíří trhu** (celý trh, nebo úzký segment) vznikají tři strategie.
 
-- **nákladové vůdcovství**: nejnižší náklady v odvětví,
-  - úspory z rozsahu, zkušenostní křivka, standardizace, přísná kontrola nákladů,
-  - preference velkého a stabilního objemu, málo strategických změn,
-  - riziko: technologická změna, levnější konkurent, ztráta kontaktu se zákazníkem,
-- **diferenciace**: produkt, který zákazník vnímá jako jedinečný (kvalita, design, značka, servis),
-  - umožňuje vyšší cenu; musí být těžko napodobitelná,
-  - firma přichází s novinkami jako první nebo mezi prvními,
-  - riziko: přílišný cenový rozdíl, napodobení,
-- **fokus (strategie tržního výklenku)**: jedna z předchozích strategií jen v úzkém segmentu,
-  - **nákladový fokus** nebo **diferenciační fokus**,
+- **nákladové vůdcovství**: nejnižší náklady v odvětví;
+  - úspory z rozsahu, zkušenostní křivka, standardizace, přísná kontrola nákladů;
+  - preference velkého a stabilního objemu, málo strategických změn;
+  - riziko: technologická změna, levnější konkurent, ztráta kontaktu se zákazníkem;
+- **diferenciace**: produkt, který zákazník vnímá jako jedinečný (kvalita, design, značka, servis);
+  - umožňuje vyšší cenu; musí být těžko napodobitelná;
+  - firma přichází s novinkami jako první nebo mezi prvními;
+  - riziko: přílišný cenový rozdíl, napodobení;
+- **fokus (strategie tržního výklenku)**: jedna z předchozích strategií jen v úzkém segmentu;
+  - **nákladový fokus** nebo **diferenciační fokus**;
 - **uvíznutí uprostřed (stuck in the middle)**: firma, která nezvolí jasně, nemá ani nejnižší náklady, ani odlišnost a dosahuje nižší ziskovosti.
 
 > **Příklad: proč Kolo s.r.o. nemůže být nejlevnější.** Firma vyrobí 1 440 kol ročně, velké asijské továrny mnohonásobně víc. Motory i rámy nakupuje v malém a dráž. Kdyby zlevnila na jejich cenu, prodělala by na každém kole. Volí proto diferenciační fokus: nákladní kola pro rodiny a kurýry, poradenství a servis do 48 hodin. Zákazník, který hledá nejnižší cenu, odejde jinam a firma s tím musí počítat.
@@ -74,31 +74,31 @@ Strategie závisí na tom, jakou pozici firma na trhu zaujímá (podíl, image, 
 
 **Tržní vůdce** (největší podíl):
 
-- **rozšiřuje celý trh**: noví uživatelé, nová použití, častější užití,
-- **chrání podíl**: neustálé inovace, nízké náklady, „ucpávání děr“ v nabídce,
-- **obranné strategie**: poziční, křídelní, preventivní úder, protiofenziva, mobilní obrana, kontrakční (stažení z neudržitelných pozic),
+- **rozšiřuje celý trh**: noví uživatelé, nová použití, častější užití;
+- **chrání podíl**: neustálé inovace, nízké náklady, „ucpávání děr“ v nabídce;
+- **obranné strategie**: poziční, křídelní, preventivní úder, protiofenziva, mobilní obrana, kontrakční (stažení z neudržitelných pozic);
 - **zvyšuje podíl**, pokud to zvýší ziskovost.
 
 **Tržní vyzyvatel** (druhý až třetí, útočí):
 
-- cíl: získat podíl na úkor vůdce, jiného vyzyvatele nebo slabších lokálních firem,
-- **čelní útok** (stejný produkt, cena, reklama; potřebuje převahu zdrojů),
-- **křídelní útok** (slabé místo vůdce: region, segment),
-- **obkličovací útok** (útok na více frontách najednou),
-- **obchvatný útok** (vyhnout se střetu a jít na trhy, kde vůdce není, nebo s novou technologií),
-- **partyzánský útok** (malé, opakované akce: slevy, kampaně),
+- cíl: získat podíl na úkor vůdce, jiného vyzyvatele nebo slabších lokálních firem;
+- **čelní útok** (stejný produkt, cena, reklama; potřebuje převahu zdrojů);
+- **křídelní útok** (slabé místo vůdce: region, segment);
+- **obkličovací útok** (útok na více frontách najednou);
+- **obchvatný útok** (vyhnout se střetu a jít na trhy, kde vůdce není, nebo s novou technologií);
+- **partyzánský útok** (malé, opakované akce: slevy, kampaně);
 - v praxi kombinace.
 
 **Tržní následovník** (napodobuje, vyhýbá se konfliktu, šetří náklady na vývoj):
 
-- **parazit (kopírovač)**: kopíruje produkt i balení, často na hraně práva,
-- **napodobitel (imitátor)**: kopíruje s malými odlišnostmi,
+- **parazit (kopírovač)**: kopíruje produkt i balení, často na hraně práva;
+- **napodobitel (imitátor)**: kopíruje s malými odlišnostmi;
 - **upravovatel (adaptér)**: produkty vůdce upravuje a zlepšuje, může se stát vyzyvatelem.
 
 **Specialista na tržní výklenek** (troškař):
 
-- obsluhuje malý segment lépe než velké firmy, díky tomu dosahuje vysoké marže,
-- specializace: na konečného uživatele, vertikální úroveň, velikost zákazníka, region, produkt, kvalitu a cenu, servis,
+- obsluhuje malý segment lépe než velké firmy, díky tomu dosahuje vysoké marže;
+- specializace: na konečného uživatele, vertikální úroveň, velikost zákazníka, region, produkt, kvalitu a cenu, servis;
 - **více výklenků** snižuje riziko, že výklenek zanikne nebo ho obsadí velká firma.
 
 > **Příklad: vůdce v jednom, vyzyvatel ve druhém.** U kurýrních kol Kolo s.r.o. vede. Rozšiřuje proto celý trh, třeba o pekárny a květinářství s rozvozem, a podíl brání rychlým servisem. U rodinných kol je třetí a na čelní útok nemá peníze. Zvolí křídelní útok: otevře zkušební jízdy v okresních městech, kde vůdce nemá prodejnu. Tatáž firma se tak na každém trhu chová jinak a obojí je správně.
@@ -109,27 +109,27 @@ Dílčí strategie se třídí do čtyř skupin (podle F. R. Davida).
 
 **Integrační strategie** (kontrola nad hodnotovým řetězcem):
 
-- **dopředná (progresivní)**: kontrola nebo koupě distributorů a prodejců (vlastní e-shop, prodejny),
-- **zpětná**: kontrola nebo koupě dodavatelů (výroba rámů),
+- **dopředná (progresivní)**: kontrola nebo koupě distributorů a prodejců (vlastní e-shop, prodejny);
+- **zpětná**: kontrola nebo koupě dodavatelů (výroba rámů);
 - **horizontální**: spojení s konkurenty nebo jejich koupě.
 
 **Intenzifikační strategie** (víc ze stávajících produktů a trhů, odpovídají třem polím Ansoffovy matice):
 
-- **pronikání (penetrace) trhu**: vyšší podíl současných produktů na současných trzích zvýšeným marketingovým úsilím,
-- **rozvoj trhu**: stávající produkty na geograficky nebo zákaznicky nových trzích,
+- **pronikání (penetrace) trhu**: vyšší podíl současných produktů na současných trzích zvýšeným marketingovým úsilím;
+- **rozvoj trhu**: stávající produkty na geograficky nebo zákaznicky nových trzích;
 - **rozvoj produktu**: vyšší prodej zlepšením nebo úpravou současných produktů.
 
 **Diverzifikační strategie** (nové produkty):
 
-- **soustředná (příbuzná)**: nové produkty navazující na dosavadní činnost (elektrokoloběžky),
-- **horizontální**: nesouvisející produkty pro stávající zákazníky (dětské sedačky, oblečení),
+- **soustředná (příbuzná)**: nové produkty navazující na dosavadní činnost (elektrokoloběžky);
+- **horizontální**: nesouvisející produkty pro stávající zákazníky (dětské sedačky, oblečení);
 - **nepříbuzná (konglomerátní)**: nové produkty pro nové zákazníky bez vazby na dosavadní činnost.
 
 **Obranné strategie** (ochrana a zeštíhlení):
 
-- **společné podnikání (joint venture)**: dvě nebo více firem vytvoří nový subjekt pro spolupráci,
-- **snižování výdajů (retrenchment)**: redukce nákladů a majetku, zrušení slabých produktů,
-- **zbavování se majetku (odprodej)**: prodej části firmy nebo divize,
+- **společné podnikání (joint venture)**: dvě nebo více firem vytvoří nový subjekt pro spolupráci;
+- **snižování výdajů (retrenchment)**: redukce nákladů a majetku, zrušení slabých produktů;
+- **zbavování se majetku (odprodej)**: prodej části firmy nebo divize;
 - **likvidace**: prodej celého majetku, když jiné cesty selžou.
 
 > **Poznámka: dvojí obrana.** Obranné strategie tržního vůdce chrání podíl před útokem konkurence. Obranné strategie v této systemizaci řeší jiný problém: firmě se nedaří, a proto se zmenšuje, hledá partnera nebo končí. U zkoušky je dobré říct, o které obraně je řeč.

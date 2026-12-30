@@ -23,10 +23,10 @@ Modelová firma Kolo s.r.o. z otázek [19](19-produkt-produktovy-mix-vyvoj-novyc
 
 **Organizace marketingové funkce:**
 
-- **funkční**: specialisté na výzkum, reklamu, prodej a produkty pod jedním vedoucím; vhodná pro malý sortiment,
-- **produktová**: produktoví manažeři za jednotlivé značky nebo řady,
-- **tržní (zákaznická)**: manažeři podle segmentů (domácnosti, firmy, veřejný sektor),
-- **regionální**: podle území, u firem na mnoha trzích,
+- **funkční**: specialisté na výzkum, reklamu, prodej a produkty pod jedním vedoucím; vhodná pro malý sortiment;
+- **produktová**: produktoví manažeři za jednotlivé značky nebo řady;
+- **tržní (zákaznická)**: manažeři podle segmentů (domácnosti, firmy, veřejný sektor);
+- **regionální**: podle území, u firem na mnoha trzích;
 - **maticová**: kombinace produktového a tržního principu.
 
 Marketing má vazby na výrobu, vývoj, finance a obchod. V holistickém pojetí je **marketingem celá firma**, ne jen jedno oddělení.
@@ -35,8 +35,8 @@ Marketing má vazby na výrobu, vývoj, finance a obchod. V holistickém pojetí
 
 Proces navazuje na **strategický plán firmy** (poslání, cíle, portfolio) a převádí ho do marketingových rozhodnutí.
 
-1. **Analýza tržních příležitostí**: **marketingový audit**, situační analýza makro- a mikroprostředí, marketingový výzkum, analýza zákazníků a konkurence.
-2. **Marketingová strategie**: **segmentace** trhu, **výběr cílových segmentů** (targeting), **positioning** a marketingové cíle (podíl, obrat, znalost značky).
+1. **Analýza tržních příležitostí**: **marketingový audit**, situační analýza makro- a mikroprostředí, marketingový výzkum (otázka [26](26-marketingova-inteligence-marketingovy-informacni-system-a.md)), analýza zákazníků a konkurence.
+2. **Marketingová strategie**: **segmentace** trhu, **výběr cílových segmentů** (*targeting*), **positioning** (otázka [27](27-nediferencovany-diferencovany-a-koncentrovany-marketing-stp.md)) a marketingové cíle (podíl, obrat, znalost značky).
 3. **Marketingové plánování**: marketingový plán na rok, nastavení **marketingového mixu** (otázky [19](19-produkt-produktovy-mix-vyvoj-novych-vyrobku-a-zivotni-cyklus.md) až [23](23-marketingova-komunikace-a-komunikacni-mix.md)) a rozpočtu.
 4. **Implementace**: rozdělení úkolů, harmonogram, lidé a zdroje.
 5. **Kontrola**: kontrola ročního plánu (prodej, podíl), **ziskovosti** (výrobků, zákazníků, kanálů), **efektivnosti** (náklady na komunikaci a prodejce) a **strategická kontrola** (marketingový audit). Výsledky se vracejí do další analýzy.
@@ -64,9 +64,9 @@ Proces navazuje na **strategický plán firmy** (poslání, cíle, portfolio) a 
 
 **Tržní pozice** je širší: tržní podíl plus image, znalost značky a konkurenční výhody na daném segmentu. Kotler rozlišuje čtyři pozice:
 
-- **tržní vůdce**: největší podíl; strategie rozšiřovat celý trh, bránit pozici, zvyšovat podíl,
-- **tržní vyzyvatel**: útočí na vůdce (cenou, inovací, distribucí),
-- **tržní následovník**: napodobuje vůdce, vyhýbá se konfliktu, šetří náklady na vývoj,
+- **tržní vůdce**: největší podíl; strategie rozšiřovat celý trh, bránit pozici, zvyšovat podíl;
+- **tržní vyzyvatel**: útočí na vůdce (cenou, inovací, distribucí);
+- **tržní následovník**: napodobuje vůdce, vyhýbá se konfliktu, šetří náklady na vývoj;
 - **specialista na tržní výklenek (troškař)**: obsluhuje úzký segment lépe než velcí.
 
 > **Z praxe: Avis, „jsme jen dvojka“.** Americká autopůjčovna Avis v roce 1962 zaostávala za Hertzem a byla ve ztrátě přes 3 miliony dolarů. Místo předstírání velikosti přiznala v reklamě, že je druhá, a proto se víc snaží. Do roka byla v zisku. Podíl obou firem se do roku 1966 změnil z 61 : 29 na 49 : 36. Hertz zůstal první, vyzyvatel ale ze své slabší pozice udělal důvod ke koupi.
@@ -86,16 +86,16 @@ Proces navazuje na **strategický plán firmy** (poslání, cíle, portfolio) a 
 
 > **Příklad: kam dá Kolo s.r.o. peníze.** Servis a pronájem vydělávají a velké investice nepotřebují. Jednatel z nich proto zaplatí růst rodinných kol, aby se z otazníku stala hvězda. Vlastní příslušenství přestane vyvíjet a bude prodávat cizí. Matice mu ale neřekne, že kdo koupí kolo, koupí k němu i dětskou sedačku. Než řadu zruší, musí ověřit, jestli tím neztratí zákazníky kol.
 
-**SWOT analýza** spojuje vnitřní a vnější pohled. **Silné stránky** (strengths) a **slabé stránky** (weaknesses) jsou vnitřní, **příležitosti** (opportunities) a **hrozby** (threats) vnější. Z kombinací vznikají strategie:
+**SWOT analýza** (otázka [5](05-analyzovani-slept-pest-jauch-a-glueck-4c-5c-7c-swot-a-tows.md)) spojuje vnitřní a vnější pohled. **Silné stránky** (strengths) a **slabé stránky** (weaknesses) jsou vnitřní, **příležitosti** (opportunities) a **hrozby** (threats) vnější. Z kombinací vznikají strategie:
 
-- **SO**: využít silné stránky k uchopení příležitostí (vlastní servisní síť × rostoucí zájem o nákladní kola),
-- **WO**: překonat slabiny využitím příležitostí (malý rozpočet × levná komunikace na sociálních sítích),
-- **ST**: silnými stránkami čelit hrozbám (kvalita a servis × levná asijská konkurence),
+- **SO**: využít silné stránky k uchopení příležitostí (vlastní servisní síť × rostoucí zájem o nákladní kola);
+- **WO**: překonat slabiny využitím příležitostí (malý rozpočet × levná komunikace na sociálních sítích);
+- **ST**: silnými stránkami čelit hrozbám (kvalita a servis × levná asijská konkurence);
 - **WT**: minimalizovat slabiny a vyhnout se hrozbám (omezit vlastní příslušenství a prodávat osvědčené cizí značky).
 
 **SPACE analýza** (Strategic Position and Action Evaluation) hodnotí čtyři dimenze na bodových škálách:
 
-- **vnitřní**: **finanční síla** (FS: rentabilita, zadluženost, cash flow) a **konkurenční výhoda** (KV: podíl, kvalita, loajalita zákazníků),
+- **vnitřní**: **finanční síla** (FS: rentabilita, zadluženost, cash flow) a **konkurenční výhoda** (KV: podíl, kvalita, loajalita zákazníků);
 - **vnější**: **stabilita prostředí** (SP: technologické změny, inflace, výkyvy poptávky) a **síla odvětví** (SO: růstový potenciál, ziskovost, bariéry vstupu).
 
 Součet KV + SO určí souřadnici x, součet FS + SP souřadnici y. Výsledný vektor ukazuje strategii: **agresivní**, **konzervativní**, **defenzivní**, nebo **konkurenční**.
@@ -104,7 +104,7 @@ Součet KV + SO určí souřadnici x, součet FS + SP souřadnici y. Výsledný 
 
 > **Poznámka: proč jsou některé známky záporné.** Finanční síla a síla odvětví se hodnotí od +1 do +6. Konkurenční výhoda a stabilita prostředí od −6 do −1, kde −1 je nejlepší výsledek.
 
-**VRIO analýza** (Jay Barney) posuzuje zdroje firmy (finanční, lidské, hmotné a nehmotné) čtyřmi otázkami: je zdroj **hodnotný** (value), **vzácný** (rarity), **těžko napodobitelný** (imitability) a umí ho firma **organizačně využít** (organization)?
+**VRIO analýza** (Jay Barney) posuzuje zdroje firmy (finanční, lidské, hmotné a nehmotné) čtyřmi otázkami: je zdroj **hodnotný** (*value*), **vzácný** (*rarity*), **těžko napodobitelný** (*imitability*) a umí ho firma **organizačně využít** (*organization*)?
 
 - Ne u hodnoty: **konkurenční nevýhoda**.
 - Hodnotný, ale běžný: **konkurenční parita** (návrhářský tým, který má každý).

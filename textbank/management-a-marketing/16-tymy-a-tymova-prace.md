@@ -25,7 +25,7 @@ Modelová firma Kolo s.r.o. chce do roka uvést nový model nákladního kola pr
 
 ## Formy týmu
 
-Horváthová třídí týmy podle **doby fungování** (dlouhodobé, tedy dva a více let, nebo omezené) a podle **organizační identity** (jsou součástí struktury, nebo existují vedle ní). Vznikají tak trvalé týmy uvnitř struktury (**autonomní a procesní týmy**, podnikatelské jednotky), týmy působící vedle běžné práce (**kroužky kvality**, **Kaizen** a **inovační týmy**) a dočasné týmy (**projektové týmy**, týmy rychlých projektů, „hot groups“). V praxi se mluví i o týmech **funkčních**, **průřezových (cross-funkčních)** a **maticových**. Zvláštní formou je **multikulturní tým** (víc pohledů a inovací, ale jazykové a kulturní bariéry) a **virtuální tým**, geograficky rozptýlený a propojený technologiemi (přístup k expertům a nižší náklady, ale tlak na neustálou dostupnost). Tým nového modelu je **dočasný průřezový projektový tým**.
+Horváthová třídí týmy podle **doby fungování** (dlouhodobé, tedy dva a více let, nebo omezené) a podle **organizační identity** (jsou součástí struktury, nebo existují vedle ní). Vznikají tak trvalé týmy uvnitř struktury (**autonomní a procesní týmy**, podnikatelské jednotky), týmy působící vedle běžné práce (**kroužky kvality**, **Kaizen** a **inovační týmy**) a dočasné týmy (**projektové týmy** z otázky [4](04-procesni-a-projektovy-management.md), týmy rychlých projektů, „hot groups“). V praxi se mluví i o týmech **funkčních**, **průřezových (cross-funkčních)** a **maticových**. Zvláštní formou je **multikulturní tým** (víc pohledů a inovací, ale jazykové a kulturní bariéry) a **virtuální tým**, geograficky rozptýlený a propojený technologiemi (přístup k expertům a nižší náklady, ale tlak na neustálou dostupnost). Tým nového modelu je **dočasný průřezový projektový tým**.
 
 ## Velikost týmu
 
@@ -35,8 +35,8 @@ Za optimum se považuje **pět až jedenáct členů, ideálně sedm** (Horváth
 
 Členy vybíráme podle **odborných znalostí**, **osobnosti** a **týmových rolí**. Tým má být pestrý profesně, demograficky i osobnostně. Nehodí se vyhranění individualisté, lidé, kteří nedůvěřují ostatním, a ti, kdo hledají jen příležitost se předvést. **Týmová role** je typický způsob chování v týmu; člověk mívá jednu hlavní a jednu až dvě vedlejší. Nejznámější je typologie **Mereditha Belbina**:
 
-- **sociální role**: **koordinátor** (vede, rozděluje úkoly, hledá shodu), **týmový pracovník** (udržuje vztahy, tlumí napětí), **vyhledávač zdrojů** (kontakty a informace zvenčí),
-- **akční role**: **formovač** (tlačí k výsledku, překonává překážky), **realizátor** (mění nápady v plán a práci), **dokončovatel** (hlídá detaily a termíny),
+- **sociální role**: **koordinátor** (vede, rozděluje úkoly, hledá shodu), **týmový pracovník** (udržuje vztahy, tlumí napětí), **vyhledávač zdrojů** (kontakty a informace zvenčí);
+- **akční role**: **formovač** (tlačí k výsledku, překonává překážky), **realizátor** (mění nápady v plán a práci), **dokončovatel** (hlídá detaily a termíny);
 - **mentální role**: **specialista** (hluboká odbornost), **inovátor** (originální nápady), **vyhodnocovatel** (kriticky posuzuje varianty).
 
 Vedoucími rolemi jsou koordinátor a formovač.
@@ -53,7 +53,7 @@ Vedoucími rolemi jsou koordinátor a formovač.
 
 **Synergický efekt** je rozdíl mezi výsledkem sehraného týmu (**VT**) a součtem výsledků jednotlivců (**SVJ**):
 
-> SE = VT − SVJ
+$$\text{SE} = \text{VT} - \text{SVJ}$$
 
 > **Výpočet: osmnáct nápadů navíc.** Sedm členů týmu si nejdřív každý sám sepíše použitelná řešení skládací korby, dohromady 42. Pak si je navzájem rozvíjejí a skončí se 60. SE = 60 − 42 = **18**. Kdyby se hádali a skončili s 35, byl by efekt −7 a firma by udělala lépe, kdyby je nechala pracovat zvlášť.
 
@@ -79,11 +79,11 @@ Týmy nepodávají plný výkon hned. Podle Tuckmana procházejí fázemi ve **v
 
 Jedenáct nejznámějších technik se dá podle Bělohlávka a Horváthové přiřadit k fázím práce na projektu:
 
-- **mapování situace**: **myšlenková mapa**,
-- **definice problému**: **Occamova břitva** (z možných vysvětlení volíme nejjednodušší),
-- **analýza situace**: **SWOT analýza** a **Ishikawův diagram** příčin a následků (rybí kost),
-- **hledání řešení**: **brainstorming** (nekritizovat, množství před kvalitou, rozvíjet nápady druhých) a **brainwriting** (nápady se píšou, například metodou 6-3-5),
-- **výběr varianty řešení**: **vícekriteriální rozhodování**,
+- **mapování situace**: **myšlenková mapa**;
+- **definice problému**: **Occamova břitva** (z možných vysvětlení volíme nejjednodušší);
+- **analýza situace**: **SWOT analýza** a **Ishikawův diagram** příčin a následků (rybí kost);
+- **hledání řešení**: **brainstorming** (nekritizovat, množství před kvalitou, rozvíjet nápady druhých) a **brainwriting** (nápady se píšou, například metodou 6-3-5);
+- **výběr varianty řešení**: **vícekriteriální rozhodování**;
 - **plánování a realizace**: **analýza silového pole** (síly pro a proti změně), **Delfi metoda** (anonymní opakované dotazování expertů), **metoda ABC** (třídění úkolů podle důležitosti) a **metoda kritické cesty**.
 
 > **Příklad: tři techniky, tři otázky.** Tým nového modelu začal myšlenkovou mapou: co všechno kurýr od kola potřebuje? První prototyp se při zkoušce s nákladem kýval, a tak příčiny rozebral Ishikawovým diagramem. Ukázalo se, že nejde o rám, ale o uložení korby. Harmonogram postavil na kritické cestě a zjistil, že datum uvedení určuje dodávka baterií, ne montáž. Pokaždé zvolil techniku podle otázky, kterou právě řešil.

@@ -14,14 +14,14 @@ Modelová firma Kolo s.r.o. má asi 50 zaměstnanců a vyrábí jen nákladní e
 
 Zákazníci se liší potřebami, příjmem i tím, jak nakupují. Firma proto volí, jestli bude rozdíly ignorovat, nebo na ně stavět.
 
-- **nediferencovaný (hromadný) marketing**: jeden produkt, jedna cena, jedna kampaň pro celý trh,
-  - výhoda: nízké náklady díky úsporám z rozsahu; nevýhoda: nikoho neuspokojí úplně a je zranitelný vůči specialistům,
-  - hodí se pro homogenní produkty (mouka, benzín, sůl),
-- **výrobkově diferencovaný marketing**: několik variant produktu (barvy, velikosti), ale bez cílení na konkrétní skupiny,
-- **diferencovaný (cílený) marketing**: pro několik segmentů zvláštní nabídka a mix,
-  - výhoda: vyšší prodej a věrnost; nevýhoda: vyšší náklady na vývoj, výrobu a komunikaci,
-- **koncentrovaný marketing**: celá firma se zaměří na jeden segment nebo výklenek,
-  - výhoda: hluboká znalost zákazníka, silná pozice i pro malou firmu; nevýhoda: závislost na jednom segmentu,
+- **nediferencovaný (hromadný) marketing**: jeden produkt, jedna cena, jedna kampaň pro celý trh;
+  - výhoda: nízké náklady díky úsporám z rozsahu; nevýhoda: nikoho neuspokojí úplně a je zranitelný vůči specialistům;
+  - hodí se pro homogenní produkty (mouka, benzín, sůl);
+- **výrobkově diferencovaný marketing**: několik variant produktu (barvy, velikosti), ale bez cílení na konkrétní skupiny;
+- **diferencovaný (cílený) marketing**: pro několik segmentů zvláštní nabídka a mix;
+  - výhoda: vyšší prodej a věrnost; nevýhoda: vyšší náklady na vývoj, výrobu a komunikaci;
+- **koncentrovaný marketing**: celá firma se zaměří na jeden segment nebo výklenek;
+  - výhoda: hluboká znalost zákazníka, silná pozice i pro malou firmu; nevýhoda: závislost na jednom segmentu;
 - další stupně cílení: **mikromarketing** (lokální marketing pro město nebo prodejnu) a **customizace** (nabídka na míru jednomu zákazníkovi).
 
 > **Z praxe: Ford a General Motors.** Henry Ford prodával jeden levný Model T všem a v roce 1921 měl přes polovinu amerického trhu. General Motors měl necelých 13 %. Jeho šéf Alfred Sloan pak seřadil značky od Chevroletu po Cadillac a v reklamě sliboval „auto pro každou peněženku a účel“. Lidé, kteří už jedno auto měli, chtěli jiné než soused. V roce 1927 Ford výrobu Modelu T ukončil. Jeden výrobek pro všechny fungoval, dokud lidem stačilo, že nějaké auto vůbec mají.
@@ -30,16 +30,16 @@ Zákazníci se liší potřebami, příjmem i tím, jak nakupují. Firma proto v
 
 ## Proces tržního cílení (STP) a jeho subprocesy
 
-STP (segmentation, targeting, positioning) je jádro marketingové strategie. Stojí mezi analýzou trhu a marketingovým mixem: mix se sestavuje až pro zvolený segment a pozici.
+STP (*segmentation, targeting, positioning*) je jádro marketingové strategie. Stojí mezi analýzou trhu a marketingovým mixem: mix se sestavuje až pro zvolený segment a pozici.
 
 1. **segmentace trhu**:
-   - vymezení **segmentačních proměnných** (podle čeho trh dělit),
-   - **profil segmentů** (kdo to je, co chtějí, jak nakupují, jak velký je segment),
+   - vymezení **segmentačních proměnných** (podle čeho trh dělit);
+   - **profil segmentů** (kdo to je, co chtějí, jak nakupují, jak velký je segment);
 2. **targeting (tržní cílení)**:
-   - **zhodnocení atraktivity** každého segmentu,
-   - **výběr cílového segmentu** nebo segmentů,
+   - **zhodnocení atraktivity** každého segmentu;
+   - **výběr cílového segmentu** nebo segmentů;
 3. **positioning (tržní umístění)**:
-   - vymezení možných pozic v každém cílovém segmentu,
+   - vymezení možných pozic v každém cílovém segmentu;
    - výběr, rozvinutí a sdělení zvolené pozice (marketingovým mixem).
 
 Proces navazuje na volbu produkto-tržní orientace a pokračuje vztahovým marketingem (udržení zákazníků) a konkurenční strategií.
@@ -48,17 +48,17 @@ Proces navazuje na volbu produkto-tržní orientace a pokračuje vztahovým mark
 
 **Požadavky na efektivní segmentaci**: segment musí být
 
-- **měřitelný**: dá se určit jeho velikost a kupní síla,
-- **významný**: dost velký a ziskový, aby se vyplatil vlastní mix,
-- **dosažitelný (přístupný)**: firma na něj dosáhne distribucí a komunikací,
-- **rozlišitelný**: uvnitř homogenní, navenek odlišný od ostatních (na odlišný mix reaguje jinak),
+- **měřitelný**: dá se určit jeho velikost a kupní síla;
+- **významný**: dost velký a ziskový, aby se vyplatil vlastní mix;
+- **dosažitelný (přístupný)**: firma na něj dosáhne distribucí a komunikací;
+- **rozlišitelný**: uvnitř homogenní, navenek odlišný od ostatních (na odlišný mix reaguje jinak);
 - **zvladatelný**: firma ho umí obsloužit svými zdroji.
 
-**Hodnocení segmentů** (targeting):
+**Hodnocení segmentů** (*targeting*):
 
-- **velikost a růst** segmentu,
-- **strukturální přitažlivost** podle Porterova modelu pěti sil (konkurence, substituty, síla odběratelů a dodavatelů, vstup nových firem),
-- **cíle a zdroje firmy**: zda segment zapadá do strategie a firma na něj má kapacity,
+- **velikost a růst** segmentu;
+- **strukturální přitažlivost** podle Porterova modelu pěti sil (konkurence, substituty, síla odběratelů a dodavatelů, vstup nových firem);
+- **cíle a zdroje firmy**: zda segment zapadá do strategie a firma na něj má kapacity;
 - dále **média** a **distribuční cesty** v segmentu, **cenotvorba** a **realizovatelný podíl** na trhu.
 
 Jana ohodnotila čtyři segmenty, které obchodníci navrhují (modelové odhady):
@@ -76,10 +76,10 @@ Jana ohodnotila čtyři segmenty, které obchodníci navrhují (modelové odhady
 
 Firma volí podle atraktivity segmentu a svých cílů a zdrojů jeden z pěti vzorců pokrytí trhu (Abell, Kotler):
 
-1. **soustředění na jeden segment**: jeden produkt pro jeden trh (koncentrovaný marketing),
-2. **selektivní specializace**: několik atraktivních segmentů, které spolu nesouvisejí; rozkládá riziko,
-3. **výrobková specializace**: jeden produkt pro více segmentů (e-kolo pro rodiny i firmy),
-4. **tržní specializace**: více produktů pro jeden segment (vše pro kurýry: kola, servis, baterie),
+1. **soustředění na jeden segment**: jeden produkt pro jeden trh (koncentrovaný marketing);
+2. **selektivní specializace**: několik atraktivních segmentů, které spolu nesouvisejí; rozkládá riziko;
+3. **výrobková specializace**: jeden produkt pro více segmentů (e-kolo pro rodiny i firmy);
+4. **tržní specializace**: více produktů pro jeden segment (vše pro kurýry: kola, servis, baterie);
 5. **pokrytí celého trhu**: nediferencovaně, nebo diferencovaně různými produkty pro všechny segmenty; jen velké firmy.
 
 ![Pět vzorců výběru cílových trhů](../../assets/grafy/MaM_27_vyber_trhu.png)
@@ -88,20 +88,20 @@ Firma volí podle atraktivity segmentu a svých cílů a zdrojů jeden z pěti v
 
 **Postupy a metody segmentace a cílení**:
 
-- **a priori**: kritéria se zvolí předem (věk, region) a trh se podle nich rozdělí,
-- **post hoc**: segmenty vzniknou z dat výzkumu, nejčastěji **shlukovou analýzou** potřeb a postojů,
-- **vícefaktorová (postupná) segmentace B2B**: trh se dělí postupně od obecných kritérií (odvětví, velikost) k osobním,
-- **profil segmentů** a **matice atraktivity**: segmenty se bodují podle kritérií hodnocení,
+- **a priori**: kritéria se zvolí předem (věk, region) a trh se podle nich rozdělí;
+- **post hoc**: segmenty vzniknou z dat výzkumu, nejčastěji **shlukovou analýzou** potřeb a postojů;
+- **vícefaktorová (postupná) segmentace B2B**: trh se dělí postupně od obecných kritérií (odvětví, velikost) k osobním;
+- **profil segmentů** a **matice atraktivity**: segmenty se bodují podle kritérií hodnocení;
 - **poziční mapa** (vnímání značek ve dvou dimenzích) pro hledání volné pozice.
 
 ## Positioning
 
 **Positioning** je navržení nabídky a image tak, aby zaujaly jasné a žádoucí místo v mysli cílového zákazníka.
 
-- **referenční rámec**: s kým se značka srovnává (kategorie, konkurenti),
-- **body odlišnosti**: v čem je značka jiná a lepší,
-- **body shody**: co musí splnit, aby ji zákazník bral jako člena kategorie,
-- **hodnotová nabídka** (víc za víc, víc za stejně, stejně za méně…),
+- **referenční rámec**: s kým se značka srovnává (kategorie, konkurenti);
+- **body odlišnosti**: v čem je značka jiná a lepší;
+- **body shody**: co musí splnit, aby ji zákazník bral jako člena kategorie;
+- **hodnotová nabídka** (víc za víc, víc za stejně, stejně za méně…);
 - pozice se naplňuje **marketingovým mixem** (otázka [29](29-implementace-marketingove-strategie-marketingovym-mixem.md)).
 
 > **Příklad: jedna věta, která něco zakáže.** Kolo s.r.o. se rodinám představí jako „bezpečné nákladní kolo, které nahradí druhé auto“, s českým servisem do 48 hodin. Bod shody je pohodlná jízda s motorem, tu nabízí každý. Bodem odlišnosti je servis. Z té věty plyne i to, co firma dělat nemá: slevové akce na poslední kusy nebo model bez dětských pásů by pozici zničily.
@@ -110,20 +110,20 @@ Firma volí podle atraktivity segmentu a svých cílů a zdrojů jeden z pěti v
 
 **B2C (spotřební trhy)**:
 
-- **geografická**: region, velikost obce, hustota osídlení, podnebí,
-- **demografická**: věk, pohlaví, velikost rodiny, životní cyklus rodiny, příjem, povolání, vzdělání, národnost, společenská třída,
-- **psychografická**: životní styl, hodnoty, osobnost; systém **VALS** (inovátoři, myslitelé, úspěšní, přežívající…),
+- **geografická**: region, velikost obce, hustota osídlení, podnebí;
+- **demografická**: věk, pohlaví, velikost rodiny, životní cyklus rodiny, příjem, povolání, vzdělání, národnost, společenská třída;
+- **psychografická**: životní styl, hodnoty, osobnost; systém **VALS** (inovátoři, myslitelé, úspěšní, přežívající…);
 - **behaviorální**: příležitost nákupu, hledaný užitek (kvalita, úspora), uživatelský status, intenzita užívání, věrnost, připravenost ke koupi, postoj k produktu.
 
 **B2B (trhy firem)**:
 
-- **demografická**: odvětví, velikost firmy, lokalita,
-- **provozní**: používaná technologie, uživatel nebo neuživatel, potřeby zákazníka,
-- **nákupní přístupy**: organizace nákupu (centralizovaný, decentralizovaný), struktura moci, existující vztahy, nákupní postupy, nákupní kritéria (cena, kvalita, servis),
-- **situační faktory**: naléhavost, specifické použití, velikost objednávky,
+- **demografická**: odvětví, velikost firmy, lokalita;
+- **provozní**: používaná technologie, uživatel nebo neuživatel, potřeby zákazníka;
+- **nákupní přístupy**: organizace nákupu (centralizovaný, decentralizovaný), struktura moci, existující vztahy, nákupní postupy, nákupní kritéria (cena, kvalita, servis);
+- **situační faktory**: naléhavost, specifické použití, velikost objednávky;
 - **osobní charakteristiky**: podobnost s dodavatelem, postoj k riziku, věrnost.
 
-→ B2B kritéria lze použít i na B2C. Na B2B trhu je segmentů méně a jsou větší, proto se kombinuje segmentace s individuálním přístupem k největším zákazníkům (key account management).
+→ B2B kritéria lze použít i na B2C. Na B2B trhu je segmentů méně a jsou větší, proto se kombinuje segmentace s individuálním přístupem k největším zákazníkům (*key account management*).
 
 > **Příklad: dva zákazníci, dva způsoby nákupu.** Kurýrní firma chce 40 kol. Rozhoduje majitel, spěchá před sezónou a ptá se, jak rychle dostane náhradní kolo. Město chce 10 kol pro městskou policii. Rozhoduje komise podle předem daných kritérií, trvá to měsíce a záleží na dokumentaci a ceně. Podle odvětví a velikosti by oba patřili mezi „větší odběratele“. Teprve nákupní přístup a naléhavost ukážou, že každý potřebuje jiného obchodníka a jinou nabídku.
 
