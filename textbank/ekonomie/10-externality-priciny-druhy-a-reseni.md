@@ -22,11 +22,11 @@ Externality lze chápat i jako **porušení práva**: u záporné externality p�
 
 Externality vznikají hlavně ze tří důvodů:
 
-- **nevymezená nebo nevymahatelná vlastnická práva**: řeka ani ovzduší nepatří nikomu konkrétnímu, takže nikdo nemůže za jejich znečištění účtovat cenu,
-- **vysoké transakční náklady**: když smog dopadá na sto tisíc lidí, nemohou se všichni dohodnout s továrnou a vymáhat náhradu,
+- **nevymezená nebo nevymahatelná vlastnická práva**: řeka ani ovzduší nepatří nikomu konkrétnímu, takže nikdo nemůže za jejich znečištění účtovat cenu;
+- **vysoké transakční náklady**: když smog dopadá na sto tisíc lidí, nemohou se všichni dohodnout s továrnou a vymáhat náhradu;
 - **nevylučitelnost**: z užitku očkování nebo upravené fasády nelze vyloučit sousedy, takže za něj nezaplatí.
 
-Přispívají i **nedokonalé informace**, protože původce často neví, jakou škodu působí, a poškozený neví, kdo ji způsobil.
+Přispívají i **nedokonalé informace** (otázka [11](11-verejne-statky-a-asymetricke-informace.md)), protože původce často neví, jakou škodu působí, a poškozený neví, kdo ji způsobil.
 
 Důsledek je vždy stejný: **soukromé náklady nebo užitky se liší od společenských**.
 
@@ -34,11 +34,11 @@ Důsledek je vždy stejný: **soukromé náklady nebo užitky se liší od spole
 
 **Záporná externalita** znamená, že vedle soukromých mezních nákladů (MC) existují **externí mezní náklady** (EMC):
 
-> SMC = MC + EMC
+$$\text{SMC} = \text{MC} + \text{EMC}$$
 
 Papírna vyrábí tam, kde se cena rovná jejím soukromým nákladům, tedy **víc**, než je společensky optimální. **Kladná externalita** znamená, že vedle soukromého mezního užitku (MU) existuje **externí mezní užitek** (EMU):
 
-> SMU = MU + EMU
+$$\text{SMU} = \text{MU} + \text{EMU}$$
 
 Kdo se nechá očkovat, chrání i okolí, ale rozhoduje se jen podle vlastního užitku, takže se trh zastaví na **menším** množství, než je optimální.
 
@@ -63,19 +63,19 @@ Externality vznikají **ve výrobě i ve spotřebě**:
 
 **Soukromá řešení** spoléhají na to, že si strany poradí samy:
 
-- **morální normy a zvyklosti**: nelze rušit sousedy po desáté večer, i když to zákon přímo netrestá,
-- **internalizace**: sloučení stran do jednoho celku, ve kterém se externalita stane vnitřním nákladem; kdyby papírna koupila rybářství, ztráta na rybách by se objevila v jejím účetnictví,
+- **morální normy a zvyklosti**: nelze rušit sousedy po desáté večer, i když to zákon přímo netrestá;
+- **internalizace**: sloučení stran do jednoho celku, ve kterém se externalita stane vnitřním nákladem; kdyby papírna koupila rybářství, ztráta na rybách by se objevila v jejím účetnictví;
 - **vyjednávání** podle **Coaseova teorému** (R. Coase, 1960): když jsou vlastnická práva jasně vymezená a vymahatelná a transakční náklady nulové, strany dospějí k efektivnímu výsledku bez ohledu na to, komu právo patří.
 
 > **Výpočet: papírna a rybář se dohodnou.** Čistička vody stojí papírnu **1,2 milionu** ročně, škoda rybáře je **2 miliony**. Má-li právo na čistou vodu rybář, papírna raději čističku postaví, než by platila 2 miliony náhrady. Má-li právo znečišťovat papírna, rybáři se vyplatí zaplatit jí 1,2 až 2 miliony za to, že čističku postaví. **V obou případech se čistička postaví**, rozdílné je jen to, kdo za ni zaplatí. Kdyby čistička stála 3 miliony, efektivní by bylo znečišťovat a rybáře odškodnit.
 
 Teorém má ale slabinu: když jsou poškozených tisíce, transakční náklady jsou obrovské a dohoda nevznikne.
 
-**Veřejná řešení** nastupují, když soukromá selžou:
+**Veřejná řešení** nastupují, když soukromá selžou (otázka [12](12-pusobeni-statu-na-mikroekonomicke-subjekty.md)):
 
-- **administrativní regulace**: zákazy (vypouštění jedů do řek), příkazy (povinné filtry, emisní normy), **limity** (nejvyšší přípustné znečištění); jsou jednoduché, ale nerozlišují, kdo umí snížit znečištění levněji,
-- **Pigouova daň** na zápornou externalitu: daň ve výši externích nákladů přiměje výrobce započítat EMC, například ekologické a spotřební daně z paliv, tabáku a alkoholu nebo mýtné,
-- **dotace** na kladnou externalitu: bezplatné očkování, financování vzdělání a výzkumu, daňové úlevy,
+- **administrativní regulace**: zákazy (vypouštění jedů do řek), příkazy (povinné filtry, emisní normy), **limity** (nejvyšší přípustné znečištění); jsou jednoduché, ale nerozlišují, kdo umí snížit znečištění levněji;
+- **Pigouova daň** na zápornou externalitu: daň ve výši externích nákladů přiměje výrobce započítat EMC, například ekologické a spotřební daně z paliv, tabáku a alkoholu nebo mýtné;
+- **dotace** na kladnou externalitu: bezplatné očkování, financování vzdělání a výzkumu, daňové úlevy;
 - **obchodovatelné povolenky**: stát určí celkový strop emisí a rozdělí nebo vydraží povolenky; kdo umí snížit emise levně, prodá přebytečné povolenky tomu, pro koho je snížení drahé. Strop se dodrží s nejnižšími celkovými náklady. Příkladem je evropský systém **EU ETS** pro elektrárny a průmysl; druhý systém **ETS2** pro paliva v budovách a silniční dopravě byl odložen na rok **2028**, s cenovou pojistkou kolem 45 EUR za tunu CO<sub>2</sub>. Rizikem je lobbing za bezplatné rozdání povolenek.
 
 > **Z praxe: jak zákon vyčistil severní Čechy.** Uhelné elektrárny vypouštěly oxid siřičitý, který ničil lesy a zdraví lidí, a v ceně elektřiny to nebylo. S miliony poškozených se dohodnout nedalo. Zákon o ovzduší z roku 1991 proto stanovil, že limity pro nové zdroje musí nejpozději do konce roku 1998 splnit i ty staré. ČEZ uvádí, že do modernizace a odsíření investoval 111 miliard Kč a že emise jeho elektráren klesly o více než 90 %.

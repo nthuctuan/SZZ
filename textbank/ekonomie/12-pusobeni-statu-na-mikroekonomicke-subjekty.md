@@ -17,7 +17,7 @@ Na dokonale konkurenčním trhu vede neviditelná ruka k efektivní alokaci: vyr
 | Příčina selhání | Co se děje | Funkce státu |
 |---|---|---|
 | mikroekonomická | neefektivní alokace: monopoly, externality, veřejné statky, asymetrie informací | **alokační** |
-| makroekonomická | hospodářský cyklus, nezaměstnanost, inflace | **stabilizační** |
+| makroekonomická | hospodářský cyklus, nezaměstnanost, inflace (otázky [16](16-inflace-a-nezamestnanost-jejich-mereni-typy-a-phillipsova.md) a [24](24-ekonomicky-rust-a-hospodarsky-cyklus.md)) | **stabilizační** |
 | mimoekonomická | nespravedlivé rozdělení důchodů | **redistribuční** |
 
 → Na mikroekonomické subjekty, tedy domácnosti a firmy, působí stát hlavně alokační funkcí. Redistribuční funkce (progresivní daně, sociální dávky, minimální mzda z otázky [8](08-trh-prace-cena-vyrobniho-faktoru-nabidka-poptavka-odbory.md)) mění hlavně to, **kdo** kolik dostane. Rozhodování domácností a firem ovlivňují i běžné daně a veřejné výdaje: nová silnice nebo škola změní, kde se vyplatí podnikat. Podmínka zásahu je vždy stejná: **přínos musí převýšit náklady regulace**, včetně nákladů na úředníky, na administrativu firem a na deformace, které regulace sama vyvolá.
@@ -26,10 +26,10 @@ Na dokonale konkurenčním trhu vede neviditelná ruka k efektivní alokaci: vyr
 
 Firma s tržní silou nastaví **cenu nad mezní náklady**, vyrábí méně a společnost ztrácí blahobyt (ztráta mrtvé váhy, otázka [7](07-rovnovaha-firmy-v-nedokonale-konkurenci.md)). Stát proti tomu nasazuje dvě strategie.
 
-**Ochrana hospodářské soutěže** (antitrust) chrání soutěž tam, kde fungovat může:
+**Ochrana hospodářské soutěže** (*antitrust*) chrání soutěž tam, kde fungovat může:
 
-- **zákaz kartelových dohod**: dohody o cenách, rozdělení trhu nebo omezení výroby,
-- **zákaz zneužití dominantního postavení**: nepřiměřené ceny, predátorské ceny k vytlačení konkurenta, vázání produktů,
+- **zákaz kartelových dohod**: dohody o cenách, rozdělení trhu nebo omezení výroby;
+- **zákaz zneužití dominantního postavení**: nepřiměřené ceny, predátorské ceny k vytlačení konkurenta, vázání produktů;
 - **kontrola spojování soutěžitelů**: fúze, které by soutěž podstatně narušily, úřad zakáže nebo povolí s podmínkami.
 
 V Česku to podle zákona č. 143/2001 Sb. vymáhá **Úřad pro ochranu hospodářské soutěže** (ÚOHS) v Brně, který může uložit pokutu až **10 % obratu**, u přeshraničních případů **Evropská komise**. Účastník kartelu, který se přizná jako první, může díky programu **leniency** pokutě zcela uniknout, a kartely se proto rozpadají zevnitř.
@@ -48,10 +48,10 @@ Stát má zároveň udržovat nízké bariéry vstupu a podporovat malé firmy a
 
 Stát má proti monopolu tyto **nástroje**:
 
-- **cenovou regulaci**: stát stanoví konkrétní cenu nebo cenový strop,
-- **ekonomickou regulaci**: stát stanoví pravidla tvorby ceny podle nákladů, objemu a přiměřeného zisku; tak ERÚ každoročně určuje cenu distribuce elektřiny a plynu, ČTÚ dohlíží na telekomunikace,
-- **daně** odčerpávající monopolní zisk,
-- **státní vlastnictví** monopolu,
+- **cenovou regulaci**: stát stanoví konkrétní cenu nebo cenový strop;
+- **ekonomickou regulaci**: stát stanoví pravidla tvorby ceny podle nákladů, objemu a přiměřeného zisku; tak ERÚ každoročně určuje cenu distribuce elektřiny a plynu, ČTÚ dohlíží na telekomunikace;
+- **daně** odčerpávající monopolní zisk;
+- **státní vlastnictví** monopolu;
 - **antitrustové zákonodárství**.
 
 Regulace má ale slabinu. Když firma dostane zaplacené všechny náklady, nemá důvod je snižovat, a **náklady regulace pak mohou převýšit přínosy**. Regulátor navíc zná skutečné náklady hůř než firma sama.
@@ -60,19 +60,19 @@ Regulace má ale slabinu. Když firma dostane zaplacené všechny náklady, nem�
 
 Externality podrobně rozebírá otázka [10](10-externality-priciny-druhy-a-reseni.md), zde stačí státní nástroje. Cílem je **internalizace**, tedy dostat externí náklad nebo užitek do rozhodování původce:
 
-- **příkazy, zákazy a normy**, za jejichž porušení hrozí sankce: emisní limity, zákaz spalování odpadu, povinné očkování,
-- **Pigouova daň** na zápornou externalitu (spotřební daně z paliv, tabáku a alkoholu, poplatky za znečištění) a **dotace** na kladnou (výzkum, vzdělání, zateplování),
-- **obchodovatelné povolenky**: strop emisí a trh s povolenkami **EU ETS**; proto je v Petřině ceně elektřiny cena povolenek,
+- **příkazy, zákazy a normy**, za jejichž porušení hrozí sankce: emisní limity, zákaz spalování odpadu, povinné očkování;
+- **Pigouova daň** na zápornou externalitu (spotřební daně z paliv, tabáku a alkoholu, poplatky za znečištění) a **dotace** na kladnou (výzkum, vzdělání, zateplování);
+- **obchodovatelné povolenky**: strop emisí a trh s povolenkami **EU ETS**; proto je v Petřině ceně elektřiny cena povolenek;
 - **vymezení vlastnických práv** a soudní vymahatelnost, které umožní soukromé řešení podle Coaseova teorému.
 
 ## Distribuce veřejných statků
 
 Trh čisté veřejné statky nevyrobí, protože u nich funguje **problém černého pasažéra** (otázka [11](11-verejne-statky-a-asymetricke-informace.md)). Stát proto:
 
-- **financuje** veřejné statky **z daní**, tedy povinně, takže nikdo nemůže být černým pasažérem,
-- **rozhoduje o jejich množství** politickým procesem, hlasováním a analýzou nákladů a přínosů, protože tržní poptávka neexistuje,
-- **poskytuje je sám** (obrana, justice, policie), nebo je **nakupuje od soukromých firem** formou veřejných zakázek (stavba silnic, údržba veřejného osvětlení),
-- rozděluje odpovědnost mezi **úrovně vlády**: obranu zajišťuje stát, veřejné osvětlení obec,
+- **financuje** veřejné statky **z daní**, tedy povinně, takže nikdo nemůže být černým pasažérem;
+- **rozhoduje o jejich množství** politickým procesem, hlasováním a analýzou nákladů a přínosů, protože tržní poptávka neexistuje;
+- **poskytuje je sám** (obrana, justice, policie), nebo je **nakupuje od soukromých firem** formou veřejných zakázek (stavba silnic, údržba veřejného osvětlení);
+- rozděluje odpovědnost mezi **úrovně vlády**: obranu zajišťuje stát, veřejné osvětlení obec;
 - tam, kde to jde, vybírá **poplatky** a neplatiče vylučuje, například mýtem na dálnicích, a mění tak veřejný statek na klubový.
 
 Vedle čistých veřejných statků poskytuje stát i **statky zásluhové** (merit goods): vzdělání, zdravotní péči, kulturu. Jsou rivalitní a vylučitelné, takže by je trh vyrobil, ale v menším množství, než je společensky žádoucí, protože lidé podceňují jejich přínos a mají kladné externality.
@@ -81,26 +81,26 @@ Vedle čistých veřejných statků poskytuje stát i **statky zásluhové** (me
 
 Nepříznivý výběr a morální hazard (otázka [11](11-verejne-statky-a-asymetricke-informace.md)) řeší stát tím, že informace **zpřístupní, ověří nebo nahradí**:
 
-- **volně dostupné informace**: veřejné rejstříky, statistiky a weby úřadů,
-- **povinné informace**: složení a trvanlivost potravin, energetické štítky, RPSN u spotřebitelských úvěrů, předepsané náležitosti smluv,
-- **ochrana spotřebitele**: zákon o ochraně spotřebitele, právo reklamovat vadu do 24 měsíců, právo odstoupit od smlouvy uzavřené na dálku do 14 dnů; dozor vykonává **Česká obchodní inspekce**, u potravin **Státní zemědělská a potravinářská inspekce**,
-- **standardy, certifikace a licence**: technické normy, označení CE, STK, autorizace lékařů, advokátů a auditorů,
-- **povinné pojištění**: povinné ručení a veřejné zdravotní pojištění zabraňují tomu, aby z pojištění utekli ti s nízkým rizikem,
+- **volně dostupné informace**: veřejné rejstříky, statistiky a weby úřadů;
+- **povinné informace**: složení a trvanlivost potravin, energetické štítky, RPSN u spotřebitelských úvěrů, předepsané náležitosti smluv;
+- **ochrana spotřebitele**: zákon o ochraně spotřebitele, právo reklamovat vadu do 24 měsíců, právo odstoupit od smlouvy uzavřené na dálku do 14 dnů; dozor vykonává **Česká obchodní inspekce**, u potravin **Státní zemědělská a potravinářská inspekce**;
+- **standardy, certifikace a licence**: technické normy, označení CE, STK, autorizace lékařů, advokátů a auditorů;
+- **povinné pojištění**: povinné ručení a veřejné zdravotní pojištění zabraňují tomu, aby z pojištění utekli ti s nízkým rizikem;
 - **dohled nad finančním trhem**: **Česká národní banka** dohlíží na banky a pojišťovny a omezuje jejich morální hazard kapitálovými požadavky.
 
 ## Selhání vlády: i lék má vedlejší účinky
 
 Z tržního selhání neplyne automaticky, že stát to zvládne lépe. **Selhání vlády** má typické příčiny:
 
-- **nedostatek informací**: regulátor nezná skutečné náklady firem ani preference lidí,
-- **zájmové skupiny a lobbing**: z regulace profitují organizované skupiny a platí ji rozptýlení daňoví poplatníci,
-- **zajetí regulátora** (regulatory capture, G. Stigler): úřad začne hájit zájmy regulovaných firem,
-- **krátký volební horizont** a **byrokracie**,
+- **nedostatek informací**: regulátor nezná skutečné náklady firem ani preference lidí;
+- **zájmové skupiny a lobbing**: z regulace profitují organizované skupiny a platí ji rozptýlení daňoví poplatníci;
+- **zajetí regulátora** (regulatory capture, G. Stigler): úřad začne hájit zájmy regulovaných firem;
+- **krátký volební horizont** a **byrokracie**;
 - **nezamýšlené důsledky**: cenový strop pod rovnovážnou cenou vyvolá nedostatek a fronty (otázka [6](06-rovnovaha-na-dokonale-konkurencnim-trhu-a-nedokonala.md)).
 
 Proto ekonomie doporučuje zasahovat cíleně, s co nejmenším narušením trhu a po zvážení, zda přínos převýší náklady.
 
-> **Příklad: stát v jedné truhlárně.** Modelová Truhlárna Dub s osmi zaměstnanci platí regulovanou cenu distribuce elektřiny a musí dodržet limity hluku a prachu (otázka [10](10-externality-priciny-druhy-a-reseni.md)). Za vady stolu odpovídá zákazníkovi dva roky a jako malá firma může žádat o podporu (otázka PaF 11). První tři pravidla ji něco stojí, ale platí i pro konkurenci, takže nikdo nezíská výhodu tím, že je hlučnější nebo nepoctivější.
+> **Příklad: stát v jedné truhlárně.** Modelová Truhlárna Dub s osmi zaměstnanci platí regulovanou cenu distribuce elektřiny a musí dodržet limity hluku a prachu (otázka [10](10-externality-priciny-druhy-a-reseni.md)). Za vady stolu odpovídá zákazníkovi dva roky a jako malá firma může žádat o podporu (otázka [11](../podnikani-a-finance/11-financovani-a-podpora-malych-a-strednich-podniku.md) z okruhu Podnikání a finance). První tři pravidla ji něco stojí, ale platí i pro konkurenci, takže nikdo nezíská výhodu tím, že je hlučnější nebo nepoctivější.
 
 **Častá chyba:** tvrdit, že regulace monopolu je vždy přínosná. Může zabít motivaci firmy snižovat náklady a její náklady mohou převýšit přínosy. Druhá chyba je myslet si, že stát musí veřejné statky sám vyrábět. Musí je zajistit a zaplatit, vyrobit je mohou soukromé firmy ve veřejné zakázce.
 

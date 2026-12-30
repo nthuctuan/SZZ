@@ -14,15 +14,15 @@ V roce 2009 klesl reálný HDP Česka téměř o 5 % a v roce 2020 o více než 
 
 **Makroekonomická nerovnováha** je stav, kdy agregátní poptávka neodpovídá agregátní nabídce a skutečný produkt se odchyluje od potenciálního. V **recesní mezeře** roste nezaměstnanost, v **inflační mezeře** ceny. Tři přístupy k řešení vycházejí z odlišného pohledu na to, jak rychle se trhy samy vyrovnají:
 
-- **nezasahovat do tržního mechanismu**: trh se vyrovná sám a zásah státu ho jen pokřiví (klasici, později monetaristé a nová klasická makroekonomie),
-- **posunout agregátní poptávku**: stát v recesi zvýší výdaje nebo sníží daně, centrální banka sníží úroky; v konjunktuře naopak brzdí (keynesiánci),
+- **nezasahovat do tržního mechanismu**: trh se vyrovná sám a zásah státu ho jen pokřiví (klasici, později monetaristé a nová klasická makroekonomie);
+- **posunout agregátní poptávku**: stát v recesi zvýší výdaje nebo sníží daně, centrální banka sníží úroky; v konjunktuře naopak brzdí (keynesiánci);
 - **posunout agregátní nabídku**: stát zlepší podmínky pro výrobu nižšími daněmi, deregulací, pružnějším trhem práce a podporou investic (ekonomie strany nabídky, politika Reagana a Thatcherové v 80. letech).
 
 V praxi se tyto přístupy uskutečňují několika politikami:
 
-- **fiskální**: vládní výdaje a daně; v recesi expanzivní, při inflaci restriktivní,
-- **monetární**: úrokové sazby a množství peněz, případně kurz měny; ČNB v letech 2013 až 2017 udržovala korunu slabší, poblíž 27 Kč za euro,
-- **důchodová**: dohody vlády, zaměstnavatelů a odborů o růstu mezd,
+- **fiskální**: vládní výdaje a daně; v recesi expanzivní, při inflaci restriktivní;
+- **monetární**: úrokové sazby a množství peněz, případně kurz měny; ČNB v letech 2013 až 2017 udržovala korunu slabší, poblíž 27 Kč za euro;
+- **důchodová**: dohody vlády, zaměstnavatelů a odborů o růstu mezd;
 - **strukturální**: vzdělávání, inovace, méně byrokracie, pružnější trh práce.
 
 ![Agregátní nabídka podle klasiků a Keynese](../../assets/grafy/Eko_14_as_ad.png)
@@ -33,10 +33,10 @@ V praxi se tyto přístupy uskutečňují několika politikami:
 
 **Klasická politická ekonomie** (A. Smith, D. Ricardo, J. B. Say) vychází z víry v **neviditelnou ruku trhu**. Lidé sledují vlastní ekonomický zájem a trh jejich jednání koordinuje k obecnému prospěchu. Hlavní předpoklady:
 
-- **pružné ceny a mzdy**: když poptávka klesne, ceny a mzdy rychle klesnou a trhy se znovu vyčistí,
-- **Sayův zákon**: nabídka si vytváří vlastní poptávku, protože kdo vyrábí, získává důchod, za který nakupuje; celková nadprodukce proto dlouhodobě nehrozí,
-- **pružná úroková míra** vyrovnává úspory a investice: když lidé víc spoří, úrok klesne a firmy víc investují,
-- **nezaměstnanost je dobrovolná**: kdo chce pracovat za tržní mzdu, práci najde,
+- **pružné ceny a mzdy**: když poptávka klesne, ceny a mzdy rychle klesnou a trhy se znovu vyčistí;
+- **Sayův zákon**: nabídka si vytváří vlastní poptávku, protože kdo vyrábí, získává důchod, za který nakupuje; celková nadprodukce proto dlouhodobě nehrozí;
+- **pružná úroková míra** vyrovnává úspory a investice: když lidé víc spoří, úrok klesne a firmy víc investují;
+- **nezaměstnanost je dobrovolná**: kdo chce pracovat za tržní mzdu, práci najde;
 - **neutralita peněz**: více peněz zvedne jen ceny, ne reálný produkt (kvantitativní teorie peněz).
 
 Agregátní nabídka je **svislá** na úrovni potenciálního produktu. Ekonomická politika má proto být **pasivní**: stát chrání vlastnictví a smlouvy, hospodaří s **vyrovnaným rozpočtem**, zajišťuje obranu a služby, které trh neposkytne, a nesmí deformovat trhy zmrazováním cen a mezd, stropy úroků ani zaručenou minimální mzdou.
@@ -45,15 +45,15 @@ Agregátní nabídka je **svislá** na úrovni potenciálního produktu. Ekonomi
 
 Velká hospodářská krize let 1929–1933 klasickou teorii zpochybnila: nezaměstnanost v USA vystoupala zhruba na čtvrtinu pracovní síly a trh se sám neuzdravoval. **J. M. Keynes** v knize **Obecná teorie zaměstnanosti, úroku a peněz** (1936) přišel s jiným pohledem:
 
-- **nepružné mzdy a ceny**, hlavně směrem dolů (smlouvy, odbory, minimální mzda, psychologie), takže nerovnováha může trvat dlouho,
-- produkt a zaměstnanost určuje **agregátní poptávka**; když lidé a firmy z obavy spoří a neinvestují, poptávka chybí a firmy propouštějí,
-- **nedobrovolná nezaměstnanost**: lidé chtějí pracovat za běžnou mzdu, ale práce není,
-- **paradox spořivosti**: když všichni naráz začnou víc spořit, poptávka klesne, důchody se sníží a celkové úspory nakonec nevzrostou,
+- **nepružné mzdy a ceny**, hlavně směrem dolů (smlouvy, odbory, minimální mzda, psychologie), takže nerovnováha může trvat dlouho;
+- produkt a zaměstnanost určuje **agregátní poptávka**; když lidé a firmy z obavy spoří a neinvestují, poptávka chybí a firmy propouštějí;
+- **nedobrovolná nezaměstnanost**: lidé chtějí pracovat za běžnou mzdu, ale práce není;
+- **paradox spořivosti**: když všichni naráz začnou víc spořit, poptávka klesne, důchody se sníží a celkové úspory nakonec nevzrostou;
 - **multiplikátor**: každá koruna vládních výdajů se v ekonomice několikrát obrátí; při mezním sklonu ke spotřebě 0,8 je jednoduchý multiplikátor 1 / (1 − 0,8) = 5.
 
-> **Výpočet: z deseti miliard padesát, nebo čtrnáct?** Stát v recesi utratí navíc 10 mld. Kč. Podle jednoduchého multiplikátoru 5 vzroste produkt o 50 mld. Kč. Část peněz ale odteče na daních a dovozu. Když lidé z každé koruny odvedou čtvrtinu na daních a za 30 haléřů koupí dovážené zboží, multiplikátor klesne na 1 / (1 − 0,8 × 0,75 + 0,3) = 1,43 a produkt vzroste jen asi o 14 mld. Kč. V malé otevřené ekonomice, jako je česká, bývá proto účinek mnohem menší než v učebnicovém příkladu.
+> **Výpočet: z deseti miliard padesát, nebo čtrnáct?** Stát v recesi utratí navíc 10 mld. Kč. Podle jednoduchého multiplikátoru 5 (otázka [22](22-makroekonomicka-rovnovaha-a-keynesiansky-model.md)) vzroste produkt o 50 mld. Kč. Část peněz ale odteče na daních a dovozu. Když lidé z každé koruny odvedou čtvrtinu na daních a za 30 haléřů koupí dovážené zboží, multiplikátor klesne na 1 / (1 − 0,8 × 0,75 + 0,3) = 1,43 a produkt vzroste jen asi o 14 mld. Kč. V malé otevřené ekonomice, jako je česká, bývá proto účinek mnohem menší než v učebnicovém příkladu.
 
-Doporučení zní: **aktivní fiskální politika**. V recesi má stát zvýšit výdaje a snížit daně i za cenu **deficitu**, v konjunktuře naopak spořit a splácet. Známá Keynesova věta „v dlouhém období jsme všichni mrtví“ z roku 1923 míří právě proti radě čekat, až se trh uzdraví sám.
+Doporučení zní: **aktivní fiskální politika** (otázka [23](23-fiskalni-politika-statni-rozpocet-a-statni-dluh.md)). V recesi má stát zvýšit výdaje a snížit daně i za cenu **deficitu**, v konjunktuře naopak spořit a splácet. Známá Keynesova věta „v dlouhém období jsme všichni mrtví“ z roku 1923 míří právě proti radě čekat, až se trh uzdraví sám.
 
 > **Příklad: dvě rady pro prázdnou dílnu.** Truhlárna Dub přišla v recesi o polovinu zakázek. Podle klasiků sníží mzdy, stoly zlevní, zákazníci se vrátí a truhláři zůstanou. Podle Keynese to může selhat: truhláři nižší mzdu odmítnou, a kdo se bojí o práci, stůl nekoupí ani se slevou. Zakázku proto musí dodat někdo jiný, například obec, která právě teď vybaví školu novým nábytkem.
 
@@ -74,10 +74,10 @@ Doporučení zní: **aktivní fiskální politika**. V recesi má stát zvýšit
 
 ## Typy tržních ekonomik
 
-**Čistá tržní ekonomika** (laissez-faire), do které stát skoro nezasahuje, je jen teoretický model. Všechny současné vyspělé ekonomiky jsou **smíšené**: kombinují trh se státem. Liší se tím, jakou roli stát hraje:
+**Čistá tržní ekonomika** (*laissez-faire*), do které stát skoro nezasahuje, je jen teoretický model. Všechny současné vyspělé ekonomiky jsou **smíšené**: kombinují trh se státem. Liší se tím, jakou roli stát hraje:
 
-- **liberální (anglosaská) tržní ekonomika**, typicky **USA**: ceny určuje dohoda kupujícího a prodávajícího, role státu je malá, daně a vládní výdaje relativně nízké, silná volná soutěž a přísné antimonopolní právo, pružný trh práce a slabší sociální síť,
-- **sociálně tržní (kontinentální) ekonomika**, typicky **Německo** a většina Evropy včetně Česka: stát vymezuje pravidla, výrazně **přerozděluje důchody**, provozuje rozsáhlé sociální, důchodové a zdravotní pojištění, uplatňuje **progresivní daně** a stojí na **kolektivním vyjednávání se silnými odbory**; ideově vychází z ordoliberalismu a hospodářské politiky L. Erharda,
+- **liberální (anglosaská) tržní ekonomika**, typicky **USA**: ceny určuje dohoda kupujícího a prodávajícího, role státu je malá, daně a vládní výdaje relativně nízké, silná volná soutěž a přísné antimonopolní právo, pružný trh práce a slabší sociální síť;
+- **sociálně tržní (kontinentální) ekonomika**, typicky **Německo** a většina Evropy včetně Česka: stát vymezuje pravidla, výrazně **přerozděluje důchody**, provozuje rozsáhlé sociální, důchodové a zdravotní pojištění, uplatňuje **progresivní daně** a stojí na **kolektivním vyjednávání se silnými odbory**; ideově vychází z ordoliberalismu a hospodářské politiky L. Erharda;
 - **státem koordinovaná ekonomika**, typicky **Japonsko** a další východoasijské země: vláda **úzce spolupracuje s podniky**, vytváří rámec pro růst **průmyslovou politikou**, poskytuje technickou a finanční pomoc soukromému sektoru a podporuje export; firmy spolupracují ve skupinách (keiretsu).
 
 Někdy se jako zvláštní varianta uvádí **skandinávský model** (Švédsko, Dánsko) s vysokými daněmi, velmi štědrým sociálním státem a zároveň otevřenými, konkurenčními trhy.

@@ -16,9 +16,9 @@ Makroekonomická rovnováha je stav, kdy se nabízené množství produktu rovn�
 
 Předpoklady rovnováhy:
 
-- **trh statků a služeb**: nabídka produkce se rovná výdajům,
-- **trh práce**: nabídka práce se rovná poptávce po ní,
-- **trh peněz**: nabídka peněz se rovná poptávce po penězích (otázka [18](18-financni-trhy-a-trh-penez-historie-penez-rovnice-smeny.md)),
+- **trh statků a služeb**: nabídka produkce se rovná výdajům;
+- **trh práce**: nabídka práce se rovná poptávce po ní;
+- **trh peněz**: nabídka peněz se rovná poptávce po penězích (otázka [18](18-financni-trhy-a-trh-penez-historie-penez-rovnice-smeny.md));
 - **trh kapitálu**: úspory se rovnají investicím.
 
 Dva pohledy na to, jak se rovnováha nastolí:
@@ -30,9 +30,9 @@ Dva pohledy na to, jak se rovnováha nastolí:
 
 Keynesův **výdajový model** (model důchod–výdaje, model s linií 45°) zkoumá, jak složky poptávky určují rovnovážný důchod. Předpoklady:
 
-- **fixní cenová hladina** a **fixní úroková míra**,
-- **dostatečná nabídka práce** a volné kapacity,
-- změny jen na trhu statků, ostatní za jinak stejných okolností,
+- **fixní cenová hladina** a **fixní úroková míra**;
+- **dostatečná nabídka práce** a volné kapacity;
+- změny jen na trhu statků, ostatní za jinak stejných okolností;
 - **dvou- a třísektorová ekonomika je uzavřená**, čtyřsektorová otevřená.
 
 ## Ekonomika se dvěma sektory
@@ -60,8 +60,8 @@ Ve všech modelech platí stejná logika: **úniky** (úspory, daně, dovoz) se 
 
 Keynes ukázal, že o spotřebě rozhoduje hlavně **běžný disponibilní důchod**. Domácnost ho rozdělí na spotřebu a úspory: **Y<sub>d</sub> = C + S**. Podle Keynesova **psychologického zákona** lidé s růstem důchodu zvyšují spotřebu, ale méně, než důchod vzrostl. Bohatší domácnosti proto spoří větší podíl příjmu.
 
-- **Průměrný sklon ke spotřebě** APC = C / Y a k úsporám APS = S / Y, APC + APS = 1.
-- **Mezní sklon ke spotřebě** MPC (c) = ΔC / ΔY a k úsporám MPS (s) = ΔS / ΔY, c + s = 1.
+- **Průměrný sklon ke spotřebě** $\text{APC} = \frac{C}{Y}$ a k úsporám $\text{APS} = \frac{S}{Y}$, APC + APS = 1.
+- **Mezní sklon ke spotřebě** $\text{MPC} \left( c \right) = \frac{\Delta C}{\Delta Y}$ a k úsporám $\text{MPS} \left( s \right) = \frac{\Delta S}{\Delta Y}$, c + s = 1.
 - **Další determinanty spotřeby**: bohatství, očekávání, úroková míra, dostupnost úvěrů, daně, cenová hladina.
 - **Novější teorie**: Modiglianiho **teorie životního cyklu** (spotřeba se vyrovnává během života) a Friedmanova **teorie permanentního důchodu** (lidé se řídí dlouhodobě očekávaným důchodem).
 
@@ -69,8 +69,8 @@ Keynes ukázal, že o spotřebě rozhoduje hlavně **běžný disponibilní důc
 
 ## Spotřební a úsporová funkce
 
-- **Spotřební funkce**: C = C<sub>a</sub> + c × Y<sub>d</sub>. **Autonomní spotřeba** C<sub>a</sub> je nutné minimum nezávislé na důchodu (domácnost jí i bez příjmu, z úspor nebo z úvěru). **Indukovaná spotřeba** c × Y<sub>d</sub> roste s důchodem.
-- **Úsporová funkce**: S = −C<sub>a</sub> + s × Y<sub>d</sub>. Při nízkém důchodu jsou úspory záporné (domácnost se zadlužuje), od **bodu zvratu** (Y = C<sub>a</sub> / s, v modelu 500 mld.) začne spořit.
+- **Spotřební funkce**: $C = C_{a} + c \times Y_{d}$. **Autonomní spotřeba** C<sub>a</sub> je nutné minimum nezávislé na důchodu (domácnost jí i bez příjmu, z úspor nebo z úvěru). **Indukovaná spotřeba** c × Y<sub>d</sub> roste s důchodem.
+- **Úsporová funkce**: $S = - C_{a} + s \times Y_{d}$. Při nízkém důchodu jsou úspory záporné (domácnost se zadlužuje), od **bodu zvratu** ($Y = \frac{C_{a}}{s}$, v modelu 500 mld.) začne spořit.
 
 **Paradox spořivosti**: snaha všech víc spořit může celkové úspory nezvýšit, ale snížit výstup.
 
@@ -84,18 +84,18 @@ Keynes ukázal, že o spotřebě rozhoduje hlavně **běžný disponibilní důc
 
 | Multiplikátor | Vzorec | Hodnota při c = 0,8 |
 |---|---|---|
-| Jednoduchý (investic, vládních výdajů) | 1 / (1 − c) = 1 / s | 5 |
-| Transferových plateb | c / (1 − c) | 4 |
-| Autonomních daní | −c / (1 − c) | −4 |
+| Jednoduchý (investic, vládních výdajů) | $\frac{1}{1 - c} = \frac{1}{s}$ | 5 |
+| Transferových plateb | $\frac{c}{1 - c}$ | 4 |
+| Autonomních daní | $- \frac{c}{1 - c}$ | −4 |
 | Vyrovnaného rozpočtu (G i T vzrostou stejně) | 1 | 1 |
-| S důchodovou daní t = 0,25 | 1 / (1 − c(1 − t)) | 2,5 |
-| Otevřené ekonomiky, m = 0,15 | 1 / (1 − c(1 − t) + m) | 1,82 |
+| S důchodovou daní t = 0,25 | $\frac{1}{1 - c \left( 1 - t \right)}$ | 2,5 |
+| Otevřené ekonomiky, m = 0,15 | $\frac{1}{1 - c \left( 1 - t \right) + m}$ | 1,82 |
 
 Z tabulky plynou dvě věci. Transfery a snížení daní působí slaběji než přímé vládní výdaje, protože domácnosti první korunu zčásti uspoří. Každý další únik (daně, dovoz) multiplikátor zmenšuje. Malá otevřená ekonomika jako ČR, kde velká část výdajů jde na dovoz, má proto multiplikátor mnohem nižší než učebnicová pětka.
 
 > **Z praxe: MMF podcenil multiplikátor.** Po roce 2010 evropské země škrtaly výdaje a zvyšovaly daně, aby zkrotily dluhy. Ekonomové Mezinárodního měnového fondu Olivier Blanchard a Daniel Leigh v lednu 2013 zjistili, že země s většími škrty rostly pomaleji, než prognózy čekaly. Vysvětlili to tím, že multiplikátory byly na začátku krize mnohem vyšší, než prognózy předpokládaly. Velikost multiplikátoru tedy není stálá. V hluboké krizi, kdy jsou volné kapacity a nízké sazby, bývá vyšší.
 
-Multiplikátor funguje i opačně: pokles investic o 50 mld. sníží výstup o 250 mld. Spolu s **akcelerátorem** (růst výstupu vyvolá růst investic) vysvětluje hospodářský cyklus.
+Multiplikátor funguje i opačně: pokles investic o 50 mld. sníží výstup o 250 mld. Spolu s **akcelerátorem** (růst výstupu vyvolá růst investic) vysvětluje hospodářský cyklus (otázka [24](24-ekonomicky-rust-a-hospodarsky-cyklus.md)).
 
 **Častá chyba:** vykládat multiplikátor tak, že stát může libovolně zvyšovat HDP utrácením. Model předpokládá volné kapacity a fixní ceny, při plné zaměstnanosti se vyšší výdaje promítnou do inflace a deficitní financování může vytlačit soukromé investice. Druhá chyba je míchat průměrný a mezní sklon. Na jedničku se doplňují APC s APS a zvlášť MPC s MPS, ne třeba APC s MPS.
 

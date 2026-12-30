@@ -16,12 +16,12 @@ V ČR platí dvoustupňový systém od roku 1990. Upravují ho zákon č. 6/1993
 
 **Česká národní banka** je podle čl. 98 Ústavy nezávislá a jejím hlavním cílem je cenová stabilita. Plní tyto funkce:
 
-- **měnová politika**: stanovuje úrokové sazby a stará se o cenovou stabilitu,
-- **emise oběživa**: vydává bankovky a mince,
-- **banka bank**: vede účty obchodních bank a je **věřitelem poslední instance**,
-- **banka státu**: vede účty státního rozpočtu,
-- **dohled nad finančním trhem**: od roku 2006 jednotný dohled nad bankami, pojišťovnami, penzijními společnostmi a kapitálovým trhem,
-- **finanční stabilita**: makroobezřetnostní politika, například limity pro hypotéky,
+- **měnová politika**: stanovuje úrokové sazby a stará se o cenovou stabilitu;
+- **emise oběživa**: vydává bankovky a mince;
+- **banka bank**: vede účty obchodních bank a je **věřitelem poslední instance**;
+- **banka státu**: vede účty státního rozpočtu;
+- **dohled nad finančním trhem**: od roku 2006 jednotný dohled nad bankami, pojišťovnami, penzijními společnostmi a kapitálovým trhem;
+- **finanční stabilita**: makroobezřetnostní politika, například limity pro hypotéky;
 - **správa devizových rezerv** a platebního styku.
 
 **Obchodní banky** jsou akciové společnosti s licencí od ČNB. Přijímají vklady (**pasivní operace**, banka dluží klientovi), poskytují úvěry (**aktivní operace**, klient dluží bance) a za poplatek zajišťují platby, směnu měn nebo úschovu (**neutrální operace**). Žijí hlavně z rozdílu mezi úrokem z úvěrů a úrokem z vkladů. Vedle univerzálních bank působí **stavební spořitelny**, **spořitelní a úvěrní družstva** a **pobočky zahraničních bank**. Vklady jsou pojištěny do **100 000 EUR** na klienta a banku.
@@ -32,9 +32,9 @@ V ČR platí dvoustupňový systém od roku 1990. Upravují ho zákon č. 6/1993
 
 Agregáty jsou měřítka množství peněz v ekonomice, seřazená podle **likvidity**. ČNB používá definice Evropské centrální banky:
 
-- **M0 (měnová báze)**: oběživo a rezervy bank u centrální banky; tyto peníze přímo vytváří centrální banka,
-- **M1**: oběživo a jednodenní (netermínované) vklady,
-- **M2**: M1 a vklady se splatností do 2 let a s výpovědní lhůtou do 3 měsíců,
+- **M0 (měnová báze)**: oběživo a rezervy bank u centrální banky; tyto peníze přímo vytváří centrální banka;
+- **M1**: oběživo a jednodenní (netermínované) vklady;
+- **M2**: M1 a vklady se splatností do 2 let a s výpovědní lhůtou do 3 měsíců;
 - **M3**: M2 a repo operace, podíly fondů peněžního trhu a dluhové cenné papíry se splatností do 2 let.
 
 > **Poznámka: M4 a M5.** Starší učebnice pokračují agregáty M4 a M5 a řadí do nich vklady v nebankovních institucích a ostatní cenné papíry včetně dlouhodobých dluhopisů. Dnešní definice končí u M3 a dlouhodobé dluhopisy do ní nepatří.
@@ -53,7 +53,7 @@ Banky musejí držet **povinné minimální rezervy**. Zbytek vkladu mohou půj�
 → Z 200 000 Kč vznikne v bankovním systému až 2 mil. Kč vkladů, tedy desetinásobek. Nových peněz je z toho 1,8 mil. Kč. Funguje to i opačně: výběry vkladů peníze ničí.
 
 - **Jednoduchý multiplikátor**: m = 1/r. Při sazbě ČNB 4 % by teoreticky vyšlo 25.
-- **Multiplikátor s hotovostí**: m = (1 + c)/(c + r), kde c je poměr hotovosti k vkladům.
+- **Multiplikátor s hotovostí**: $m = \frac{1 + c}{c + r}$, kde c je poměr hotovosti k vkladům.
 - **Nabídka peněz**: M = m × MB (měnová báze).
 - **Co multiplikátor snižuje**: lidé drží víc hotovosti, banky drží rezervy navíc, firmy nechtějí úvěry, banky musí plnit kapitálové požadavky.
 
@@ -75,10 +75,10 @@ Skutečnost je složitější. Banky nejdřív posoudí bonitu a poskytnou úvě
 
 **Nepřímé nástroje** působí na celý bankovní systém a neomezují rozhodování bank přímo:
 
-- **operace na volném trhu**: v ČR hlavně **repo operace**, kterými ČNB stahuje přebytečnou likviditu. Jejich sazba, **dvoutýdenní (2T) repo sazba**, je hlavní úrokovou sazbou (od 6. 11. 2026 4,00 %, po zvýšení z 3,75 %; 17. 12. 2026 ponechána beze změny),
-- **diskontní nástroje**: **diskontní sazba** (3,00 %) je úrok z peněz, které si banky přes noc uloží u ČNB, **lombardní sazba** (5,00 %) úrok z peněz, které si přes noc půjčí. Obě sazby tvoří koridor kolem 2T repo,
-- **povinné minimální rezervy**: od 2. 1. 2025 **4 %** z vkladů (dřív 2 %), od 5. 10. 2023 neúročené; dnes slouží spíš jako likviditní polštář než jako hlavní nástroj měnové politiky,
-- **devizové intervence**: nákup nebo prodej deviz, například kurzový závazek 2013–2017,
+- **operace na volném trhu**: v ČR hlavně **repo operace**, kterými ČNB stahuje přebytečnou likviditu. Jejich sazba, **dvoutýdenní (2T) repo sazba**, je hlavní úrokovou sazbou (od 6. 11. 2026 4,00 %, po zvýšení z 3,75 %; 17. 12. 2026 ponechána beze změny);
+- **diskontní nástroje**: **diskontní sazba** (3,00 %) je úrok z peněz, které si banky přes noc uloží u ČNB, **lombardní sazba** (5,00 %) úrok z peněz, které si přes noc půjčí. Obě sazby tvoří koridor kolem 2T repo;
+- **povinné minimální rezervy**: od 2. 1. 2025 **4 %** z vkladů (dřív 2 %), od 5. 10. 2023 neúročené; dnes slouží spíš jako likviditní polštář než jako hlavní nástroj měnové politiky;
+- **devizové intervence**: nákup nebo prodej deviz, například kurzový závazek 2013–2017;
 - **kvantitativní uvolňování**: nákup dluhopisů ve velkém, když jsou sazby u nuly (ECB, Fed).
 
 **Přímé nástroje** zasahují do činnosti bank přímo a používají se jen přechodně: **pravidla likvidity**, **limity úvěrů**, **limity úrokových sazeb**, **povinné vklady** a **doporučení, výzvy a dohody**.
@@ -103,7 +103,7 @@ Sazba se do ekonomiky přenáší postupně: sazba → úvěry → poptávka →
 
 Zprostředkující cíle jsou ve sporu. Vzroste-li poptávka po penězích, centrální banka má dvě možnosti:
 
-- **drží nabídku peněz**: úroková míra vzroste, ceny zůstanou stabilní, ale zpomalí se investice,
+- **drží nabídku peněz**: úroková míra vzroste, ceny zůstanou stabilní, ale zpomalí se investice;
 - **drží úrokovou míru**: musí zvýšit nabídku peněz, a to ohrožuje cenovou stabilitu.
 
 Na konečné cíle se dilema přenáší jako volba mezi **inflací a nezaměstnaností** (Phillipsova křivka z otázky [16](16-inflace-a-nezamestnanost-jejich-mereni-typy-a-phillipsova.md)). Centrální banka si proto musí zvolit jeden hlavní cíl a nástroje podřídit jemu. ČNB a ECB zvolily cenovou stabilitu.

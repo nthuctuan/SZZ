@@ -22,7 +22,7 @@ Inflace nedopadá na všechny stejně. Poškozuje **věřitele a střadatele** (
 
 Statistici sledují ceny **spotřebního koše**, tedy zboží a služeb, které domácnosti kupují. Každá položka má **váhu** podle podílu na výdajích domácností: zdražení bydlení nebo potravin se projeví víc než zdražení sirek. Z toho vzniká **index spotřebitelských cen (CPI)**. **Míra inflace** je jeho procentní změna:
 
-> π = (CPI<sub>t</sub> − CPI<sub>t−1</sub>) / CPI<sub>t−1</sub> × 100
+$$\pi = \frac{{\text{CPI}}_{t} - {\text{CPI}}_{t - 1}}{{\text{CPI}}_{t - 1}} \times 100$$
 
 Stojí-li koš v základním roce 100 a o rok později 102,5, je inflace 2,5 %. ČSÚ zveřejňuje inflaci **meziroční** (proti stejnému měsíci loni, v listopadu 2026 **2,4 %**), **meziměsíční** a **průměrnou roční** (v roce 2025 **2,5 %**). Pro srovnání v EU slouží **harmonizovaný index (HICP)**. Dále se používá **index cen výrobců (PPI)**, který často předbíhá spotřebitelské ceny, a **deflátor HDP** z otázky [15](15-mereni-makroekonomickych-velicin-narodni-ucetnictvi-hdp-a.md), který zahrnuje celou produkci. **ČNB** cílí inflaci **2 %** s tolerančním pásmem ±1 procentní bod.
 
@@ -30,25 +30,25 @@ Stojí-li koš v základním roce 100 a o rok později 102,5, je inflace 2,5 %. 
 
 Podle **intenzity**:
 
-- **mírná (plíživá)**: do 10 % ročně; při nízkých hodnotách kolem 2 % se považuje za zdravou, protože mírně podporuje utrácení a usnadňuje úpravy reálných mezd,
-- **pádivá (cválající)**: dvojciferná až trojciferná, například 20, 100 nebo 200 %; peníze rychle ztrácejí hodnotu a lidé utíkají k reálným aktivům,
+- **mírná (plíživá)**: do 10 % ročně; při nízkých hodnotách kolem 2 % se považuje za zdravou, protože mírně podporuje utrácení a usnadňuje úpravy reálných mezd;
+- **pádivá (cválající)**: dvojciferná až trojciferná, například 20, 100 nebo 200 %; peníze rychle ztrácejí hodnotu a lidé utíkají k reálným aktivům;
 - **hyperinflace**: podle přesnějšího vymezení růst cen o víc než 50 % měsíčně; ceny rostou ze dne na den, peníze přestávají plnit funkce prostředku směny, zúčtovací jednotky i uchovatele hodnoty a ekonomika se vrací k naturální směně, jako v Německu 1923 nebo v Zimbabwe 2008.
 
 > **Z praxe: kilo chleba za 233 miliard.** V Berlíně stál 3. ledna 1923 kilogram žitného chleba 163 marek. Devatenáctého listopadu téhož roku to bylo 233 miliard marek. Kdo měl celoživotní úspory v bance, nekoupil si za ně ani krajíc. Kdo dlužil, splatil dluh drobnými.
 
 Podle **projevu** je inflace:
 
-- **otevřená (zjevná)**: ceny viditelně rostou a růst zachytí cenové indexy,
-- **skrytá**: zdražení se do indexů nepromítne, například když výrobce za stejnou cenu prodává menší balení nebo když spotřební koš neodpovídá tomu, co lidé kupují,
+- **otevřená (zjevná)**: ceny viditelně rostou a růst zachytí cenové indexy;
+- **skrytá**: zdražení se do indexů nepromítne, například když výrobce za stejnou cenu prodává menší balení nebo když spotřební koš neodpovídá tomu, co lidé kupují;
 - **potlačená (blokovaná)**: stát růst cen zakáže; příčiny trvají a místo cen rostou fronty, vynucené úspory a černý trh, jako v socialistickém Československu.
 
 Podle **předvídatelnosti** je **očekávaná** (lidé ji zabudují do mezd a smluv, napáchá méně škody) a **neočekávaná** (překvapí a přerozdělí bohatství). Zvláštním případem je **setrvačná (anticipovaná) inflace**: míra, kterou lidé už očekávají a která je vestavěná do smluv, dokud ji nezmění šok.
 
 ## Důvody vzniku inflace
 
-- **Poptávková inflace** (tažená poptávkou): agregátní poptávka roste rychleji než výroba, typicky blízko potenciálního produktu; v letech 2021–2022 ji v Česku živily úspory z pandemie, fiskální výdaje a napjatý trh práce,
-- **nákladová inflace** (tlačená náklady): rostou ceny vstupů, i když poptávka nepřebývá; v roce 2022 to byly hlavně energie po ruské invazi na Ukrajinu, jindy to bývají mzdy rostoucí rychleji než produktivita nebo dovoz zdražený **devalvací** měny,
-- **měnová inflace**: peněžní zásoba roste rychleji než reálný produkt; podle kvantitativní rovnice směny **M × V = P × Y** se při stálé rychlosti oběhu a produktu promítne do cen,
+- **Poptávková inflace** (tažená poptávkou): agregátní poptávka roste rychleji než výroba, typicky blízko potenciálního produktu; v letech 2021–2022 ji v Česku živily úspory z pandemie, fiskální výdaje a napjatý trh práce;
+- **nákladová inflace** (tlačená náklady): rostou ceny vstupů, i když poptávka nepřebývá; v roce 2022 to byly hlavně energie po ruské invazi na Ukrajinu, jindy to bývají mzdy rostoucí rychleji než produktivita nebo dovoz zdražený **devalvací** měny;
+- **měnová inflace**: peněžní zásoba roste rychleji než reálný produkt; podle kvantitativní rovnice směny **M × V = P × Y** (otázka [18](18-financni-trhy-a-trh-penez-historie-penez-rovnice-smeny.md)) se při stálé rychlosti oběhu a produktu promítne do cen;
 - **inflační očekávání**: když lidé čekají zdražení, žádají vyšší mzdy, firmy zvyšují ceny a vzniká **mzdově-cenová spirála**; proto centrální banka tolik dbá na svou důvěryhodnost.
 
 > **Příklad: Tomáš zdražuje, i když nechce.** V roce 2022 podražila truhlárně elektřina pro stroje i sušárnu dřeva a s ní i dřevo a kování. Zakázek nepřibylo. Tomáš přesto zvedl ceny kuchyní, jinak by na každé prodělal. To je nákladová inflace. Kdyby zdražil proto, že má před dílnou frontu zákazníků, byla by to inflace poptávková. V praxi se obě obvykle míchají.
@@ -57,7 +57,7 @@ Podle **předvídatelnosti** je **očekávaná** (lidé ji zabudují do mezd a s
 
 **Pracovní síla** (ekonomicky aktivní obyvatelstvo, L) jsou lidé od 15 let, kteří jsou **zaměstnaní (E)** nebo **nezaměstnaní (U)**. **Ekonomicky neaktivní** jsou studenti, důchodci, lidé na rodičovské dovolené, dlouhodobě nemocní i ti, kdo práci nehledají. Nezaměstnaný podle mezinárodní definice ILO ve sledovaném období **nepracoval**, **aktivně hledal práci** a byl schopen do **14 dnů** nastoupit.
 
-> u = U / (E + U) × 100
+$$u = \frac{U}{E + U} \times 100$$
 
 > **Výpočet: město o deseti tisících lidech.** V modelovém městě pracuje 4 850 lidí, 150 práci hledá a zbylých 5 000 jsou děti, studenti, důchodci a rodiče s malými dětmi. Pracovní síla je 4 850 + 150 = 5 000 a míra nezaměstnanosti 150 / 5 000 = **3 %**, ne 1,5 %. Když 50 lidí hledání vzdá, stanou se neaktivními a míra klesne na 100 / 4 950 = 2 %. Práci přitom nikdo nenašel.
 
@@ -65,9 +65,9 @@ V Česku existují dva ukazatele. **Obecnou míru nezaměstnanosti** podle ILO z
 
 Formy nezaměstnanosti:
 
-- **frikční**: krátkodobá, při změně práce, stěhování nebo vstupu absolventů na trh; je nevyhnutelná a do jisté míry užitečná,
-- **strukturální**: nesoulad mezi kvalifikací nebo místem bydliště uchazečů a požadavky volných míst (horník v Karviné a programátorská místa v Praze); bývá dlouhodobá,
-- **cyklická**: nedostatek pracovních míst v recesi kvůli nízké agregátní poptávce; je to rozdíl mezi skutečnou a přirozenou mírou a podle **Okunova zákona** zvýšení nezaměstnanosti o 1 bod nad přirozenou míru sníží produkt asi o 2 % pod potenciál,
+- **frikční**: krátkodobá, při změně práce, stěhování nebo vstupu absolventů na trh; je nevyhnutelná a do jisté míry užitečná;
+- **strukturální**: nesoulad mezi kvalifikací nebo místem bydliště uchazečů a požadavky volných míst (horník v Karviné a programátorská místa v Praze); bývá dlouhodobá;
+- **cyklická**: nedostatek pracovních míst v recesi kvůli nízké agregátní poptávce; je to rozdíl mezi skutečnou a přirozenou mírou a podle **Okunova zákona** zvýšení nezaměstnanosti o 1 bod nad přirozenou míru sníží produkt asi o 2 % pod potenciál;
 - **sezónní**: podle ročních období (stavebnictví, turismus); řadí se k frikční.
 
 **Přirozená míra nezaměstnanosti** tvořená frikční a strukturální složkou odpovídá **plné zaměstnanosti** a potenciálnímu produktu a neakceleruje inflaci (**NAIRU**). Plná zaměstnanost tedy neznamená nulovou nezaměstnanost.

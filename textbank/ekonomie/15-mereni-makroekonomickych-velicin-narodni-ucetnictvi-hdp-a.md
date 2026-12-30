@@ -38,9 +38,9 @@ Každá koruna utracená za finální produkt je zároveň něčí příjem a vz
 
 **Výdajová metoda** sčítá výdaje čtyř sektorů na finální produkci:
 
-- **C**, spotřeba domácností (bez nákupu nových bytů, ty jsou investicí),
-- **I**, hrubé soukromé domácí investice: stroje, budovy, změna zásob; hrubé investice zahrnují i obnovu opotřebeného kapitálu (amortizaci),
-- **G**, vládní nákupy statků a služeb (transfery jako důchody sem nepatří, nejsou platbou za produkci),
+- **C**, spotřeba domácností (bez nákupu nových bytů, ty jsou investicí);
+- **I**, hrubé soukromé domácí investice: stroje, budovy, změna zásob; hrubé investice zahrnují i obnovu opotřebeného kapitálu (amortizaci);
+- **G**, vládní nákupy statků a služeb (transfery jako důchody sem nepatří, nejsou platbou za produkci);
 - **NX = X − M**, čistý export.
 
 **Důchodová metoda** sčítá hrubé **mzdy** (w), čisté **úroky** (i), **renty** (n), **příjmy ze samozaměstnání** (s) a hrubé **zisky** (z). Jejich součet je **národní důchod** NI. Aby vyšel HDP, přičteme **amortizaci** (a) a **nepřímé daně** (T<sub>N</sub>, DPH a spotřební daně), které nejsou ničím důchodem. Od národního důchodu se dál odvozuje **osobní důchod** (po odečtení sociálního pojištění, nerozdělených zisků a daně z příjmů firem) a **osobní disponibilní důchod** (po odečtení daně z příjmů fyzických osob), který domácnosti rozdělí na spotřebu a úspory.
@@ -49,7 +49,7 @@ Každá koruna utracená za finální produkt je zároveň něčí příjem a vz
 
 **Hrubý domácí produkt** stojí na **teritoriálním principu**: počítá vše vyrobené na území státu. Auta z mladoboleslavské Škody patří do českého HDP, přestože firmu vlastní německý Volkswagen. **Hrubý národní produkt** (v dnešní statistice hrubý národní důchod) stojí na **principu vlastnickém**: počítá produkci výrobních faktorů vlastněných domácími subjekty, i v zahraničí. Platí:
 
-> HNP = HDP + důchody plynoucí ze zahraničí − důchody plynoucí do zahraničí
+$$\text{HNP} = \text{HDP} + \text{důchody plynoucí ze zahraničí} - \text{důchody plynoucí do zahraničí}$$
 
 Česko má HNP **nižší** než HDP, protože zahraniční vlastníci českých firem si odvádějí dividendy a zisky domů. V roce 2025 podle prvních údajů ČSÚ odteklo do zahraničí o 363 mld. Kč prvotních důchodů víc, než přiteklo. Pro malou otevřenou ekonomiku s mnoha zahraničními investory je proto užitečné sledovat oba ukazatele. Slovo **hrubý** znamená, že produkt obsahuje i amortizaci. Po jejím odečtení dostaneme **čistý domácí produkt**.
 
@@ -65,7 +65,7 @@ HDP přitom neměří blahobyt. Nezahrnuje práci v domácnosti, sousedskou výp
 
 Poměr obou je **deflátor HDP**, nejširší cenový index ekonomiky:
 
-> deflátor HDP = (nominální HDP / reálný HDP) × 100
+$$\text{deflátor HDP} = \frac{\text{nominální HDP}}{\text{reálný HDP}} \times 100$$
 
 Pro malé změny platí přibližně: **růst reálného HDP ≈ růst nominálního HDP − růst deflátoru**. Vzroste-li nominální HDP o 6 % a ceny o 3,5 %, reálně ekonomika rostla zhruba o 2,5 %. Česká ekonomika v roce 2025 reálně vzrostla o **2,6 %**. Když se v novinách píše o „růstu ekonomiky“, myslí se obvykle reálný HDP. Od skutečného produktu odlišujeme **potenciální produkt**, kterého by ekonomika dosáhla při plném využití zdrojů. Rozdíl mezi nimi je produkční mezera z otázky [13](13-funkce-statu-ekonomicke-subjekty-model-makroekonomiky-uniky.md).
 

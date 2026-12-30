@@ -37,7 +37,7 @@ Mezinárodní měnový systém (MMS) je soustava pravidel a institucí, které v
 
 **Parita kupní síly (PPP)** je poměr cen stejného koše zboží ve dvou zemích, tedy kurz, při kterém by za jednu měnu šlo koupit stejné množství zboží doma i v zahraničí. Vychází ze **zákona jediné ceny**: arbitráž (koupit levně, prodat draze) srovná ceny stejného zboží.
 
-- **Absolutní verze**: kurz = domácí cenová hladina / zahraniční cenová hladina. Když je tržní kurz slabší než parita, je měna podle PPP **podhodnocená**, v opačném případě nadhodnocená.
+- **Absolutní verze**: $\text{kurz} = \frac{\text{domácí cenová hladina}}{\text{zahraniční cenová hladina}}$. Když je tržní kurz slabší než parita, je měna podle PPP **podhodnocená**, v opačném případě nadhodnocená.
 - **Relativní verze**: změna kurzu se rovná rozdílu inflací. Je-li inflace v ČR 3 % a v eurozóně 2 %, má koruna oslabit asi o 1 % ročně.
 
 > **Výpočet: dva kurzy téhož koše.** Koš stojí v eurozóně 100 EUR a v ČR 1 850 Kč (modelové ceny). Parita je 1 850 / 100 = 18,5 Kč/EUR, na trhu ale euro stojí 24,4 Kč. Koruna je tedy podhodnocená a české ceny jsou na 18,5 / 24,4 = 76 % úrovně eurozóny. Němec tu nakoupí levně, Čech na dovolené v Německu draze.
@@ -52,16 +52,16 @@ Euro zavedlo 11 zemí v roce 1999 (hotovost od roku 2002). Od roku 2026 ho použ
 
 **Pozitiva**:
 
-- **pro podniky**: konec kurzového rizika a nákladů na zajištění, jednodušší plánování a fakturace, nižší úrokové sazby a levnější úvěry,
-- **pro spotřebitele**: žádné směnné poplatky, snadné cestování, transparentní srovnání cen a silnější konkurence,
+- **pro podniky**: konec kurzového rizika a nákladů na zajištění, jednodušší plánování a fakturace, nižší úrokové sazby a levnější úvěry;
+- **pro spotřebitele**: žádné směnné poplatky, snadné cestování, transparentní srovnání cen a silnější konkurence;
 - **pro ekonomiku**: více obchodu a zahraničních investic, důvěryhodnost a ochrana před měnovými spekulacemi.
 
 **Negativa**:
 
-- **ztráta samostatné měnové politiky**: úrokovou sazbu určuje ECB pro celou eurozónu,
-- **ztráta kurzu jako stabilizátoru**: při šoku nelze měnu oslabit, přizpůsobit se musí mzdy, ceny nebo zaměstnanost,
-- **asymetrie hospodářských cyklů**: jedna sazba nesedí všem (Řecko a Německo v letech 2010–2012),
-- **riziko vyšší inflace** při rychlé cenové konvergenci a jednorázové zaokrouhlování cen,
+- **ztráta samostatné měnové politiky**: úrokovou sazbu určuje ECB pro celou eurozónu;
+- **ztráta kurzu jako stabilizátoru**: při šoku nelze měnu oslabit, přizpůsobit se musí mzdy, ceny nebo zaměstnanost;
+- **asymetrie hospodářských cyklů**: jedna sazba nesedí všem (Řecko a Německo v letech 2010–2012);
+- **riziko vyšší inflace** při rychlé cenové konvergenci a jednorázové zaokrouhlování cen;
 - **solidarita**: příspěvky do záchranných mechanismů (Evropský stabilizační mechanismus).
 
 > **Z praxe: Slovensko v prvním roce s eurem.** Slovensko přijalo euro 1. ledna 2009 v kurzu 30,1260 koruny za euro, uprostřed finanční krize. Česká koruna i polský zlotý tehdy oslabily, slovenské ceny v eurech ale zůstaly. Jen za červen 2009 přešlo polské hranice několik set tisíc Slováků, hlavně za nákupy, a obchodníci na slovenské straně o ty peníze přišli. Ekonomové banky UniCredit později odhadli, že vlastní koruna by na začátku roku 2009 oslabila o 18 až 45 %. Euro tedy Slovensko ochránilo před kurzovým otřesem a zároveň mu vzalo levnější měnu, která by pomohla vývozcům.
@@ -90,10 +90,10 @@ Podmínky vstupu (**maastrichtská kritéria**):
 
 Druhy:
 
-- **majetkové**: **akcie** (podíl na a.s., právo na dividendu, hlasování a likvidační zůstatek; kmenové a prioritní) a **podílové listy** fondů,
-- **dluhové**: **dluhopisy** (věřitelský vztah, kupon a splacení jmenovité hodnoty; státní, korporátní, hypoteční zástavní listy), **směnky**, **pokladniční poukázky**, **šeky**,
-- **odvozené (deriváty)**: opce, futures, forwardy, swapy; hodnota se odvozuje od podkladového aktiva,
-- **podle převoditelnosti**: na doručitele, na jméno, na řad,
+- **majetkové**: **akcie** (podíl na a.s., právo na dividendu, hlasování a likvidační zůstatek; kmenové a prioritní) a **podílové listy** fondů;
+- **dluhové**: **dluhopisy** (věřitelský vztah, kupon a splacení jmenovité hodnoty; státní, korporátní, hypoteční zástavní listy), **směnky**, **pokladniční poukázky**, **šeky**;
+- **odvozené (deriváty)**: opce, futures, forwardy, swapy; hodnota se odvozuje od podkladového aktiva;
+- **podle převoditelnosti**: na doručitele, na jméno, na řad;
 - **podle podoby**: listinné a zaknihované.
 
 Akcie nese vyšší riziko i očekávaný výnos než dluhopis, protože akcionář je vyplacen až po věřitelích.
@@ -104,9 +104,9 @@ Akcie nese vyšší riziko i očekávaný výnos než dluhopis, protože akcion�
 
 **Burza** je organizovaný a regulovaný trh, na kterém se podle pevných pravidel setkává nabídka a poptávka po cenných papírech. Obchodují přes ni **obchodníci s cennými papíry** (členové burzy) a nakupovat se smí jen papíry přijaté k obchodování. Burza plní tyto funkce:
 
-- **získávání kapitálu**: firma vydá akcie nebo dluhopisy (primární trh, IPO),
-- **likvidita**: investor může papír kdykoli prodat (sekundární trh),
-- **tvorba ceny**: kurz odráží očekávání trhu o hodnotě firmy,
+- **získávání kapitálu**: firma vydá akcie nebo dluhopisy (primární trh, IPO);
+- **likvidita**: investor může papír kdykoli prodat (sekundární trh);
+- **tvorba ceny**: kurz odráží očekávání trhu o hodnotě firmy;
 - **barometr ekonomiky**: indexy předbíhají hospodářský cyklus.
 
 **Burza cenných papírů Praha** byla založena v roce 1992 a první obchod proběhl v dubnu 1993. Člení se na trhy Prime, Standard, Free a **START** pro menší firmy. Hlavním indexem je **PX**. Obchody vypořádává **Centrální depozitář cenných papírů** (dnes dva pracovní dny po obchodu, od 11. 10. 2027 podle nařízení EU 2025/2075 už následující pracovní den, T+1) a dohled vykonává ČNB. Vedle burzy existuje **RM-SYSTÉM** a mimoburzovní trh (OTC). Ve světě jsou největší New York Stock Exchange a Nasdaq. Růstový trh se nazývá **býčí**, klesající **medvědí**.

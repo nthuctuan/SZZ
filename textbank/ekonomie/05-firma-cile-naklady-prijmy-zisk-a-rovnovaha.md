@@ -14,15 +14,15 @@
 
 **Firma** je subjekt, který se specializuje na výrobu. Nakupuje výrobní faktory (práci, kapitál, půdu), organizuje jejich přeměnu na výstup a ten prodává. Mikroekonomie předpokládá, že jejím cílem je **maximalizace zisku**:
 
-> π = TR − TC
+$$\pi = \text{TR} - \text{TC}$$
 
 V praxi to má háček. Aby firma zisk maximalizovala přesně, potřebovala by velké množství informací, které nemá. Proto sleduje i jiné cíle:
 
-- dlouhodobé přežití a stabilitu,
-- určitý podíl na trhu nebo maximalizaci tržeb (W. Baumol),
-- růst a expanzi,
-- **uspokojivý zisk** místo maximálního (H. Simon), aby byli spokojeni všichni ve firmě,
-- výši dividend nebo hodnotu firmy pro vlastníky,
+- dlouhodobé přežití a stabilitu;
+- určitý podíl na trhu nebo maximalizaci tržeb (W. Baumol);
+- růst a expanzi;
+- **uspokojivý zisk** místo maximálního (H. Simon), aby byli spokojeni všichni ve firmě;
+- výši dividend nebo hodnotu firmy pro vlastníky;
 - společenskou odpovědnost, například menší dopad na životní prostředí.
 
 Cíle se mohou podporovat, nebo si překážet. Nižší náklady zvýší zisk. Větší reklama zvýší podíl na trhu, ale zisk letos sníží.
@@ -33,12 +33,12 @@ Když firmu neřídí vlastník, ale manažer, mohou se cíle rozcházet. Tento 
 
 Nabídku firmy ovlivňují tyto faktory:
 
-- **vlastní cena** statku,
-- **ceny výrobních substitutů**, tedy jiných statků, které lze vyrobit ze stejných zdrojů,
-- **ceny výrobních faktorů**: mzdy, úroky, nájem, energie,
-- **technologie** a produktivita,
-- **počet výrobců** a konkurenční prostředí,
-- **očekávání** výrobců, daně a dotace,
+- **vlastní cena** statku;
+- **ceny výrobních substitutů**, tedy jiných statků, které lze vyrobit ze stejných zdrojů;
+- **ceny výrobních faktorů**: mzdy, úroky, nájem, energie;
+- **technologie** a produktivita;
+- **počet výrobců** a konkurenční prostředí;
+- **očekávání** výrobců, daně a dotace;
 - **délka období**.
 
 Vliv délky období na nabídku firmy spočívá v tom, co firma vůbec může změnit:
@@ -56,9 +56,9 @@ Vliv délky období na nabídku firmy spočívá v tom, co firma vůbec může z
 
 **Celkové náklady (TC)** jsou všechny náklady na daný objem výroby:
 
-> TC = FC + VC
+$$\text{TC} = \text{FC} + \text{VC}$$
 
-- **fixní náklady (FC)** se s objemem nemění a firma je platí, i když nevyrábí: nájem, odpisy, pojištění, úroky; v Truhlárně hlavně nájem haly, stálé mzdy a odpisy strojů (splátka úvěru nákladem není),
+- **fixní náklady (FC)** se s objemem nemění a firma je platí, i když nevyrábí: nájem, odpisy, pojištění, úroky; v Truhlárně hlavně nájem haly, stálé mzdy a odpisy strojů (splátka úvěru nákladem není);
 - **variabilní náklady (VC)** rostou s výrobou: materiál, energie pro stroje, úkolové mzdy, doprava; v Truhlárně dřevo, kování a lak.
 
 > **Poznámka: mzdy patří na obě strany.** Měsíční plat účetní nebo mistra firma platí, i když se nic nevyrábí, a je to fixní náklad. Úkolová mzda truhláře za každý hotový stůl je variabilní. Rozhoduje, zda se částka mění s objemem výroby, ne jak se náklad jmenuje.
@@ -69,16 +69,16 @@ Vliv délky období na nabídku firmy spočívá v tom, co firma vůbec může z
 
 **V dlouhém období** jsou všechny náklady variabilní a firma volí optimální velikost provozu. Křivka **dlouhodobých průměrných nákladů (LAC)** je obálkou krátkodobých křivek a její tvar určují **výnosy z rozsahu**:
 
-- **úspory z rozsahu**: LAC klesá díky specializaci, hromadným nákupům a rozložení fixních nákladů,
-- **konstantní výnosy**: LAC je zhruba vodorovná,
+- **úspory z rozsahu**: LAC klesá díky specializaci, hromadným nákupům a rozložení fixních nákladů;
+- **konstantní výnosy**: LAC je zhruba vodorovná;
 - **nehospodárnost z rozsahu**: LAC roste kvůli byrokracii a složité koordinaci.
 
 ## Průměrné a mezní náklady
 
-- **průměrné celkové náklady**: AC = TC / Q,
-- **průměrné variabilní náklady**: AVC = VC / Q,
-- **průměrné fixní náklady**: AFC = FC / Q; s výrobou stále klesají, protože se fixní náklady rozloží na víc kusů,
-- **mezní náklady**: MC = ΔTC / ΔQ, tedy o kolik vzrostou náklady při výrobě další jednotky.
+- **průměrné celkové náklady**: $\text{AC} = \frac{\text{TC}}{Q}$;
+- **průměrné variabilní náklady**: $\text{AVC} = \frac{\text{VC}}{Q}$;
+- **průměrné fixní náklady**: $\text{AFC} = \frac{\text{FC}}{Q}$; s výrobou stále klesají, protože se fixní náklady rozloží na víc kusů;
+- **mezní náklady**: $\text{MC} = \frac{\Delta \text{TC}}{\Delta Q}$, tedy o kolik vzrostou náklady při výrobě další jednotky.
 
 Platí AC = AVC + AFC. Křivky AC a AVC mají tvar písmene U a **MC je protíná v jejich minimu**. Logika je stejná jako u průměru známek. Dokud je další známka lepší než průměr, průměr se zlepšuje, jakmile je horší, zhoršuje se. Minimum AC je **bod zvratu**, kde cena pokryje všechny náklady. Minimum AVC je **bod uzavření firmy**.
 
@@ -88,23 +88,23 @@ Platí AC = AVC + AFC. Křivky AC a AVC mají tvar písmene U a **MC je protín�
 
 ## Příjmy firmy: celkový, průměrný a mezní
 
-- **celkový příjem**: TR = P · Q,
-- **průměrný příjem**: AR = TR / Q = P, takže se vždy rovná ceně,
-- **mezní příjem**: MR = ΔTR / ΔQ, tedy o kolik vzroste příjem prodejem další jednotky.
+- **celkový příjem**: TR = P · Q;
+- **průměrný příjem**: $\text{AR} = \frac{\text{TR}}{Q} = P$, takže se vždy rovná ceně;
+- **mezní příjem**: $\text{MR} = \frac{\Delta \text{TR}}{\Delta Q}$, tedy o kolik vzroste příjem prodejem další jednotky.
 
 V **dokonalé konkurenci** firma cenu neovlivní, takže P = AR = MR. V **nedokonalé konkurenci** musí pro vyšší prodej snížit cenu všem zákazníkům, a proto je MR nižší než cena (otázka [7](07-rovnovaha-firmy-v-nedokonale-konkurenci.md)).
 
 ## Zisk, ekonomické náklady a náklady obětované příležitosti
 
-- **explicitní (účetní) náklady**: skutečně vynaložené a zaúčtované peníze, například materiál, mzdy, nájem a odpisy,
-- **implicitní náklady**, tedy **náklady obětované příležitosti**: hodnota nejlepší alternativy, které se podnikatel vzdal; v účetnictví nejsou,
+- **explicitní (účetní) náklady**: skutečně vynaložené a zaúčtované peníze, například materiál, mzdy, nájem a odpisy;
+- **implicitní náklady**, tedy **náklady obětované příležitosti**: hodnota nejlepší alternativy, které se podnikatel vzdal; v účetnictví nejsou;
 - **ekonomické náklady**: součet explicitních a implicitních nákladů.
 
 | Pojem | Výpočet |
 |---|---|
 | účetní zisk | TR − explicitní náklady |
 | ekonomický zisk | účetní zisk − implicitní náklady |
-| normální zisk | ekonomický zisk je nulový; firma pokryje i náklady obětované příležitosti |
+| normální zisk | ekonomický zisk je nulový; firma pokryje i náklady obětované příležitosti (otázka [1](01-ekonomie-jako-veda-vzacnost-vyrobni-faktory-a-hranice.md)) |
 
 Tím se vyřeší první paradox.
 
@@ -114,7 +114,7 @@ Tím se vyřeší první paradox.
 
 Firma je v rovnováze, když vyrábí objem s maximálním ziskem a nemá důvod ho měnit. Platí **pravidlo maximalizace zisku**:
 
-> MR = MC
+$$\text{MR} = \text{MC}$$
 
 Dokud další kus přináší víc, než stojí, vyplatí se výrobu zvyšovat. Když mezní náklady převýší mezní příjem, zisk klesá. Druhá podmínka říká, že MC musí protínat MR zdola. V dokonalé konkurenci, kde MR = P, platí P = MC.
 
@@ -124,8 +124,8 @@ Dokud další kus přináší víc, než stojí, vyplatí se výrobu zvyšovat. 
 
 V krátkém období se firma rozhoduje podle vztahu ceny k průměrným nákladům:
 
-- **P > AC**: firma má ekonomický zisk,
-- **AVC < P < AC**: firma je ve ztrátě, ale vyrábí dál, protože pokryje variabilní náklady a část fixních, které by platila i při zavření,
+- **P > AC**: firma má ekonomický zisk;
+- **AVC < P < AC**: firma je ve ztrátě, ale vyrábí dál, protože pokryje variabilní náklady a část fixních, které by platila i při zavření;
 - **P < AVC**: firma výrobu zastaví.
 
 Tím se vyřeší druhý paradox.

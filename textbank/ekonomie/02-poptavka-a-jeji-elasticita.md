@@ -16,8 +16,8 @@ V roce 2022 prudce zdražily pohonné hmoty a Češi přesto tankovali jen o má
 
 Poptávka se rozlišuje podle toho, koho a co zahrnuje:
 
-- **individuální**: jeden kupující a jeden statek,
-- **dílčí (tržní)**: všichni kupující jednoho statku; vzniká součtem individuálních poptávek,
+- **individuální**: jeden kupující a jeden statek;
+- **dílčí (tržní)**: všichni kupující jednoho statku; vzniká součtem individuálních poptávek;
 - **agregátní**: souhrn všech zamýšlených koupí v ekonomice; tou se zabývá makroekonomie.
 
 **Poptávková funkce** vyjadřuje vztah mezi poptávaným množstvím a cenou, Q<sub>d</sub> = f(P), v lineární podobě Q<sub>d</sub> = a − b·P. V grafu je to klesající křivka s cenou na svislé a množstvím na vodorovné ose.
@@ -30,16 +30,16 @@ Poptávka se rozlišuje podle toho, koho a co zahrnuje:
 
 Reakci na zdražení ekonomie rozkládá na dva efekty:
 
-- **substituční efekt**: zdražený statek je relativně dražší než ostatní, a tak ho kupující zčásti nahradí levnějším; působí vždy proti směru změny ceny,
+- **substituční efekt**: zdražený statek je relativně dražší než ostatní, a tak ho kupující zčásti nahradí levnějším; působí vždy proti směru změny ceny;
 - **důchodový efekt**: zdražení sníží **reálný důchod**, tedy kupní sílu; původní částka na původní množství nestačí. U normálních statků působí stejným směrem jako substituční efekt, u méněcenných proti němu.
 
 > **Příklad: zdražení másla.** Rodina kupuje dvě másla týdně a cena stoupne z 50 na 70 Kč. Část pečení přejde na margarín, který je najednou relativně levnější. To je substituční efekt. Za dvě másla by navíc týdně zaplatila o 40 Kč víc a ty jí chybí jinde, takže omezí i ostatní nákup. To je důchodový efekt. Oba táhnou stejným směrem a másla se prodá méně.
 
 Zákon má výjimky:
 
-- **Giffenův statek**: méněcenný statek, který tvoří velkou část rozpočtu chudých, například brambory v Irsku 19. století; důchodový efekt převáží a se zdražením se ho kupuje víc, protože na dražší jídlo už nezbude,
-- **Veblenův efekt**: luxusní zboží se kupuje kvůli prestiži právě proto, že je drahé,
-- **spekulativní poptávka**: růst ceny vyvolá očekávání dalšího růstu (akcie, kryptoměny, byty),
+- **Giffenův statek**: méněcenný statek, který tvoří velkou část rozpočtu chudých, například brambory v Irsku 19. století; důchodový efekt převáží a se zdražením se ho kupuje víc, protože na dražší jídlo už nezbude;
+- **Veblenův efekt**: luxusní zboží se kupuje kvůli prestiži právě proto, že je drahé;
+- **spekulativní poptávka**: růst ceny vyvolá očekávání dalšího růstu (akcie, kryptoměny, byty);
 - **efekt módy a snob efekt**: poptávka závisí na tom, kolik lidí statek už má.
 
 ## Determinanty poptávky
@@ -67,7 +67,7 @@ Pro práci s grafem platí jednoduché pravidlo. **Změna ceny** samotného stat
 
 **Elasticita** měří, jak citlivě reaguje poptávané množství na změnu ceny, důchodu nebo ceny jiného statku. Počítá se z procentních změn, takže nezávisí na jednotkách.
 
-> E<sub>P</sub> = (ΔQ / Q) : (ΔP / P)
+$$E_{P} = \frac{\Delta Q}{Q} \mathbin{:} \frac{\Delta P}{P}$$
 
 Protože poptávka klesá, vychází cenová elasticita záporně a vykládá se její absolutní hodnota. Mezi dvěma body se přesněji počítá **oblouková (středová) elasticita**, kde se změny vztahují k průměru obou hodnot.
 
@@ -94,10 +94,10 @@ Ze stejného důvodu stát zatěžuje spotřební daní hlavně neelastické sta
 
 **Faktory ovlivňující cenovou elasticitu:**
 
-- **dostupnost substitutů**: čím víc a bližších náhrad, tím elastičtější poptávka (konkrétní značka jogurtu oproti jogurtům obecně),
-- **podíl výdaje na rozpočtu**: u položek, které tvoří velkou část rozpočtu, reagují lidé citlivěji (auto oproti soli),
-- **čas**: v krátkém období je poptávka méně elastická, protože hledání náhrady trvá a něco stojí; po zdražení plynu si lidé časem pořídí tepelné čerpadlo,
-- **povaha potřeby (druh statku)**: nezbytné statky jsou neelastické, zbytné a luxusní elastické,
+- **dostupnost substitutů**: čím víc a bližších náhrad, tím elastičtější poptávka (konkrétní značka jogurtu oproti jogurtům obecně);
+- **podíl výdaje na rozpočtu**: u položek, které tvoří velkou část rozpočtu, reagují lidé citlivěji (auto oproti soli);
+- **čas**: v krátkém období je poptávka méně elastická, protože hledání náhrady trvá a něco stojí; po zdražení plynu si lidé časem pořídí tepelné čerpadlo;
+- **povaha potřeby (druh statku)**: nezbytné statky jsou neelastické, zbytné a luxusní elastické;
 - **šíře vymezení trhu a návyk**: úzce vymezený statek je elastičtější, návykové statky neelastické.
 
 > **Z praxe: benzin v roce 2022.** Benzin má v krátkém období málo náhrad a do práce se dojet musí. Odhady jeho krátkodobé elasticity se pohybují zhruba mezi 0,1 a 0,3, takže zdražení o 10 % sníží prodej jen o 1 až 3 %. Proto benzinky o zákazníky nepřišly. Za několik let už lidé změní auto nebo bydliště a reakce je silnější.
@@ -106,18 +106,18 @@ Ze stejného důvodu stát zatěžuje spotřební daní hlavně neelastické sta
 
 Druh statku určuje, jak poptávka reaguje na cenu i na příjem:
 
-- **normální nezbytné**: potraviny, léky, energie; poptávka je spíš neelastická,
-- **normální luxusní**: drahá auta, zahraniční dovolená, restaurace; poptávka je elastická,
-- **méněcenné (inferiorní)**: nejlevnější privátní značky, jednovrstvý toaletní papír; s rostoucím příjmem je lidé opouštějí,
-- **substituty a komplementy**: statky, které se navzájem nahrazují nebo doplňují,
-- **lhostejné (nezávislé)** statky: poptávka po nich se se změnou příjmu nemění,
+- **normální nezbytné**: potraviny, léky, energie; poptávka je spíš neelastická;
+- **normální luxusní**: drahá auta, zahraniční dovolená, restaurace; poptávka je elastická;
+- **méněcenné (inferiorní)**: nejlevnější privátní značky, jednovrstvý toaletní papír; s rostoucím příjmem je lidé opouštějí;
+- **substituty a komplementy**: statky, které se navzájem nahrazují nebo doplňují;
+- **lhostejné (nezávislé)** statky: poptávka po nich se se změnou příjmu nemění;
 - **nežádoucí** statky: člověk je nekoupí za žádnou cenu, například kvůli alergii.
 
 ## Křížová a důchodová elasticita
 
 **Důchodová elasticita** měří citlivost poptávky na změnu důchodu a podle ní se statky třídí přesně:
 
-> E<sub>I</sub> = (ΔQ / Q) : (ΔI / I)
+$$E_{I} = \frac{\Delta Q}{Q} \mathbin{:} \frac{\Delta I}{I}$$
 
 | E<sub>I</sub> | Druh statku | Příklad |
 |---|---|---|
@@ -130,13 +130,13 @@ Tím se doplňuje druhá polovina úvodního příkladu. Dovolená je luxusní s
 
 **Křížová elasticita** měří, jak se změní poptávka po statku X, když se změní cena statku Y:
 
-> E<sub>XY</sub> = (ΔQ<sub>X</sub> / Q<sub>X</sub>) : (ΔP<sub>Y</sub> / P<sub>Y</sub>)
+$$E_{\text{XY}} = \frac{\Delta Q_{X}}{Q_{X}} \mathbin{:} \frac{\Delta P_{Y}}{P_{Y}}$$
 
-- **E<sub>XY</sub> > 0: substituty**, například máslo a margarín nebo vlak a autobus,
-- **E<sub>XY</sub> < 0: komplementy**, například auto a benzin nebo kapslový kávovar a kapsle,
+- **E<sub>XY</sub> > 0: substituty**, například máslo a margarín nebo vlak a autobus;
+- **E<sub>XY</sub> < 0: komplementy**, například auto a benzin nebo kapslový kávovar a kapsle;
 - **E<sub>XY</sub> = 0: nezávislé statky**, například chléb a ponožky.
 
-Křížovou elasticitu používají antimonopolní úřady, když zjišťují, zda si dva výrobky konkurují, a firmy při stanovení cen doplňků: levná tiskárna a drahý toner.
+Křížovou elasticitu používají antimonopolní úřady (otázka [12](12-pusobeni-statu-na-mikroekonomicke-subjekty.md)), když zjišťují, zda si dva výrobky konkurují, a firmy při stanovení cen doplňků: levná tiskárna a drahý toner.
 
 **Častá chyba:** zaměnit poptávku a poptávané množství a pak tvrdit, že zdražení „posune poptávku doleva“. Zdražení znamená pohyb po křivce. Druhá chyba je obrátit vliv podílu na rozpočtu. Čím větší část rozpočtu statek tvoří, tím je poptávka elastičtější. Proto lidé u auta porovnávají ceny týdny a u soli vůbec.
 

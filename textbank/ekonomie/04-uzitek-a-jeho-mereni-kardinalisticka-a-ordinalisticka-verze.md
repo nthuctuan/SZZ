@@ -14,8 +14,8 @@ Bez vody nepřežijeme ani týden, bez diamantů celý život. Přesto voda skor
 
 **Užitek (utility)** je subjektivní uspokojení potřeby spotřebou statku nebo služby. Ukazuje směr preferencí, tedy čemu dá člověk přednost. Užitek má tři vlastnosti:
 
-- je **subjektivní**: stejný statek dává různým lidem různý užitek,
-- **mění se v čase a situaci**: sklenice vody na poušti má jiný užitek než doma,
+- je **subjektivní**: stejný statek dává různým lidem různý užitek;
+- **mění se v čase a situaci**: sklenice vody na poušti má jiný užitek než doma;
 - **závisí na množství**, které už člověk spotřeboval.
 
 Spotřebitel se rozhoduje racionálně. S daným **důchodem** a při daných **cenách** volí kombinaci statků s **maximálním užitkem**. Teorie užitku tak vysvětluje, proč platí zákon klesající poptávky (otázka [2](02-poptavka-a-jeji-elasticita.md)).
@@ -32,7 +32,7 @@ Kardinalisté (H. H. Gossen, W. S. Jevons, C. Menger, A. Marshall) považují u�
 
 **Mezní užitek (MU)** vyjadřuje, o kolik se změní celkový užitek, když se spotřeba změní o jednotku:
 
-> MU = ΔTU / ΔQ
+$$\text{MU} = \frac{\Delta \text{TU}}{\Delta Q}$$
 
 **Zákon klesajícího mezního užitku (1. Gossenův zákon)** říká, že s každou další jednotkou mezní užitek klesá. 
 
@@ -51,10 +51,10 @@ Kardinalisté (H. H. Gossen, W. S. Jevons, C. Menger, A. Marshall) považují u�
 
 **Optimum spotřebitele** má v kardinalistické verzi dvě podoby:
 
-- **u jednoho statku** racionální spotřebitel nezaplatí víc, než odpovídá meznímu užitku, a nakupuje do bodu **MU<sub>X</sub> = P<sub>X</sub>**; stojí-li párek 10 Kč, koupí Honza čtyři. Z toho plyne, že **křivka poptávky kopíruje křivku mezního užitku**,
+- **u jednoho statku** racionální spotřebitel nezaplatí víc, než odpovídá meznímu užitku, a nakupuje do bodu **MU<sub>X</sub> = P<sub>X</sub>**; stojí-li párek 10 Kč, koupí Honza čtyři. Z toho plyne, že **křivka poptávky kopíruje křivku mezního užitku**;
 - **u více statků** platí **2. Gossenův zákon (zákon vyrovnání mezních užitků)**: spotřebitel rozdělí rozpočet tak, aby mu poslední koruna přinesla stejný užitek u všech statků.
 
-> MU<sub>X</sub> / P<sub>X</sub> = MU<sub>Y</sub> / P<sub>Y</sub>
+$$\frac{{\text{MU}}_{X}}{P_{X}} = \frac{{\text{MU}}_{Y}}{P_{Y}}$$
 
 > **Výpočet: kam dát další korunu.** Eva má utratit zbytek kapesného. Další kino by jí přineslo užitek 300 a stojí 200 Kč, to je 1,5 na korunu. Další kniha by přinesla 360 a stojí 300 Kč, tedy 1,2 na korunu. Vyplatí se kino, i když kniha má vyšší užitek celkem. S každým dalším kinem ale jeho mezní užitek klesá, až se oba poměry vyrovnají a není proč peníze přesouvat.
 
@@ -70,35 +70,35 @@ Ordinalisté (V. Pareto, F. Y. Edgeworth, J. R. Hicks, R. Allen) tvrdí, že už
 
 Preference musí splňovat čtyři předpoklady:
 
-- **úplnost**: spotřebitel umí porovnat jakékoli dvě kombinace,
-- **tranzitivita**: když je A lepší než B a B lepší než C, je A lepší než C,
-- **nenasycenost**: víc statků je lepší než méně,
+- **úplnost**: spotřebitel umí porovnat jakékoli dvě kombinace;
+- **tranzitivita**: když je A lepší než B a B lepší než C, je A lepší než C;
+- **nenasycenost**: víc statků je lepší než méně;
 - **klesající mezní míra substituce**.
 
 **Indiferenční křivka** spojuje **indiferenční body**, tedy kombinace dvou statků, které spotřebiteli přinášejí stejné uspokojení. Je mu lhostejné, kterou z nich má. Indiferenční křivky mají čtyři vlastnosti:
 
-1. **klesají**, protože víc jednoho statku vyváží méně druhého,
-2. jsou **konvexní k počátku**, protože čím méně statku Y spotřebitel má, tím víc X za jeho jednotku požaduje,
-3. **vyšší křivka znamená vyšší užitek** a soustava křivek tvoří **indiferenční mapu**,
+1. **klesají**, protože víc jednoho statku vyváží méně druhého;
+2. jsou **konvexní k počátku**, protože čím méně statku Y spotřebitel má, tím víc X za jeho jednotku požaduje;
+3. **vyšší křivka znamená vyšší užitek** a soustava křivek tvoří **indiferenční mapu**;
 4. **nikdy se neprotínají**.
 
 **Mezní míra substituce (MRS)** říká, kolik jednotek Y je spotřebitel ochoten obětovat za jednotku X, aby jeho užitek zůstal stejný. Vyjadřuje sklon indiferenční křivky:
 
-> MRS = −ΔY / ΔX = MU<sub>X</sub> / MU<sub>Y</sub>
+$$\text{MRS} = - \frac{\Delta Y}{\Delta X} = \frac{{\text{MU}}_{X}}{{\text{MU}}_{Y}}$$
 
-> **Poznámka: znaménko u MRS.** Indiferenční křivka klesá, její sklon je tedy záporný. Některé učebnice proto píšou MRS = −MU<sub>X</sub> / MU<sub>Y</sub>. My ji uvádíme jako kladné číslo, protože se snáz čte: MRS = 2 znamená, že za jedno X dá spotřebitel dvě Y.
+> **Poznámka: znaménko u MRS.** Indiferenční křivka klesá, její sklon je tedy záporný. Některé učebnice proto píšou $\text{MRS} = - \frac{{\text{MU}}_{X}}{{\text{MU}}_{Y}}$. My ji uvádíme jako kladné číslo, protože se snáz čte: MRS = 2 znamená, že za jedno X dá spotřebitel dvě Y.
 
 **Rozpočtová linie** ukazuje, co si spotřebitel může dovolit, tedy všechny kombinace, které při důchodu I a daných cenách koupí:
 
-> I = P<sub>X</sub> · X + P<sub>Y</sub> · Y
+$$I = P_{X} \cdot X + P_{Y} \cdot Y$$
 
 Její sklon je −P<sub>X</sub> / P<sub>Y</sub>. Růst důchodu ji posune rovnoběžně ven, změna ceny jednoho statku změní její sklon.
 
 **Optimum spotřebitele** spojuje to, co spotřebitel chce, s tím, na co má. Leží v bodě E, kde se rozpočtová linie **dotýká** nejvyšší dosažitelné indiferenční křivky a sklony obou se rovnají:
 
-> MRS = MU<sub>X</sub> / MU<sub>Y</sub> = P<sub>X</sub> / P<sub>Y</sub>
+$$\text{MRS} = \frac{{\text{MU}}_{X}}{{\text{MU}}_{Y}} = \frac{P_{X}}{P_{Y}}$$
 
-Úpravou dostaneme MU<sub>X</sub> / P<sub>X</sub> = MU<sub>Y</sub> / P<sub>Y</sub>, tedy stejnou podmínku jako u kardinalistů.
+Úpravou dostaneme $\frac{{\text{MU}}_{X}}{P_{X}} = \frac{{\text{MU}}_{Y}}{P_{Y}}$, tedy stejnou podmínku jako u kardinalistů.
 
 ![Optimum spotřebitele v indiferenční analýze](../../assets/grafy/Eko_04_indiference.png)
 
@@ -114,7 +114,7 @@ Indiferenční analýza umí rozložit změnu ceny na **substituční efekt**, t
 |---|---|---|
 | předpoklad | užitek je měřitelný číslem | užitek lze jen seřadit |
 | nástroje | TU, MU, zákon klesajícího MU | indiferenční křivky, MRS, rozpočtová linie |
-| podmínka optima | MU<sub>X</sub> / P<sub>X</sub> = MU<sub>Y</sub> / P<sub>Y</sub> | MRS = P<sub>X</sub> / P<sub>Y</sub> |
+| podmínka optima | $\frac{{\text{MU}}_{X}}{P_{X}} = \frac{{\text{MU}}_{Y}}{P_{Y}}$ | $\text{MRS} = \frac{P_{X}}{P_{Y}}$ |
 | autoři | Gossen, Jevons, Menger, Marshall | Pareto, Edgeworth, Hicks |
 | přednost | jednoduchá a názorná | realističtější předpoklad |
 

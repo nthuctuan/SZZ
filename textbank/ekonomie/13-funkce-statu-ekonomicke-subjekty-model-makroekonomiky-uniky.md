@@ -8,24 +8,24 @@
 
 *Osnova: základní ekonomické funkce státu → ekonomické subjekty → model makroekonomiky → ekonomická rovnováha → úniky a injekce.*
 
-Truhlář Martin z modelové Truhlárny Dub (otázka [8](08-trh-prace-cena-vyrobniho-faktoru-nabidka-poptavka-odbory.md)) dostane hrubou mzdu 40 000 Kč. Na dani a pojistném mu z ní odejde 8 070 Kč (výpočet v otázce PaF 9), 3 000 Kč si odloží na spořicí účet a za 6 000 Kč si koupí telefon vyrobený v Asii. Českým firmám tak z jeho výplaty přijde jen zbytek. Kdyby se tyto peníze nikdy nevrátily, české firmy by prodávaly čím dál méně. Ony se ale vracejí: banka půjčí úspory firmě na nový stroj, stát z daní postaví silnici a Škoda prodá auta do Německa. Co se ale stane s ekonomikou, když odteče víc, než se vrátí?
+Truhlář Martin z modelové Truhlárny Dub (otázka [8](08-trh-prace-cena-vyrobniho-faktoru-nabidka-poptavka-odbory.md)) dostane hrubou mzdu 40 000 Kč. Na dani a pojistném mu z ní odejde 8 070 Kč (výpočet v otázce [9](../podnikani-a-finance/09-podnikatelsky-plan-dokumentace-maleho-podniku-dane-a.md) z okruhu Podnikání a finance), 3 000 Kč si odloží na spořicí účet a za 6 000 Kč si koupí telefon vyrobený v Asii. Českým firmám tak z jeho výplaty přijde jen zbytek. Kdyby se tyto peníze nikdy nevrátily, české firmy by prodávaly čím dál méně. Ony se ale vracejí: banka půjčí úspory firmě na nový stroj, stát z daní postaví silnici a Škoda prodá auta do Německa. Co se ale stane s ekonomikou, když odteče víc, než se vrátí?
 
 ## Základní ekonomické funkce státu
 
 Podle Musgravea plní stát tři **ekonomické funkce**:
 
-- **alokační**: opravuje mikroekonomická selhání trhu, zajišťuje veřejné statky, reguluje monopoly a externality (otázka [12](12-pusobeni-statu-na-mikroekonomicke-subjekty.md)),
-- **redistribuční (distribuční)**: zmírňuje nerovnost, kterou trh vytváří, progresivními daněmi, sociálními dávkami, důchody a minimální mzdou,
+- **alokační**: opravuje mikroekonomická selhání trhu, zajišťuje veřejné statky, reguluje monopoly a externality (otázka [12](12-pusobeni-statu-na-mikroekonomicke-subjekty.md));
+- **redistribuční (distribuční)**: zmírňuje nerovnost, kterou trh vytváří, progresivními daněmi, sociálními dávkami, důchody a minimální mzdou;
 - **stabilizační**: tlumí hospodářský cyklus, aby nebyla vysoká nezaměstnanost ani inflace; to je hlavní makroekonomická funkce.
 
 Tyto funkce stojí na základních službách, které trh nezajistí sám: **právní rámec** (vlastnická práva, vymahatelnost smluv), **bezpečnost** (armáda, policie) a **měna**. Vrcholným cílem je **celospolečenský blahobyt**. Rozkládá se na **dílčí cíle hospodářské politiky**, známé jako **magický čtyřúhelník**:
 
-- **hospodářský růst** (růst reálného HDP),
-- **vysoká zaměstnanost** (nízká míra nezaměstnanosti),
-- **cenová stabilita** (nízká inflace; ČNB cílí 2 %),
+- **hospodářský růst** (růst reálného HDP);
+- **vysoká zaměstnanost** (nízká míra nezaměstnanosti);
+- **cenová stabilita** (nízká inflace; ČNB cílí 2 %);
 - **vnější rovnováha** (vyrovnaná obchodní a platební bilance).
 
-„Magický“ je proto, že všechny čtyři cíle naráz splnit nejde: rychlý růst zvyšuje inflaci, boj s inflací brzdí zaměstnanost. Stát k nim používá **fiskální politiku** (daně a výdaje), **monetární politiku** (ČNB: úrokové sazby, množství peněz), **zahraničně obchodní politiku** a dílčí politiky (strukturální, regionální, sociální a další).
+„Magický“ je proto, že všechny čtyři cíle naráz splnit nejde: rychlý růst zvyšuje inflaci, boj s inflací brzdí zaměstnanost. Stát k nim používá **fiskální politiku** (daně a výdaje, otázka [23](23-fiskalni-politika-statni-rozpocet-a-statni-dluh.md)), **monetární politiku** (ČNB: úrokové sazby, množství peněz, otázka [19](19-bankovni-soustava-a-monetarni-politika.md)), **zahraničně obchodní politiku** (otázka [25](25-mezinarodni-obchod-vnejsi-obchodni-a-menova-politika.md)) a dílčí politiky (strukturální, regionální, sociální a další).
 
 Stát do hospodářství zasahuje ze dvou důvodů: trh je nedokonalý a společnost nepřijímá jeho rozdělení důchodů. Velké rozdíly zvyšují napětí a kriminalitu, příliš malé zase tlumí motivaci pracovat.
 
@@ -35,9 +35,9 @@ Stát do hospodářství zasahuje ze dvou důvodů: trh je nedokonalý a společ
 
 V makroekonomii sčítáme miliony jednotlivců do čtyř **sektorů**:
 
-- **domácnosti** nabízejí výrobní faktory (práci, půdu, kapitál) a za získané důchody poptávají spotřební statky; část důchodu spoří,
-- **firmy** poptávají výrobní faktory, vyrábějí a nabízejí statky a služby a investují,
-- **stát** vybírá daně, platí transfery, nakupuje statky a služby (učitele, lékaře, dálnice) a poskytuje veřejné statky; patří sem vláda a parlament, měnovou politiku dělá nezávislá **centrální banka**,
+- **domácnosti** nabízejí výrobní faktory (práci, půdu, kapitál) a za získané důchody poptávají spotřební statky; část důchodu spoří;
+- **firmy** poptávají výrobní faktory, vyrábějí a nabízejí statky a služby a investují;
+- **stát** vybírá daně, platí transfery, nakupuje statky a služby (učitele, lékaře, dálnice) a poskytuje veřejné statky; patří sem vláda a parlament, měnovou politiku dělá nezávislá **centrální banka**;
 - **zahraničí** kupuje náš vývoz a prodává nám dovoz.
 
 Subjekty se potkávají na čtyřech trzích: **trhu výrobků a služeb**, **trhu práce**, **trhu peněz** a **trhu kapitálu**. Česko je malá **otevřená ekonomika**: poměr vývozu k HDP se dlouhodobě drží kolem dvou třetin, takže bez čtvrtého sektoru ji popsat nelze.
@@ -46,8 +46,8 @@ Subjekty se potkávají na čtyřech trzích: **trhu výrobků a služeb**, **tr
 
 **Samuelsonův model makroekonomického systému** zobrazuje ekonomiku jako stroj se vstupy a výstupy:
 
-- **vstupy** jsou **nástroje hospodářské politiky** (vládní výdaje, daně, množství peněz, úrokové sazby, regulace) a **vnější proměnné**, které stát neovlivní (počasí, války, pandemie, populace, technologický pokrok, světové ceny),
-- uvnitř systému se střetávají **agregátní nabídka** (AS) a **agregátní poptávka** (AD),
+- **vstupy** jsou **nástroje hospodářské politiky** (vládní výdaje, daně, množství peněz, úrokové sazby, regulace) a **vnější proměnné**, které stát neovlivní (počasí, války, pandemie, populace, technologický pokrok, světové ceny);
+- uvnitř systému se střetávají **agregátní nabídka** (AS) a **agregátní poptávka** (AD);
 - **výstupy** jsou **produkt** (HDP), **zaměstnanost**, **cenová hladina**, **růst** a **zahraniční ekonomické vztahy** (kurz, obchodní a platební bilance).
 
 Druhou podobou je **model koloběhu**. Proti sobě v něm tečou **reálné toky** (práce, statky, služby) a **peněžní toky** (mzdy, platby za zboží):
@@ -64,7 +64,7 @@ Druhou podobou je **model koloběhu**. Proti sobě v něm tečou **reálné toky
 
 **Makroekonomická rovnováha** je stav, kdy **agregátní poptávka odpovídá agregátní nabídce** (AD = AS): vše, co firmy vyrobí, domácnosti, firmy, stát a zahraničí také koupí. Je-li AS > AD, vzniká **přebytek**, firmám rostou zásoby a omezují výrobu. Je-li AS < AD, vzniká **nedostatek**, zásoby mizí a firmy výrobu zvyšují nebo zdražují.
 
-Ideálem je **všeobecná rovnováha** na všech čtyřech trzích naráz. Ta ve skutečnosti téměř nenastává, ale znát její podmínky je důležité, abychom poznali, co ji narušuje. V Keynesově výdajovém modelu nastává rovnováha tam, kde agregátní výdaje protnou linii 45°, a ve dvousektorové ekonomice odtud plyne základní **makroekonomická identita**: **úspory se rovnají investicím**. V modelu AS-AD rozlišujeme **krátkodobou** rovnováhu, kdy ekonomika nemusí využívat všechny zdroje, a **dlouhodobou**, kdy skutečný produkt odpovídá **potenciálnímu**. Rozdíl je **produkční mezera**: **recesní** (skutečný produkt je nižší než potenciální, roste nezaměstnanost) a **inflační** (skutečný produkt je vyšší, rostou ceny).
+Ideálem je **všeobecná rovnováha** na všech čtyřech trzích naráz. Ta ve skutečnosti téměř nenastává, ale znát její podmínky je důležité, abychom poznali, co ji narušuje. V Keynesově výdajovém modelu (otázka [22](22-makroekonomicka-rovnovaha-a-keynesiansky-model.md)) nastává rovnováha tam, kde agregátní výdaje protnou linii 45°, a ve dvousektorové ekonomice odtud plyne základní **makroekonomická identita**: **úspory se rovnají investicím**. V modelu AS-AD rozlišujeme **krátkodobou** rovnováhu, kdy ekonomika nemusí využívat všechny zdroje, a **dlouhodobou**, kdy skutečný produkt odpovídá **potenciálnímu**. Rozdíl je **produkční mezera**: **recesní** (skutečný produkt je nižší než potenciální, roste nezaměstnanost) a **inflační** (skutečný produkt je vyšší, rostou ceny).
 
 ## Úniky a injekce makroekonomického koloběhu
 
@@ -74,16 +74,16 @@ Ideálem je **všeobecná rovnováha** na všech čtyřech trzích naráz. Ta ve
 
 **Úniky** jsou části důchodu, které **nejsou utraceny za domácí produkci**:
 
-- **úspory (S)** domácností i firem,
-- **daně (T)**, přesněji čisté daně po odečtení transferů,
+- **úspory (S)** domácností i firem;
+- **daně (T)**, přesněji čisté daně po odečtení transferů;
 - **dovoz (M)**, který podpoří cizí výrobu místo domácí.
 
 > **Výpočet: kolik z Martinovy mzdy odteče.** Z hrubých 40 000 Kč jde 8 070 Kč na daň a pojistné, 3 000 Kč na spořicí účet a 6 000 Kč na telefon z Asie. Úniky jsou dohromady 17 070 Kč, tedy asi 43 % mzdy. Za české zboží a služby Martin utratí nejvýš 22 930 Kč. Zbytek se k českým firmám dostane, jen když ho do koloběhu vrátí někdo jiný.
 
 **Injekce** jsou výdaje na domácí produkci, které **nepocházejí ze spotřeby domácností**:
 
-- **investice (I)**: firma si půjčí úspory a koupí stroj,
-- **vládní nákupy (G)**: stát z daní postaví silnici nebo zaplatí učitele,
+- **investice (I)**: firma si půjčí úspory a koupí stroj;
+- **vládní nákupy (G)**: stát z daní postaví silnici nebo zaplatí učitele;
 - **vývoz (X)**: Němec koupí českou Škodu.
 
 Rovnováha nastává, když **S + T + M = I + G + X**. Převažují-li **injekce**, peníze do koloběhu přitékají, poptávka roste a produkt se zvětšuje. Převažují-li **úniky**, poptávka slábne a produkt klesá.
@@ -94,7 +94,7 @@ Na tom stojí i politika: v recesi může stát zvýšit G nebo snížit T, a t�
 
 > **Z praxe: rok zavřených obchodů.** V roce 2020 nemohli lidé kvůli pandemii utrácet jako dřív. Hrubé úspory českých domácností za rok vzrostly o 217 mld. Kč a dosáhly přes 18 % disponibilního příjmu, zatímco dřív to bylo kolem 12 %. Velký únik z koloběhu stát částečně vyrovnal vyššími výdaji, dávkami a podporou firem.
 
-> **Příklad: tentýž koloběh očima firmy.** Truhlárna Dub z tržeb platí mzdy (důchody domácností), daně a pojistné (únik k státu) a dovezené kování z Itálie (únik do zahraničí). Zpátky k ní peníze přitékají jako zakázky domácností, objednávka obce na lavičky do parku (vládní nákup) a nábytek pro rakouské studio (vývoz, otázka PaF 6).
+> **Příklad: tentýž koloběh očima firmy.** Truhlárna Dub z tržeb platí mzdy (důchody domácností), daně a pojistné (únik k státu) a dovezené kování z Itálie (únik do zahraničí). Zpátky k ní peníze přitékají jako zakázky domácností, objednávka obce na lavičky do parku (vládní nákup) a nábytek pro rakouské studio (vývoz, otázka [6](../podnikani-a-finance/06-rizika-podnikani-a-risk-management.md) z okruhu Podnikání a finance).
 
 **Častá chyba:** tvrdit, že úspory škodí ekonomice, protože jsou únikem. Únikem jsou jen tehdy, když se nevrátí. Když je banka půjčí firmám na investice, vrátí se do koloběhu jako injekce a navíc zvětší budoucí výrobní kapacitu. Druhá chyba je počítat transfery mezi vládní nákupy G. Důchod nebo dávka nic nenakupuje, je to záporná daň, a proto se odečítá od daní T.
 

@@ -42,7 +42,7 @@ Pro přehlednost pracujme s modelovou zemí velikosti Česka (čísla v mld. Kč
 
 Platební bilance je **vždy účetně vyrovnaná**, protože každá transakce má protipoložku. Podle metodiky BPM6 platí:
 
-> běžný účet + kapitálový účet = finanční účet (+ chyby a opomenutí)
+$$\text{běžný účet} + \text{kapitálový účet} = \text{finanční účet} \left( + \text{chyby a opomenutí} \right)$$
 
 Země může koupit zahraniční zboží jen za to, co sama vyvezla, co si v zahraničí půjčila nebo co vzala z devizových rezerv. Modelová země má přebytek běžného a kapitálového účtu 100 mld. Kč, a proto o 100 mld. Kč zvýšila svá čistá zahraniční aktiva (finanční účet +100): **půjčuje světu**. Země se schodkem běžného účtu musí naopak kapitál **dovážet**: prodávat firmy cizincům nebo se zadlužovat.
 
@@ -60,15 +60,15 @@ Kurz koruny vzniká na **devizovém trhu**. Transakce v kreditu (vývoz, příli
 
 Při **pružném kurzu** funguje **kurzový vyrovnávací mechanismus**. Schodek běžného účtu oslabí měnu, české zboží v zahraničí zlevní, dovoz zdraží a schodek se postupně zmenšuje. Krátkodobě se ale bilance často nejdřív zhorší, protože smlouvy jsou uzavřené dopředu a dovoz se okamžitě prodraží: tomu se říká **J-křivka**. Oslabení pomůže, jen když vývoz a dovoz reagují na cenu dostatečně (**Marshallova-Lernerova podmínka**: součet cenových elasticit vývozu a dovozu je větší než 1).
 
-Kurz ovlivňuje i finanční účet. Vyšší úrokové sazby ČNB oproti eurozóně (**úrokový diferenciál**) lákají portfoliový kapitál a korunu posilují. Vyšší inflace doma ji podle **parity kupní síly** dlouhodobě oslabuje. Velkou roli hrají očekávání: když investoři čekají oslabení, prodávají předem a oslabení sami způsobí.
+Kurz ovlivňuje i finanční účet. Vyšší úrokové sazby ČNB oproti eurozóně (**úrokový diferenciál**) lákají portfoliový kapitál a korunu posilují. Vyšší inflace doma ji podle **parity kupní síly** (otázka [21](21-mezinarodni-menovy-system-parita-kupni-sily-euro-cenne.md)) dlouhodobě oslabuje. Velkou roli hrají očekávání: když investoři čekají oslabení, prodávají předem a oslabení sami způsobí.
 
-Při **pevném nebo řízeném kurzu** musí centrální banka tlak bilance vyrovnat **intervencemi**. V roce 2022 například prodávala rezervy, aby zabránila oslabení koruny při drahých energiích a schodku běžného účtu. Dnes koruna volně pluje kolem **24,4 Kč/EUR** (začátek prosince 2026).
+Při **pevném nebo řízeném kurzu** musí centrální banka tlak bilance vyrovnat **intervencemi** (otázka [20](20-mezinarodni-trh-penez-menove-kurzy-a-kurzove-rezimy.md)). V roce 2022 například prodávala rezervy, aby zabránila oslabení koruny při drahých energiích a schodku běžného účtu. Dnes koruna volně pluje kolem **24,4 Kč/EUR** (začátek prosince 2026).
 
 > **Z praxe: slabá koruna na objednávku.** V letech 2013 až 2017 ČNB nedovolila, aby euro stálo méně než zhruba 27 Kč. Chtěla tím zabránit poklesu cen a oživit ekonomiku. Kupovala eura za nově vytvořené koruny, celkem asi za 75 mld. EUR, tedy přes 2 bil. Kč. Oslabovat vlastní měnu může centrální banka dlouho, protože koruny si vytvoří. Bránit ji proti oslabení může jen do té doby, než jí dojdou devizy.
 
 Silná koruna zvýhodňuje dovozce a trápí exportéry, slabá naopak.
 
-> **Výpočet: patnáct tisíc za změnu kurzu.** Truhlárna fakturuje rakouskému studiu první čtvrtinu zakázky na dvanáct kuchyní (otázka PaF 6), tedy 25 000 EUR. Při kurzu 25,0 Kč/EUR dostane 625 000 Kč, při 24,4 Kč/EUR jen 610 000 Kč. Nábytek i práce zůstaly stejné, 15 000 Kč zmizelo. Dovezené italské kování jí naopak zlevní.
+> **Výpočet: patnáct tisíc za změnu kurzu.** Truhlárna fakturuje rakouskému studiu první čtvrtinu zakázky na dvanáct kuchyní (otázka [6](../podnikani-a-finance/06-rizika-podnikani-a-risk-management.md) z okruhu Podnikání a finance), tedy 25 000 EUR. Při kurzu 25,0 Kč/EUR dostane 625 000 Kč, při 24,4 Kč/EUR jen 610 000 Kč. Nábytek i práce zůstaly stejné, 15 000 Kč zmizelo. Dovezené italské kování jí naopak zlevní.
 
 **Častá chyba:** řadit přímé zahraniční investice na kapitálový účet. Patří na finanční účet, kapitálový účet dnes obsahuje hlavně transfery. Druhá chyba je tvrdit, že přebytek platební bilance znamená úspěch. Celá bilance je účetně vždy vyrovnaná, přebytek nebo schodek má smysl jen u jednotlivých účtů.
 

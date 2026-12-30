@@ -14,9 +14,9 @@ Truhlář Martin z modelové Truhlárny Dub (otázky [13](13-funkce-statu-ekonom
 
 **Finanční trh** je souhrn vztahů, institucí a nástrojů, jejichž prostřednictvím se přesouvají volné peníze od **přebytkových subjektů** (střadatelé, firmy s přebytkem) k **deficitním** (podnikatelé, stát, dlužníci). Peníze tečou buď **přímo** (firma vydá dluhopis a investor ho koupí), nebo **nepřímo** přes **finanční zprostředkovatele** (banka přijme vklad a poskytne úvěr). Finanční trh se člení podle předmětu obchodu:
 
-- **peněžní trh**: krátkodobé nástroje se splatností do 1 roku (mezibankovní depozita a úvěry s cenou **PRIBOR**, státní pokladniční poukázky, směnky, depozitní certifikáty, repo operace); slouží k řízení likvidity,
-- **kapitálový trh**: střednědobé a dlouhodobé nástroje (akcie, dluhopisy, hypotéky a investiční úvěry); financuje investice, v ČR je jeho centrem **Burza cenných papírů Praha**,
-- **devizový trh**: obchod s cizími měnami, na kterém vzniká kurz (otázka [17](17-platebni-bilance-jeji-struktura-a-vliv-na-kurz.md)),
+- **peněžní trh**: krátkodobé nástroje se splatností do 1 roku (mezibankovní depozita a úvěry s cenou **PRIBOR**, státní pokladniční poukázky, směnky, depozitní certifikáty, repo operace); slouží k řízení likvidity;
+- **kapitálový trh**: střednědobé a dlouhodobé nástroje (akcie, dluhopisy, hypotéky a investiční úvěry); financuje investice, v ČR je jeho centrem **Burza cenných papírů Praha**;
+- **devizový trh**: obchod s cizími měnami, na kterém vzniká kurz (otázka [17](17-platebni-bilance-jeji-struktura-a-vliv-na-kurz.md));
 - **trh derivátů** (futures, opce, swapy) a **trh drahých kovů**.
 
 ## Rozdíl mezi trhem finančním a trhem peněz
@@ -31,16 +31,16 @@ V makroekonomii má **trh peněz** ještě druhý význam: je to modelový trh, 
 
 **Peníze** jsou nejlikvidnější aktivum. Plní funkci **prostředku směny**, **zúčtovací jednotky** (měřítka hodnoty) a **uchovatele hodnoty**. Měří se **peněžními agregáty** od nejlikvidnějších:
 
-- **M1**: oběživo a jednodenní (netermínované) vklady,
-- **M2**: M1 a vklady se splatností do 2 let a s výpovědní lhůtou do 3 měsíců,
+- **M1**: oběživo a jednodenní (netermínované) vklady;
+- **M2**: M1 a vklady se splatností do 2 let a s výpovědní lhůtou do 3 měsíců;
 - **M3**: M2 a repo operace, podíly fondů peněžního trhu a dluhové cenné papíry do 2 let.
 
-**Nabídku peněz** řídí **centrální banka**. Vytváří **měnovou bázi** (oběživo a rezervy bank) a úrokovými sazbami ovlivňuje, kolik úvěrů banky poskytnou. **Komerční banky** tvoří peníze tím, že půjčují: úvěr se objeví jako nový vklad na účtu dlužníka. Proces brzdí **povinné minimální rezervy**; teoretický **peněžní multiplikátor** je převrácená hodnota jejich sazby (1/r), v ČR je sazba od ledna 2025 4 % (dřív 2 %). V modelu se nabídka peněz kreslí jako **svislá přímka**: centrální banka ji určuje bez ohledu na úrokovou míru.
+**Nabídku peněz** řídí **centrální banka**. Vytváří **měnovou bázi** (oběživo a rezervy bank) a úrokovými sazbami ovlivňuje, kolik úvěrů banky poskytnou. **Komerční banky** tvoří peníze tím, že půjčují: úvěr se objeví jako nový vklad na účtu dlužníka. Proces brzdí **povinné minimální rezervy**; teoretický **peněžní multiplikátor** (otázka [19](19-bankovni-soustava-a-monetarni-politika.md)) je převrácená hodnota jejich sazby (1/r), v ČR je sazba od ledna 2025 4 % (dřív 2 %). V modelu se nabídka peněz kreslí jako **svislá přímka**: centrální banka ji určuje bez ohledu na úrokovou míru.
 
 **Poptávka po penězích** je množství peněz, které chtějí subjekty držet. Keynes rozlišil tři motivy:
 
-- **transakční**: na běžné nákupy; roste s důchodem a cenovou hladinou,
-- **opatrnostní**: rezerva na nečekané výdaje; také roste s důchodem,
+- **transakční**: na běžné nákupy; roste s důchodem a cenovou hladinou;
+- **opatrnostní**: rezerva na nečekané výdaje; také roste s důchodem;
 - **spekulační (majetkový)**: držba peněz místo dluhopisů, když lidé čekají růst úroků a pokles cen dluhopisů; klesá s úrokovou mírou.
 
 Poptávka po penězích proto **klesá s úrokovou mírou**: čím víc dává spořicí účet, tím méně hotovosti si Martin nechá. Celou křivku mohou posunout změny důchodu, cenové hladiny, počtu transakcí, platebních návyků (karty a mobilní platby snižují potřebu hotovosti) a preferencí při skladbě portfolia.
@@ -51,11 +51,11 @@ Poptávka po penězích proto **klesá s úrokovou mírou**: čím víc dává s
 
 Peníze vznikly s dělbou práce, protože **barter** (výměna zboží za zboží) vyžaduje **dvojí shodu přání**: pekař, který chce boty, musí najít ševce, který chce chleba. Vývoj prošel etapami:
 
-1. **komoditní peníze**: dobytek (latinské *pecunia* od *pecus*, dobytek), sůl, mušle kauri, obilí,
-2. **kovové peníze**: nejdřív vážené kovy, pak **ražené mince** (Lýdie, 7. století př. n. l.); v Čechách **pražský groš** (1300) a jáchymovský **tolar** (1520), od něhož pochází slovo **dolar**,
-3. **papírové peníze**: v Číně kolem 11. století, v Evropě bankovky jako dlužní úpisy bank směnitelné za zlato, později **státovky**,
-4. **zlatý standard**: měna krytá zlatem v 19. a počátkem 20. století; od konference v Bretton Woods (**1944**) byly měny navázané na dolar a dolar na zlato, dokud prezident Nixon v srpnu **1971** směnu dolaru za zlato nezastavil,
-5. **peníze s nuceným oběhem (fiat)**: nejsou ničím kryté, jejich hodnota stojí na důvěře v centrální banku a stát,
+1. **komoditní peníze**: dobytek (latinské *pecunia* od *pecus*, dobytek), sůl, mušle kauri, obilí;
+2. **kovové peníze**: nejdřív vážené kovy, pak **ražené mince** (Lýdie, 7. století př. n. l.); v Čechách **pražský groš** (1300) a jáchymovský **tolar** (1520), od něhož pochází slovo **dolar**;
+3. **papírové peníze**: v Číně kolem 11. století, v Evropě bankovky jako dlužní úpisy bank směnitelné za zlato, později **státovky**;
+4. **zlatý standard**: měna krytá zlatem v 19. a počátkem 20. století; od konference v Bretton Woods (**1944**) byly měny navázané na dolar a dolar na zlato, dokud prezident Nixon v srpnu **1971** směnu dolaru za zlato nezastavil;
+5. **peníze s nuceným oběhem (fiat)**: nejsou ničím kryté, jejich hodnota stojí na důvěře v centrální banku a stát;
 6. **bezhotovostní a digitální peníze**: karty, okamžité platby, kryptoaktiva a připravované digitální měny centrálních bank (digitální euro).
 
 Dobrá měna musí být **přijatelná, trvanlivá, přenosná, dělitelná, stejnorodá a těžko padělatelná**. Česká koruna vznikla měnovou odlukou od Slovenska v únoru 1993.
@@ -72,11 +72,11 @@ Dobrá měna musí být **přijatelná, trvanlivá, přenosná, dělitelná, ste
 
 **Rovnice směny** (Fisher) spojuje peníze s produktem:
 
-> M × V = P × Y
+$$M \times V = P \times Y$$
 
 **M** je množství peněz, **V** rychlost jejich obratu (kolikrát za rok koruna změní majitele), **P** cenová hladina a **Y** reálný produkt; **P × Y** je nominální HDP. Původní verze používala místo Y objem transakcí T. **Kvantitativní teorie peněz** předpokládá, že V je stabilní a Y určují reálné faktory. Pak platí přibližně:
 
-> růst M + růst V = růst P + růst Y
+$$\text{růst } M + \text{růst } V = \text{růst } P + \text{růst } Y$$
 
 > **Výpočet: kolik peněz ekonomika potřebuje.** Modelová ekonomika vyrobí za rok produkt za 8 000 mld. Kč a každá koruna se otočí čtyřikrát. Peněz tedy potřebuje 8 000 / 4 = 2 000 mld. Kč. Když jich centrální banka přidá 10 % a produkt vzroste o 3 %, ceny při stejné rychlosti obratu stoupnou zhruba o 10 − 3 = **7 %**.
 

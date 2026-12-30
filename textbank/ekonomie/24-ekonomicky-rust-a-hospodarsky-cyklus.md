@@ -12,7 +12,7 @@
 
 ## Ekonomický růst
 
-**Ekonomický růst** je zvyšování reálného produktu ekonomiky v čase. Měří se **tempem růstu reálného HDP** (meziročně v %), případně reálného HDP na obyvatele: G = (Q<sub>t</sub> − Q<sub>t−1</sub>) / Q<sub>t−1</sub> × 100. **Koeficient růstu** Q<sub>t</sub> / Q<sub>t−1</sub> × 100 říká, kolik procent loňského produktu země vyrobila letos. Dlouhodobě jde o růst **potenciálního produktu**, tedy produktu při plném využití zdrojů bez zrychlování inflace. Graficky se posouvá **hranice produkčních možností** směrem ven.
+**Ekonomický růst** je zvyšování reálného produktu ekonomiky v čase. Měří se **tempem růstu reálného HDP** (meziročně v %), případně reálného HDP na obyvatele: $G = \frac{Q_{t} - Q_{t - 1}}{Q_{t - 1}} \times 100$. **Koeficient růstu** $\frac{Q_{t}}{Q_{t - 1}} \times 100$ říká, kolik procent loňského produktu země vyrobila letos. Dlouhodobě jde o růst **potenciálního produktu**, tedy produktu při plném využití zdrojů bez zrychlování inflace. Graficky se posouvá **hranice produkčních možností** (otázka [1](01-ekonomie-jako-veda-vzacnost-vyrobni-faktory-a-hranice.md)) směrem ven.
 
 - **Extenzivní růst**: více stejných vstupů (víc pracovníků, víc strojů stejné kvality).
 - **Intenzivní růst**: lepší využití vstupů, tedy vyšší **produktivita** díky technologiím, vzdělání a organizaci.
@@ -74,7 +74,7 @@ Růst lze rozložit podle **produkční funkce** Y = A × f(K, L, N): produkt z�
 
 Cyklus charakterizuje **perioda** (délka) a **amplituda** (hloubka výkyvu).
 
-> **Z praxe: Velká deprese.** V říjnu 1929 se zhroutila newyorská burza. Lidé přestali utrácet, firmy propouštěly a krachovaly tisíce bank, takže zmizely i úspory. Do roku 1933 klesl americký produkt asi o 30 % a nezaměstnanost vzrostla ze 3 na 25 %. Pokles poptávky v jednom odvětví bral příjmy lidem v dalším a ekonomika se sama dlouho nezvedla. Z této zkušenosti vyšel Keynes, když žádal, aby v krizi utrácel stát.
+> **Z praxe: Velká deprese.** V říjnu 1929 se zhroutila newyorská burza. Lidé přestali utrácet, firmy propouštěly a krachovaly tisíce bank, takže zmizely i úspory. Do roku 1933 klesl americký produkt asi o 30 % a nezaměstnanost vzrostla ze 3 na 25 %. Pokles poptávky v jednom odvětví bral příjmy lidem v dalším a ekonomika se sama dlouho nezvedla. Z této zkušenosti vyšel Keynes (otázka [14](14-pristupy-k-makroekonomicke-nerovnovaze-klasici-a-keynes.md)), když žádal, aby v krizi utrácel stát.
 
 > **Poznámka: co je recese.** Dvě čtvrtletí poklesu po sobě jsou jednoduché pravidlo, které používají média i učebnice. V USA rozhoduje výbor ekonomů, který sleduje také zaměstnanost, příjmy a výrobu.
 
@@ -85,7 +85,7 @@ Cyklus charakterizuje **perioda** (délka) a **amplituda** (hloubka výkyvu).
 | Kuzněcův | 15–25 let | stavební investice, demografie |
 | Kondratěvův (dlouhé vlny) | 45–60 let | převratné inovace (pára, elektřina, automobil, internet) |
 
-→ Cykly různé délky se překrývají. Pro hospodářskou politiku je nejdůležitější střednědobý cyklus, na který reaguje měnová a fiskální politika.
+→ Cykly různé délky se překrývají. Pro hospodářskou politiku je nejdůležitější střednědobý cyklus, na který reaguje měnová a fiskální politika (otázky [19](19-bankovni-soustava-a-monetarni-politika.md) a [23](23-fiskalni-politika-statni-rozpocet-a-statni-dluh.md)).
 
 **Teorie hospodářského cyklu:**
 
@@ -96,7 +96,7 @@ Cyklus charakterizuje **perioda** (délka) a **amplituda** (hloubka výkyvu).
 
 ## Hospodářský cyklus spjatý s multiplikátorem a akcelerátorem
 
-**Multiplikátor** (otázka [22](22-makroekonomicka-rovnovaha-a-keynesiansky-model.md)) říká, že přírůstek investic zvýší důchod násobně: ΔY = ΔI / (1 − c). **Akcelerátor** popisuje opačný směr: **indukované investice** závisí na **změně** produktu, I = v × ΔY, kde v je **koeficient akcelerace** (poměr kapitálu a produktu). Důležité je slovo změna: k poklesu investic stačí, aby prodej rostl pomaleji.
+**Multiplikátor** (otázka [22](22-makroekonomicka-rovnovaha-a-keynesiansky-model.md)) říká, že přírůstek investic zvýší důchod násobně: $\Delta Y = \frac{\Delta I}{1 - c}$. **Akcelerátor** popisuje opačný směr: **indukované investice** závisí na **změně** produktu, I = v × ΔY, kde v je **koeficient akcelerace** (poměr kapitálu a produktu). Důležité je slovo změna: k poklesu investic stačí, aby prodej rostl pomaleji.
 
 > **Výpočet: prodej roste, investice padají.** Firma potřebuje na každou korunu roční produkce stroje za dvě koruny (v = 2). Při produkci 10 mil. Kč má stroje za 20 mil. Kč.
 >

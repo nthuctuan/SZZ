@@ -16,16 +16,16 @@ Mezinárodní obchod je výměna zboží a služeb mezi rezidenty různých zem�
 
 Proč země obchodují:
 
-- **rozdílná vybavenost výrobními faktory** (půda, suroviny, kapitál, kvalifikovaná práce),
-- **rozdílná produktivita** a technologie,
-- **úspory z rozsahu**: velký trh snižuje náklady na kus,
+- **rozdílná vybavenost výrobními faktory** (půda, suroviny, kapitál, kvalifikovaná práce);
+- **rozdílná produktivita** a technologie;
+- **úspory z rozsahu**: velký trh snižuje náklady na kus;
 - **rozmanitost**: spotřebitelé chtějí výběr, proto se vyváží i dováží auta zároveň (vnitroodvětvový obchod).
 
 Teorie mezinárodního obchodu:
 
-- **merkantilismus** (16. až 18. stol.): bohatství země roste s aktivní obchodní bilancí, vývoz je dobrý, dovoz špatný,
-- **absolutní výhody** (A. Smith) a **komparativní výhody** (D. Ricardo),
-- **Heckscher–Ohlin**: země vyváží zboží náročné na faktor, kterého má hodně (Česko průmyslové výrobky s kvalifikovanou prací, Brazílie zemědělské komodity),
+- **merkantilismus** (16. až 18. stol.): bohatství země roste s aktivní obchodní bilancí, vývoz je dobrý, dovoz špatný;
+- **absolutní výhody** (A. Smith) a **komparativní výhody** (D. Ricardo);
+- **Heckscher–Ohlin**: země vyváží zboží náročné na faktor, kterého má hodně (Česko průmyslové výrobky s kvalifikovanou prací, Brazílie zemědělské komodity);
 - **nová teorie obchodu** (P. Krugman): obchod podobných zemí vysvětlují úspory z rozsahu a odlišení výrobků.
 
 ## Liberalismus a protekcionismus
@@ -34,16 +34,16 @@ Obě koncepce se liší v tom, kolik má stát do obchodu zasahovat.
 
 **Liberalismus** (volný obchod):
 
-- obchod bez cel a kvót vede ke specializaci podle komparativních výhod, a tím k vyšší produkci,
-- konkurence ze zahraničí nutí domácí firmy k efektivitě a inovacím,
-- spotřebitelé mají nižší ceny a větší výběr,
+- obchod bez cel a kvót vede ke specializaci podle komparativních výhod, a tím k vyšší produkci;
+- konkurence ze zahraničí nutí domácí firmy k efektivitě a inovacím;
+- spotřebitelé mají nižší ceny a větší výběr;
 - dnes ho prosazuje **Světová obchodní organizace (WTO)** a jednotný trh EU.
 
 **Protekcionismus** (ochrana domácího trhu):
 
-- **argumenty**: ochrana **začínajících odvětví** (F. List), ochrana pracovních míst, **národní bezpečnost** (potraviny, energie, zbrojní výroba), obrana proti **dumpingu** (prodeji pod náklady), příjem státního rozpočtu,
-- **podle toho, co chrání**: **degresivní** (upadající odvětví), **progresivní** (nová, rostoucí odvětví) a **agresivní** (má posílit domácí firmy v soutěži na cizích trzích),
-- **celní nástroje**: **clo** dovozní, vývozní a tranzitní; podle výpočtu **valorické** (procento z ceny), **specifické** (částka za jednotku) a **smíšené**,
+- **argumenty**: ochrana **začínajících odvětví** (F. List), ochrana pracovních míst, **národní bezpečnost** (potraviny, energie, zbrojní výroba), obrana proti **dumpingu** (prodeji pod náklady), příjem státního rozpočtu;
+- **podle toho, co chrání**: **degresivní** (upadající odvětví), **progresivní** (nová, rostoucí odvětví) a **agresivní** (má posílit domácí firmy v soutěži na cizích trzích);
+- **celní nástroje**: **clo** dovozní, vývozní a tranzitní; podle výpočtu **valorické** (procento z ceny), **specifické** (částka za jednotku) a **smíšené**;
 - **necelní nástroje**: **dovozní kvóty**, **embargo**, dovozní licence, technické a hygienické normy, **vývozní dotace**, zvýhodnění domácích firem ve veřejných zakázkách, dobrovolné omezení vývozu.
 
 → V praxi žádná země neuplatňuje ani čistý liberalismus, ani čistý protekcionismus. Liší se jen míra ochrany a odvětví, která chrání.
@@ -73,44 +73,44 @@ Modelový příklad dvou zemí (hodiny práce na jednotku, každá země má 4 0
 >
 > Nikdo nepracoval déle, a přesto je stolů o 75 víc.
 
-→ Obchod se vyplatí oběma, pokud se směnný poměr pohybuje mezi náklady obětované příležitosti obou zemí (zde mezi 12,5 a 20 stoly za auto).
+→ Obchod se vyplatí oběma, pokud se směnný poměr pohybuje mezi náklady obětované příležitosti obou zemí (otázka [1](01-ekonomie-jako-veda-vzacnost-vyrobni-faktory-a-hranice.md); zde mezi 12,5 a 20 stoly za auto).
 
 ## Důsledky mezinárodního obchodu na ekonomické procesy
 
 **Přínosy**:
 
-- **vyšší produkce a spotřeba** díky specializaci (víc statků ze stejných zdrojů),
-- **nižší ceny a větší výběr** pro spotřebitele,
-- **úspory z rozsahu** a přístup k větším trhům,
+- **vyšší produkce a spotřeba** díky specializaci (víc statků ze stejných zdrojů);
+- **nižší ceny a větší výběr** pro spotřebitele;
+- **úspory z rozsahu** a přístup k větším trhům;
 - **konkurence a přenos technologií**, příliv zahraničních investic.
 
 Cenu mění vývoz i dovoz, každý opačně. **Vývoz** domácí cenu zvedne: výrobci vyrábějí víc, domácí spotřebitelé kupují méně. **Dovoz** ji sníží: spotřeba roste, domácí výroba a zaměstnanost v odvětví klesají.
 
 **Rizika a náklady**:
 
-- **strukturální nezaměstnanost** v odvětvích, která dovoz vytlačí (textil, obuv),
-- **změna rozdělení důchodů**: vyhrávají exportní odvětví a spotřebitelé, prohrávají chránění výrobci,
-- **závislost na zahraničí**: přerušené dodavatelské řetězce (čipy 2021), dovoz energie,
-- **přenos hospodářského cyklu**: pokles poptávky v Německu se rychle projeví na českém průmyslu,
+- **strukturální nezaměstnanost** v odvětvích, která dovoz vytlačí (textil, obuv);
+- **změna rozdělení důchodů**: vyhrávají exportní odvětví a spotřebitelé, prohrávají chránění výrobci;
+- **závislost na zahraničí**: přerušené dodavatelské řetězce (čipy 2021), dovoz energie;
+- **přenos hospodářského cyklu**: pokles poptávky v Německu se rychle projeví na českém průmyslu;
 - vliv na **kurz**: přebytek obchodní bilance zvyšuje poptávku po domácí měně a vede k jejímu posilování.
 
 ## Vnější obchodní politika
 
 Vnější obchodní politika je soubor opatření, kterými stát ovlivňuje vývoz a dovoz.
 
-- **autonomní** (stát rozhoduje jednostranně: cla, kvóty, dotace) a **smluvní** (dvoustranné a mnohostranné dohody, pravidla WTO),
-- **stupně ekonomické integrace**: zóna volného obchodu (zrušená cla uvnitř) → celní unie (+ společný vnější celní sazebník) → společný trh (+ volný pohyb osob, služeb a kapitálu) → hospodářská a měnová unie (+ společná měna a měnová politika) → politická unie,
-- **Česko**: obchodní politika je **výlučnou pravomocí EU**. Platí společný celní sazebník vůči třetím zemím a dohody o volném obchodu, které uzavírá Evropská komise,
+- **autonomní** (stát rozhoduje jednostranně: cla, kvóty, dotace) a **smluvní** (dvoustranné a mnohostranné dohody, pravidla WTO);
+- **stupně ekonomické integrace**: zóna volného obchodu (zrušená cla uvnitř) → celní unie (+ společný vnější celní sazebník) → společný trh (+ volný pohyb osob, služeb a kapitálu) → hospodářská a měnová unie (+ společná měna a měnová politika) → politická unie;
+- **Česko**: obchodní politika je **výlučnou pravomocí EU**. Platí společný celní sazebník vůči třetím zemím a dohody o volném obchodu, které uzavírá Evropská komise;
 - **národní podpora vývozu**: agentura CzechBusiness (od 1. 8. 2026 spojení CzechTrade a CzechInvest), pojištění vývozních úvěrů (EGAP), ekonomická diplomacie.
 
 ## Vnější měnová politika
 
 Vnější měnová politika řídí vztah domácí měny k zahraničí. V ČR ji provádí **Česká národní banka** (podrobně otázka [20](20-mezinarodni-trh-penez-menove-kurzy-a-kurzove-rezimy.md)).
 
-- **kurzový režim**: pevný, plovoucí nebo řízený plovoucí kurz; ČR má od roku 1997 **řízený plovoucí kurz**,
-- **devizové intervence**: nákup nebo prodej deviz, například kurzový závazek 27 Kč/EUR v letech 2013 až 2017,
-- **směnitelnost měny a devizová regulace**: koruna je plně směnitelná, pohyb kapitálu se neomezuje,
-- **správa devizových rezerv** a mezinárodní spolupráce (MMF),
+- **kurzový režim**: pevný, plovoucí nebo řízený plovoucí kurz; ČR má od roku 1997 **řízený plovoucí kurz**;
+- **devizové intervence**: nákup nebo prodej deviz, například kurzový závazek 27 Kč/EUR v letech 2013 až 2017;
+- **směnitelnost měny a devizová regulace**: koruna je plně směnitelná, pohyb kapitálu se neomezuje;
+- **správa devizových rezerv** a mezinárodní spolupráce (MMF);
 - **vliv kurzu na obchod**: oslabení koruny zlevní vývoz a zdraží dovoz, takže čistý export obvykle roste; posílení působí opačně.
 
 ## Účinky zavedení cla

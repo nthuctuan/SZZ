@@ -18,8 +18,8 @@ Mezinárodní trh peněz je část mezinárodního finančního trhu, na které 
 
 Hlavní segmenty:
 
-- **mezibankovní trh depozit a úvěrů**: banky si navzájem půjčují v různých měnách na referenční sazby (v eurozóně €STR a EURIBOR, v ČR PRIBOR),
-- **krátkodobé cenné papíry**: státní pokladniční poukázky, směnky a depozitní certifikáty,
+- **mezibankovní trh depozit a úvěrů**: banky si navzájem půjčují v různých měnách na referenční sazby (v eurozóně €STR a EURIBOR, v ČR PRIBOR);
+- **krátkodobé cenné papíry**: státní pokladniční poukázky, směnky a depozitní certifikáty;
 - **devizový trh (FX, forex)**: směna měn, jádro celého trhu.
 
 Účastníci jsou obchodní banky (tvůrci trhu), centrální banky, nadnárodní firmy, investiční fondy, spekulanti a makléři. Obchoduje se nepřetržitě po celém světě. Podle BIS dosáhl obrat v dubnu 2025 asi 9,6 bilionu USD denně a dolar byl na jedné straně téměř 9 z 10 obchodů.
@@ -28,19 +28,19 @@ Hlavní segmenty:
 
 Základní pojmy:
 
-- **deviza**: bezhotovostní peníze v cizí měně (účty, platební příkazy), **valuta**: hotovost v cizí měně,
-- **promptní (spotový) obchod**: vypořádání do dvou pracovních dnů, **termínové obchody**: forward, swap, futures, opce, které slouží k zajištění i ke spekulaci,
-- **přímá kotace**: kolik domácí měny stojí jednotka cizí (24,4 Kč/EUR, v ČR běžná), **nepřímá kotace**: kolik cizí měny stojí jednotka domácí (0,041 EUR/Kč),
+- **deviza**: bezhotovostní peníze v cizí měně (účty, platební příkazy), **valuta**: hotovost v cizí měně;
+- **promptní (spotový) obchod**: vypořádání do dvou pracovních dnů, **termínové obchody**: forward, swap, futures, opce, které slouží k zajištění i ke spekulaci;
+- **přímá kotace**: kolik domácí měny stojí jednotka cizí (24,4 Kč/EUR, v ČR běžná), **nepřímá kotace**: kolik cizí měny stojí jednotka domácí (0,041 EUR/Kč);
 - **nákupní a prodejní kurz** banky a mezi nimi **střed**. Kurz ČNB se vyhlašuje každý pracovní den ve 14.30 jako informace pro účetnictví a statistiku.
 
 Na devizovém trhu se střetává **nabídka eur** (vývozci, zahraniční investoři, turisté v ČR) s **poptávkou po eurech** (dovozci, čeští investoři v zahraničí, výplata dividend). Rovnovážný kurz vyrovnává obě strany. Graf posunu nabídky je v otázce [17](17-platebni-bilance-jeji-struktura-a-vliv-na-kurz.md).
 
-> **Příklad: Tomáš si kurz zamkne.** Rakouské studio zaplatí za kuchyně 100 000 EUR až za tři měsíce. Tomáš si s bankou domluví forward na 24,50 Kč/EUR a ví, že dostane 2 450 000 Kč. Pokud koruna mezitím posílí na 23,50, ušetřil si ztrátu 100 000 Kč. Pokud oslabí na 25,50, o stejnou částku přijde, protože smlouvu musí splnit. Forward tedy nezaručuje lepší kurz, jen jistotu, se kterou se dá počítat cena zakázky.
+> **Příklad: Tomáš si kurz zamkne.** Rakouské studio zaplatí za kuchyně 100 000 EUR až za tři měsíce. Tomáš si s bankou domluví forward (otázka [25](../podnikani-a-finance/25-financni-system-financni-trhy-a-derivaty-v-podnikove-praxi.md) z okruhu Podnikání a finance) na 24,50 Kč/EUR a ví, že dostane 2 450 000 Kč. Pokud koruna mezitím posílí na 23,50, ušetřil si ztrátu 100 000 Kč. Pokud oslabí na 25,50, o stejnou částku přijde, protože smlouvu musí splnit. Forward tedy nezaručuje lepší kurz, jen jistotu, se kterou se dá počítat cena zakázky.
 
 ## Měnový kurz a jeho změny
 
 - **Nominální kurz** (e): tržní cena měny, např. 24,4 Kč/EUR.
-- **Reálný kurz**: R = e × P<sub>f</sub> / P<sub>d</sub>, kde P<sub>f</sub> je zahraniční a P<sub>d</sub> domácí cenová hladina. Ukazuje, zda je české zboží v zahraničí levné, nebo drahé. Roste-li inflace v ČR rychleji než v eurozóně, koruna reálně posiluje (R klesá), i když nominální kurz stojí.
+- **Reálný kurz**: $R = \frac{e \times P_{f}}{P_{d}}$, kde P<sub>f</sub> je zahraniční a P<sub>d</sub> domácí cenová hladina. Ukazuje, zda je české zboží v zahraničí levné, nebo drahé. Roste-li inflace v ČR rychleji než v eurozóně, koruna reálně posiluje (R klesá), i když nominální kurz stojí.
 - **Apreciace / depreciace**: tržní posílení / oslabení měny při plovoucím kurzu.
 - **Revalvace / devalvace**: úřední posílení / oslabení měny centrální bankou při pevném kurzu.
 
@@ -62,7 +62,7 @@ Kurzový režim určuje, jak moc smí centrální banka nebo vláda nechat kurz 
 | Měnová unie, převzetí cizí měny | země nemá vlastní měnu, kurz vůči partnerům neexistuje | eurozóna (21 zemí od roku 2026), Černá Hora s eurem |
 | Měnový výbor (currency board) | domácí měna je ze zákona plně kryta rezervou kotvy a pevně k ní vázána | Hongkong (7,8 HKD/USD), Bulharsko 1997–2025 |
 | Pevný kurz s fluktuačním pásmem | centrální banka vyhlásí paritu a pásmo a brání ho intervencemi | Dánsko v ERM II (±2,25 %), ČR 1991–1997 vůči koši DEM a USD |
-| Posuvný kurz (crawling peg) | parita se pravidelně posouvá, obvykle podle rozdílu inflací | některé rozvojové ekonomiky |
+| Posuvný kurz (*crawling peg*) | parita se pravidelně posouvá, obvykle podle rozdílu inflací | některé rozvojové ekonomiky |
 | Řízený floating | kurz určuje trh, centrální banka občas intervenuje proti výkyvům | ČR od roku 1997, kurzový závazek 27 Kč/EUR v letech 2013–2017 |
 | Volný floating | kurz určuje jen trh, intervence téměř nejsou | USA, eurozóna navenek, Japonsko |
 

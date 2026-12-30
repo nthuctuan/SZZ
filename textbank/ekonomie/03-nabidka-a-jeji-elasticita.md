@@ -16,8 +16,8 @@ V březnu 2020 chtěl respirátor každý a výrobci jich víc vyrobit nedokáza
 
 Nabídka se rozlišuje podle toho, koho zahrnuje:
 
-- **individuální**: nabídka jediného výrobce,
-- **dílčí (tržní)**: nabídka jednoho výrobku všemi jeho výrobci; vzniká součtem individuálních nabídek,
+- **individuální**: nabídka jediného výrobce;
+- **dílčí (tržní)**: nabídka jednoho výrobku všemi jeho výrobci; vzniká součtem individuálních nabídek;
 - **celková (agregátní)**: objem výroby všech výrobců v ekonomice v závislosti na cenové hladině; tou se zabývá makroekonomie.
 
 **Nabídková funkce** Q<sub>S</sub> = f(P), v lineární podobě Q<sub>S</sub> = c + d·P, ukazuje závislost nabízeného množství na ceně. Křivka má kladný sklon. Cena je nezávislá proměnná, množství závislá.
@@ -28,8 +28,8 @@ Stejně jako u poptávky (otázka [2](02-poptavka-a-jeji-elasticita.md)) je nutn
 
 **Zákon rostoucí nabídky** říká, že s rostoucí cenou nabízené množství roste a s klesající klesá, pokud se nic jiného nemění. Jde o **přímý** vztah. Má tři důvody, které na sebe navazují:
 
-1. **motivace**: prodávat za vyšší cenu je výhodnější, a tak se vyplatí vyrábět víc,
-2. **náklady**: vyšší výroba naráží na **zákon klesajících výnosů**, takže mezní náklady rostou (přesčasy, méně výkonné stroje, dražší suroviny); vyšší produkci firma nabídne jen za cenu, která tyto náklady pokryje,
+1. **motivace**: prodávat za vyšší cenu je výhodnější, a tak se vyplatí vyrábět víc;
+2. **náklady**: vyšší výroba naráží na **zákon klesajících výnosů**, takže mezní náklady rostou (přesčasy, méně výkonné stroje, dražší suroviny); vyšší produkci firma nabídne jen za cenu, která tyto náklady pokryje;
 3. **vstup a odchod firem**: vyšší cena přiláká do odvětví nové výrobce, nižší vytlačí ty nejméně efektivní.
 
 > **Příklad: pátá kuchyň v měsíci.** Modelová Truhlárna Dub vyrobí v jedné směně čtyři kuchyně měsíčně. Na pátou by truhláři museli zůstávat přes čas a za přesčas se platí příplatek. Práce na ní vyjde dráž než na prvních čtyřech, a proto ji Tomáš přijme jen od zákazníka, který zaplatí víc.
@@ -74,7 +74,7 @@ Rozlišení období nezávisí na kalendáři, ale na tom, které výrobní fakt
 
 **Cenová elasticita nabídky** měří, jak citlivě reaguje nabízené množství na změnu ceny:
 
-> E<sub>S</sub> = (ΔQ<sub>S</sub> / Q<sub>S</sub>) : (ΔP / P)
+$$E_{S} = \frac{\Delta Q_{S}}{Q_{S}} \mathbin{:} \frac{\Delta P}{P}$$
 
 Protože nabídka roste s cenou, je koeficient kladný. Mezi dvěma body se přesněji počítá oblouková (středová) elasticita.
 
@@ -90,14 +90,14 @@ Protože nabídka roste s cenou, je koeficient kladný. Mezi dvěma body se pře
 
 ## Faktory ovlivňující elasticitu nabídky
 
-- **čas**: nejdůležitější faktor; čím delší období, tím víc se dá výroba přizpůsobit,
-- **volná výrobní kapacita**: firma s rezervou zvýší výrobu snadno, firma na hraně kapacity ne,
-- **skladovatelnost a zásoby**: ze skladu lze nabídku rychle zvýšit; rychle se kazící zboží a služby, které nejde skladovat, mají nabídku neelastickou,
-- **cena, dostupnost a mobilita výrobních faktorů**: snadno dostupní pracovníci a materiál elasticitu zvyšují, nedostatek specialistů ji snižuje,
-- **možnost přeorientovat výrobu**: pekárna snadno přejde z rohlíků na chléb, a její nabídka je proto elastičtější,
-- **zaměnitelnost výrobních faktorů**: když lze chybějící lidi nahradit strojem nebo naopak, nabídka je elastičtější,
-- **náklady na rozšíření výroby**: prudce rostoucí mezní náklady elasticitu snižují,
-- **délka výrobního cyklu**: lesnictví, vinařství a výstavba mají dlouhý cyklus a neelastickou nabídku,
+- **čas**: nejdůležitější faktor; čím delší období, tím víc se dá výroba přizpůsobit;
+- **volná výrobní kapacita**: firma s rezervou zvýší výrobu snadno, firma na hraně kapacity ne;
+- **skladovatelnost a zásoby**: ze skladu lze nabídku rychle zvýšit; rychle se kazící zboží a služby, které nejde skladovat, mají nabídku neelastickou;
+- **cena, dostupnost a mobilita výrobních faktorů**: snadno dostupní pracovníci a materiál elasticitu zvyšují, nedostatek specialistů ji snižuje;
+- **možnost přeorientovat výrobu**: pekárna snadno přejde z rohlíků na chléb, a její nabídka je proto elastičtější;
+- **zaměnitelnost výrobních faktorů**: když lze chybějící lidi nahradit strojem nebo naopak, nabídka je elastičtější;
+- **náklady na rozšíření výroby**: prudce rostoucí mezní náklady elasticitu snižují;
+- **délka výrobního cyklu**: lesnictví, vinařství a výstavba mají dlouhý cyklus a neelastickou nabídku;
 - **konkurence a bariéry vstupu**: snadný vstup nových firem zvyšuje elasticitu v dlouhém období.
 
 > **Z praxe: byty v Praze.** Povolení a výstavba trvají roky a pozemků je málo. Když poptávka vzroste, třeba kvůli nízkým úrokům nebo přílivu obyvatel, developer nemůže příští měsíc postavit víc. Počet bytů se skoro nezmění a rostou hlavně ceny.

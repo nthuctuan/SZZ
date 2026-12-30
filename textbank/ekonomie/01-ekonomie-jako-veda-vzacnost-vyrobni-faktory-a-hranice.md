@@ -14,8 +14,8 @@ Rozšířená představa říká, že ekonomie je věda o penězích. Peníze js
 
 Klasické definice se liší slovy, ale všechny stojí na vzácnosti a volbě:
 
-- **Samuelson a Nordhaus**: ekonomie zkoumá, jak společnost užívá vzácné zdroje k výrobě užitečných statků a jak je rozděluje mezi různé skupiny lidí,
-- **Mankiw**: jak společnost hospodaří se svými vzácnými zdroji,
+- **Samuelson a Nordhaus**: ekonomie zkoumá, jak společnost užívá vzácné zdroje k výrobě užitečných statků a jak je rozděluje mezi různé skupiny lidí;
+- **Mankiw**: jak společnost hospodaří se svými vzácnými zdroji;
 - **Frank a Bernanke**: jak se lidé rozhodují v podmínkách vzácnosti a jak jejich volby ovlivní společnost.
 
 > **Poznámka: ekonomie a ekonomika.** Dvě podobná slova se často zaměňují. **Ekonomie** je věda. **Ekonomika** je hospodářství, tedy skutečnost, kterou věda zkoumá: česká ekonomika, ekonomika podniku. Ekonomii se učíme, v ekonomice žijeme.
@@ -28,7 +28,7 @@ Ekonomické výroky se dělí na dva druhy. **Pozitivní ekonomie** popisuje, ja
 
 Lidské potřeby rostou s každou uspokojenou potřebou, kdežto práce, půda, kapitál, čas i peníze jsou omezené. **Zákon vzácnosti** říká, že zdrojů není dost na uspokojení všech současných potřeb.
 
-- **vzácný (ekonomický) statek**: je ho méně, než by lidé chtěli, kdyby byl zadarmo, a proto má cenu,
+- **vzácný (ekonomický) statek**: je ho méně, než by lidé chtěli, kdyby byl zadarmo, a proto má cenu;
 - **volný statek**: je ho dost pro všechny, například vzduch.
 
 Vzácnost má dvě složky: **omezenost** a **užitečnost**. Písek na Sahaře nikdo nepotřebuje, takže vzácný není. Písek na stavbě v Praze vzácný je. Vzácnost se navíc mění: přírodní křemen dnes z velké části nahradí umělý, a tak ho nechybí tolik jako dřív.
@@ -45,7 +45,7 @@ Na ekonomiku se lze dívat zblízka nebo zdálky. Mikroekonomie zkoumá jednotli
 |---|---|---|
 | předmět | jednotlivé subjekty a oddělené trhy | ekonomika jako celek, agregované trhy |
 | subjekty | domácnosti, firmy, stát jako regulátor konkrétního trhu | sektory domácností, firem, vlády a zahraničí |
-| typické otázky | jak vzniká cena dubových desek, kolik má truhlárna vyrábět | proč roste HDP, co způsobuje inflaci a nezaměstnanost |
+| typické otázky | jak vzniká cena dubových desek, kolik má truhlárna vyrábět | proč roste HDP, co způsobuje inflaci a nezaměstnanost (otázky [15](15-mereni-makroekonomickych-velicin-narodni-ucetnictvi-hdp-a.md) a [16](16-inflace-a-nezamestnanost-jejich-mereni-typy-a-phillipsova.md)) |
 | veličiny | cena, množství, užitek, náklady, zisk | HDP, cenová hladina, nezaměstnanost, úroková míra |
 
 Makroekonomie pracuje s **agregáty**: když sečteme nabídky všech trhů v ekonomice, dostaneme agregátní nabídku. Obě části propojuje **ekonomický koloběh**. Domácnosti dodávají firmám práci, půdu a kapitál a dostávají mzdy, renty, úroky a zisky. Za ně pak nakupují zboží a služby od firem.
@@ -66,8 +66,8 @@ Skutečnost lépe popisuje **omezená racionalita** (H. Simon). Lidé mají omez
 
 Každá společnost, od pravěkého kmene po Evropskou unii, musí odpovědět na tři otázky:
 
-1. **co a kolik vyrábět**: jaké statky z omezených zdrojů, s ohledem na dnešní i budoucí potřeby,
-2. **jak vyrábět**: jakou technologií a kombinací zdrojů, aby výroba byla efektivní,
+1. **co a kolik vyrábět**: jaké statky z omezených zdrojů, s ohledem na dnešní i budoucí potřeby;
+2. **jak vyrábět**: jakou technologií a kombinací zdrojů, aby výroba byla efektivní;
 3. **pro koho vyrábět**: kdo dostane vyrobené statky a proč právě on.
 
 Způsob, jakým společnost na otázky odpovídá, se nazývá **ekonomický systém**. Nejlepší je ten, který odpoví nejefektivněji, tedy s nejvyšším užitkem z daných zdrojů.
@@ -76,7 +76,7 @@ Způsob, jakým společnost na otázky odpovídá, se nazývá **ekonomický sys
 |---|---|---|---|
 | zvykový (tradiční) | tradice a vůdce kmene | stabilita, jasné role | žádný pokrok, rozhodnutí závisí na jednotlivci |
 | příkazový (centrálně plánovaný) | politická elita přes závazný plán | rychlá mobilizace zdrojů při válce nebo pohromě | chybí informace a motivace, nedostatek zboží, plýtvání |
-| tržní | trh a zákony nabídky a poptávky | efektivní rozdělení zdrojů, motivace, inovace | externality, chybí sociální ohledy k těm, kdo pracovat nemohou, cykly |
+| tržní | trh a zákony nabídky a poptávky | efektivní rozdělení zdrojů, motivace, inovace | externality (otázka [10](10-externality-priciny-druhy-a-reseni.md)), chybí sociální ohledy k těm, kdo pracovat nemohou, cykly |
 | smíšený | trh doplněný státem | efektivita trhu i sociální cíle | riziko selhání státu, daně a byrokracie |
 
 Zvykový systém dnes přežívá u některých kmenů v Africe, centrální Austrálii nebo v Amazonii. Čistý příkazový ani čistý tržní systém v praxi téměř neexistují. Vyspělé ekonomiky jsou **smíšené** a liší se mírou zásahů státu: liberálnější model USA, sociálně tržní Německo, skandinávský model s vysokým přerozdělováním (otázka [14](14-pristupy-k-makroekonomicke-nerovnovaze-klasici-a-keynes.md)). 
@@ -106,9 +106,9 @@ V Truhlárně je prací osm zaměstnanců, půdou pozemek dílny a dubové dřev
 
 *Popis grafu:*
 
-- **body na křivce (B, C)** jsou efektivní; víc jednoho statku lze získat jen za cenu méně druhého,
-- **bod uvnitř (A)** znamená nevyužité zdroje, například nezaměstnanost v recesi nebo nedostatek odbytu,
-- **bod vně (D)** je s dnešními zdroji nedosažitelný, po ekonomickém růstu dosažitelný,
+- **body na křivce (B, C)** jsou efektivní; víc jednoho statku lze získat jen za cenu méně druhého;
+- **bod uvnitř (A)** znamená nevyužité zdroje, například nezaměstnanost v recesi nebo nedostatek odbytu;
+- **bod vně (D)** je s dnešními zdroji nedosažitelný, po ekonomickém růstu dosažitelný;
 - **posun z B do C** ukazuje náklady obětované příležitosti: víc statku X za cenu méně statku Y.
 
 Křivka je **vypouklá od počátku** kvůli **zákonu rostoucích nákladů obětované příležitosti**. Zdroje nejsou stejně vhodné pro oba statky. Když země vyrábí víc aut, přesune nejdřív lidi, kteří se k tomu hodí. Pak musí brát i ty, kteří by byli lepší jinde, a každé další auto ji stojí víc ostatních statků.

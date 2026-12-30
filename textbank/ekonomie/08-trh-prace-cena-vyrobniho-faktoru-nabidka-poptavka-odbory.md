@@ -16,10 +16,10 @@ Výrobní faktory se dělí na **primární**, které si člověk bere přímo z
 
 **Práce** je každá fyzická i duševní lidská činnost, kterou se tvoří statky a služby a která směřuje k získání důchodu. Její efektivnost měří **produktivita práce**, tedy produkce na pracovníka nebo na hodinu. Oproti jiným faktorům má práce svá specifika:
 
-- je **neoddělitelná od člověka**: nelze ji koupit, jen pronajmout na čas, a pracovník rozhoduje o intenzitě a kvalitě,
-- nabídku ovlivňují i **nepeněžní faktory**: pracovní podmínky, prestiž, kolektiv a smysl práce,
-- je **různorodá**: liší se kvalifikací a zkušenostmi, tedy **lidským kapitálem**,
-- nabídka reaguje pomalu, protože vyučit se trvá roky a lidé se stěhují neradi,
+- je **neoddělitelná od člověka**: nelze ji koupit, jen pronajmout na čas, a pracovník rozhoduje o intenzitě a kvalitě;
+- nabídku ovlivňují i **nepeněžní faktory**: pracovní podmínky, prestiž, kolektiv a smysl práce;
+- je **různorodá**: liší se kvalifikací a zkušenostmi, tedy **lidským kapitálem**;
+- nabídka reaguje pomalu, protože vyučit se trvá roky a lidé se stěhují neradi;
 - trh je silně **regulován**: zákoník práce, minimální mzda, kolektivní smlouvy, daně a pojistné.
 
 ## Cena výrobního faktoru
@@ -28,17 +28,17 @@ Cenou práce je **mzdová sazba** w, například v korunách za hodinu. Ve stát
 
 **Mzdové rozdíly** mají několik příčin:
 
-- **kompenzační rozdíly**: nebezpečná, nepříjemná nebo noční práce je placena lépe,
-- rozdíly v **lidském kapitálu**, tedy vzdělání a praxi,
-- výjimečné schopnosti sportovců a umělců, kteří pobírají **ekonomickou rentu**,
+- **kompenzační rozdíly**: nebezpečná, nepříjemná nebo noční práce je placena lépe;
+- rozdíly v **lidském kapitálu**, tedy vzdělání a praxi;
+- výjimečné schopnosti sportovců a umělců, kteří pobírají **ekonomickou rentu**;
 - nedokonalá mobilita a informace, diskriminace, síla odborů a regulace.
 
 ## Poptávka po práci
 
 Práci poptávají firmy a jejich poptávka je **odvozená**. Tomáš nechce truhláře kvůli nim samým, ale kvůli kuchyním, které prodá. Firma najímá další pracovníky, dokud jí přinesou víc, než stojí:
 
-- **mezní produkt práce** MP<sub>L</sub> říká, o kolik vzroste výstup po přijetí dalšího pracovníka; klesá podle zákona klesajících výnosů,
-- **příjem z mezního produktu práce** MRP<sub>L</sub> = MP<sub>L</sub> · MR, v dokonalé konkurenci MP<sub>L</sub> · P,
+- **mezní produkt práce** MP<sub>L</sub> říká, o kolik vzroste výstup po přijetí dalšího pracovníka; klesá podle zákona klesajících výnosů;
+- **příjem z mezního produktu práce** MRP<sub>L</sub> = MP<sub>L</sub> · MR, v dokonalé konkurenci MP<sub>L</sub> · P;
 - **mezní náklady na práci** MFC<sub>L</sub> se na dokonale konkurenčním trhu práce rovnají mzdové sazbě.
 
 Firma maximalizuje zisk, když platí **MRP<sub>L</sub> = MFC<sub>L</sub> = w**.
@@ -49,8 +49,8 @@ Křivka MRP<sub>L</sub> je tedy **individuální poptávkou firmy po práci** a 
 
 **Poptávku po práci posouvá** změna poptávky po výrobku a jeho ceny, změna produktivity, cena kapitálu a počet firem. Její **elasticitu** určuje několik okolností:
 
-- čím snáze lze práci nahradit kapitálem, tím je poptávka po práci elastičtější,
-- čím větší podíl tvoří mzdy na celkových nákladech, tím je poptávka elastičtější,
+- čím snáze lze práci nahradit kapitálem, tím je poptávka po práci elastičtější;
+- čím větší podíl tvoří mzdy na celkových nákladech, tím je poptávka elastičtější;
 - elastičtější je také při elastické poptávce po výrobku a v delším období.
 
 ## Individuální nabídka práce, substituční a důchodový efekt
@@ -59,7 +59,7 @@ Křivka MRP<sub>L</sub> je tedy **individuální poptávkou firmy po práci** a 
 
 **Růst mzdové sazby vyvolá dva protichůdné efekty:**
 
-- **substituční efekt**: vyšší mzda zdražuje volný čas, člověk ho nahrazuje prací a **nabízí víc práce**,
+- **substituční efekt**: vyšší mzda zdražuje volný čas, člověk ho nahrazuje prací a **nabízí víc práce**;
 - **důchodový efekt**: vyšší mzda zvyšuje reálný důchod; volný čas je normální statek, takže bohatší člověk si ho dopřeje víc a **nabízí méně práce**.
 
 Při nízkých mzdách převažuje substituční efekt a křivka roste. Od určité úrovně, v grafu bodu X, převáží důchodový efekt a křivka se **zakřivuje zpět**.
@@ -78,8 +78,8 @@ Mzda přitom není jediné hledisko. Rozhoduje i náročnost přípravy na povol
 
 Rovnovážná mzdová sazba w* a zaměstnanost L* vznikají v průsečíku tržní poptávky a nabídky práce. Skutečný trh se od modelu liší:
 
-- **monopson**, tedy jediný velký zaměstnavatel v regionu, platí mzdu nižší než MRP<sub>L</sub> a zaměstnává méně lidí,
-- **minimální mzda** nad rovnovážnou úrovní může u málo kvalifikovaných pracovníků vyvolat nezaměstnanost; v ČR činí od 1. 1. 2027 **24 900 Kč** měsíčně (148,30 Kč za hodinu) a odvozuje se z průměrné mzdy,
+- **monopson**, tedy jediný velký zaměstnavatel v regionu, platí mzdu nižší než MRP<sub>L</sub> a zaměstnává méně lidí;
+- **minimální mzda** nad rovnovážnou úrovní může u málo kvalifikovaných pracovníků vyvolat nezaměstnanost (otázka [16](16-inflace-a-nezamestnanost-jejich-mereni-typy-a-phillipsova.md)); v ČR činí od 1. 1. 2027 **24 900 Kč** měsíčně (148,30 Kč za hodinu) a odvozuje se z průměrné mzdy;
 - **mzdová rigidita**: smlouvy a **efektivní mzdy**, kdy firma platí víc, aby zvýšila motivaci a snížila fluktuaci.
 
 > **Z praxe: minimální mzda a rychlé občerstvení.** V dubnu 1992 zvýšil stát New Jersey minimální mzdu ze 4,25 na 5,05 dolaru za hodinu, sousední Pensylvánie ne. David Card a Alan Krueger porovnali 410 restaurací na obou stranách hranice a pokles zaměstnanosti v New Jersey nenašli. Jiní ekonomové z mzdových záznamů části restaurací naopak pokles spočítali. Spor ukazuje, že dopad závisí na tom, jak vysoko nad rovnováhou mzda je a zda mají zaměstnavatelé tržní sílu.
@@ -88,13 +88,13 @@ Rovnovážná mzdová sazba w* a zaměstnanost L* vznikají v průsečíku tržn
 
 ## Působení odborů na trhu práce
 
-**Odbory** jsou sdružení zaměstnanců, která usilují o vyšší mzdy, lepší pracovní podmínky a jistotu zaměstnání. Ekonomická teorie je chápe jako **monopol na straně nabídky práce**. Vyjednávají **kolektivní smlouvy** podnikové a vyššího stupně. Jejich cílem může být co nejvyšší celková mzda, ekonomická renta členů, nebo zaměstnanost. V ČR je největší Českomoravská konfederace odborových svazů a odborově organizovaná je zhruba desetina zaměstnanců.
+**Odbory** jsou sdružení zaměstnanců, která usilují o vyšší mzdy, lepší pracovní podmínky a jistotu zaměstnání. Ekonomická teorie je chápe jako **monopol na straně nabídky práce** (otázka [7](07-rovnovaha-firmy-v-nedokonale-konkurenci.md)). Vyjednávají **kolektivní smlouvy** podnikové a vyššího stupně. Jejich cílem může být co nejvyšší celková mzda, ekonomická renta členů, nebo zaměstnanost. V ČR je největší Českomoravská konfederace odborových svazů a odborově organizovaná je zhruba desetina zaměstnanců.
 
 **Způsoby, jak odbory zvyšují mzdy:**
 
-1. **kolektivní vyjednávání**: mzda nad rovnovážnou úrovní; firmy poptávají méně práce, nabídka vzroste a rozdíl tvoří **nezaměstnanost**,
-2. **omezení nabídky práce**: licence, dlouhá příprava, omezený přístup do profese, kratší pracovní doba; mzda roste, zaměstnanost klesá,
-3. **zvýšení poptávky po práci**: podpora poptávky po výrobcích odvětví, růst produktivity, lobbing za ochranu odvětví; roste mzda i zaměstnanost,
+1. **kolektivní vyjednávání**: mzda nad rovnovážnou úrovní; firmy poptávají méně práce, nabídka vzroste a rozdíl tvoří **nezaměstnanost**;
+2. **omezení nabídky práce**: licence, dlouhá příprava, omezený přístup do profese, kratší pracovní doba; mzda roste, zaměstnanost klesá;
+3. **zvýšení poptávky po práci**: podpora poptávky po výrobcích odvětví, růst produktivity, lobbing za ochranu odvětví; roste mzda i zaměstnanost;
 4. **proti monopsonu** vzniká **bilaterální monopol**: odbory mohou vyjednat mzdu bližší MRP<sub>L</sub> a zvýšit mzdu i zaměstnanost zároveň.
 
 > **Příklad: jediná továrna v údolí.** V modelovém údolí zaměstnává lidi jen jedna továrna. Další dělník jí přinese 240 Kč za hodinu, ale platí 180 Kč, protože lidé nemají kam odejít. Kdyby chtěla někoho přilákat, musela by přidat všem, a proto raději nenabírá. Odbory vyjednají jednotných 210 Kč. Nový člověk teď stojí stejně jako ostatní, továrna na něm pořád vydělá, a tak přijme další. Vzrostla mzda i zaměstnanost.

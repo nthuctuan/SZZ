@@ -16,9 +16,9 @@ Na poli u Říčan i na poli u Pelhřimova roste stejná pšenice. Hektar u Prah
 
 Půda má čtyři vlastnosti, které vysvětlují její chování na trhu:
 
-- **neměnné množství**: nabídka je dána přírodou a s cenou se nemění,
-- **nepřemístitelnost**: pole nelze přestěhovat blíž k městu, proto rozhoduje **poloha**,
-- **různá kvalita**: úrodnost, sklon nebo vybavení infrastrukturou se liší,
+- **neměnné množství**: nabídka je dána přírodou a s cenou se nemění;
+- **nepřemístitelnost**: pole nelze přestěhovat blíž k městu, proto rozhoduje **poloha**;
+- **různá kvalita**: úrodnost, sklon nebo vybavení infrastrukturou se liší;
 - **neopotřebovává se** při správném hospodaření, takže na rozdíl od stroje nepotřebuje odpisy.
 
 Půdu nemůže vlastnit každý. Vlastník má výhodu proti tomu, kdo ji nevlastní, a tato výhoda má podobu **pozemkové renty**, tedy důchodu plynoucího z vlastnictví půdy, například z pachtu nebo těžby surovin.
@@ -27,7 +27,7 @@ Půdu nemůže vlastnit každý. Vlastník má výhodu proti tomu, kdo ji nevlas
 
 Trh výrobních faktorů funguje obráceně než trh zboží: **domácnosti nabízejí**, **firmy poptávají**. Firma nechce půdu kvůli půdě, ale kvůli obilí, které na ní vypěstuje. Poptávka po faktoru je proto **odvozená** od poptávky po výrobcích. Firma najímá faktor, dokud jeho přínos stačí na cenu:
 
-> MRP = MFC
+$$\text{MRP} = \text{MFC}$$
 
 **Mezní příjem z produktu** (MRP) je příjem, který přinese dodatečná jednotka faktoru. **Mezní náklad na faktor** (MFC) je to, co za ni firma zaplatí. Stejné pravidlo platí pro práci (otázka [8](08-trh-prace-cena-vyrobniho-faktoru-nabidka-poptavka-odbory.md)), půdu i kapitál.
 
@@ -35,7 +35,7 @@ Trh výrobních faktorů funguje obráceně než trh zboží: **domácnosti nab�
 
 Příjem vlastníka faktoru se dělí na dvě části:
 
-- **transferová platba** je minimum, které vlastníka udrží v daném použití; odpovídá nákladu obětované příležitosti,
+- **transferová platba** je minimum, které vlastníka udrží v daném použití; odpovídá nákladu obětované příležitosti;
 - **ekonomická renta** je vše nad transferovou platbu.
 
 Když je nabídka faktoru zcela fixní, je celý jeho příjem **čistou ekonomickou rentou**.
@@ -52,7 +52,7 @@ Z grafu plyne, že **cenu půdy určuje poptávka**. U Prahy má půda hodnotně
 
 **Cena půdy** je současná hodnota všech budoucích rent. Protože renta plyne bez konce, platí vzorec **kapitalizace renty**:
 
-> P<sub>půdy</sub> = R / i
+$$P_{\text{půdy}} = \frac{R}{i}$$
 
 > **Výpočet: kolik stojí Janův hektar.** Jan dostává pachtovné 5 000 Kč za hektar ročně. Při úrokové míře 4 % je hektar podle modelu za 5 000 / 0,04 = **125 000 Kč**. Kdo by tuto částku uložil do banky, dostal by ročně stejných 5 000 Kč. Kdyby úroková míra klesla na 2 %, cena vzroste na 250 000 Kč, i když pole rodí pořád stejně.
 
@@ -64,8 +64,8 @@ Nízké úrokové sazby proto zdražují půdu i nemovitosti. Skutečné ceny b�
 
 **Kapitál** je **sekundární výrobní faktor**: je výsledkem předchozí hospodářské činnosti a slouží k další výrobě. Zvyšuje produktivitu práce a společenský blahobyt. Kdo ho vytváří, vzdává se dnešní spotřeby v naději na vyšší příjem v budoucnu. Rozlišují se tři formy:
 
-- **kapitálové statky**: **fixní kapitál** (stroje, budovy) slouží více cyklům a opotřebovává se postupně, **oběžný kapitál** (materiál) se spotřebuje najednou,
-- **peněžní kapitál**: úspory nabídnuté k zapůjčení,
+- **kapitálové statky**: **fixní kapitál** (stroje, budovy) slouží více cyklům a opotřebovává se postupně, **oběžný kapitál** (materiál) se spotřebuje najednou;
+- **peněžní kapitál**: úspory nabídnuté k zapůjčení;
 - **finanční kapitál**: cenné papíry, akcie a dluhopisy.
 
 > **Poznámka: kapitál v účetnictví.** Ekonom kapitálem myslí stroje, budovy a úspory. Účetní tím slovem označuje zdroje, ze kterých firma majetek zaplatila, tedy **vlastní** a **cizí kapitál**. Tomášova frézka je pro ekonoma kapitál, pro účetního majetek krytý úvěrem.
@@ -78,13 +78,13 @@ Nízké úrokové sazby proto zdražují půdu i nemovitosti. Skutečné ceny b�
 
 Peníze v čase převádí **budoucí hodnota** pomocí úročitele a **současná hodnota** pomocí odúročitele:
 
-> FV = S<sub>0</sub> · (1 + i)<sup>n</sup>        PV = S<sub>n</sub> / (1 + i)<sup>n</sup>
+$$\text{FV} = S_{0} \cdot {\left( 1 + i \right)}^{n} \qquad \text{PV} = \frac{S_{n}}{{\left( 1 + i \right)}^{n}}$$
 
 **Poptávku po kapitálu** tvoří firmy. Firma poptává kapitál, dokud **mezní příjem z produktu kapitálu** převyšuje jeho cenu, tedy úrokovou míru. S rostoucím množstvím kapitálu výnosy klesají, a proto je poptávka klesající: **čím vyšší úrok, tím méně investic**.
 
-> **Výpočet: druhá frézka pro Truhlárnu.** Tomáš Dub z modelové Truhlárny zvažuje druhou CNC frézku za **2 mil. Kč**. Deset let by přinášela 300 000 Kč čistého výnosu ročně, protože odstraní úzké místo. Rozhodne **současná hodnota** výnosů:
-> - při úroku 5 % je 2,32 mil. Kč, o 0,32 mil. víc než cena, koupit,
-> - při 8 % je 2,01 mil. Kč, na hraně,
+> **Výpočet: druhá frézka pro Truhlárnu.** Tomáš Dub z modelové Truhlárny zvažuje druhou CNC frézku za **2 mil. Kč**. Deset let by přinášela 300 000 Kč čistého výnosu ročně, protože odstraní úzké místo. Rozhodne **současná hodnota** výnosů (otázka [29](../podnikani-a-finance/29-investicni-rozhodovani-casova-hodnota-penez-riziko-a.md) z okruhu Podnikání a finance):
+> - při úroku 5 % je 2,32 mil. Kč, o 0,32 mil. víc než cena, koupit;
+> - při 8 % je 2,01 mil. Kč, na hraně;
 > - při 10 % je 1,84 mil. Kč, nekupovat.
 
 → Stejný stroj se stejnými výnosy se při nízkém úroku vyplatí a při vysokém ne. Proto centrální banka zvýšením sazeb brzdí investice a jejich snížením je povzbuzuje.

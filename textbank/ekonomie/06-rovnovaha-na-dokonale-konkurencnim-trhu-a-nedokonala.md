@@ -14,10 +14,10 @@ Na trhu stojí vedle sebe deset sadařů se stejnými jablky. Kdo by chtěl o ko
 
 **Dokonalá konkurence** je teoretický koncept, který v praxi nelze plně dosáhnout. Stojí na těchto předpokladech:
 
-- na trhu působí **mnoho malých výrobců** a kupujících a produkce jednoho je tak malá, že cenu neovlivní,
-- produkt je **homogenní**, jablko jako jablko,
-- **vstup a výstup** z trhu jsou volné,
-- všichni mají **dokonalé informace**,
+- na trhu působí **mnoho malých výrobců** a kupujících a produkce jednoho je tak malá, že cenu neovlivní;
+- produkt je **homogenní**, jablko jako jablko;
+- **vstup a výstup** z trhu jsou volné;
+- všichni mají **dokonalé informace**;
 - cenu stanoví jen trh, spotřebitelé maximalizují užitek a výrobci zisk.
 
 Skutečné trhy takové nejsou. Firmy rostou a vznikají oligopoly a monopoly, lidé nemají stejné informace a existují bariéry vstupu. Nejblíž mu jsou trhy zemědělských plodin nebo místní pekaři. Model slouží jako **měřítko**, se kterým se porovnávají skutečné trhy.
@@ -28,7 +28,7 @@ Skutečné trhy takové nejsou. Firmy rostou a vznikají oligopoly a monopoly, l
 
 **Tržní rovnováha** je stav, kdy jsou síly nabídky a poptávky vyrovnané. Nabízené množství se rovná poptávanému (Q<sub>S</sub> = Q<sub>D</sub>) v rovnovážném bodě E. Cena, která tuto rovnost navozuje, je **rovnovážná cena**. Trh se vyčistí a nikdo nemá důvod měnit chování.
 
-- při ceně **nad** rovnováhou vzniká **přebytek** a prodávající cenu snižují,
+- při ceně **nad** rovnováhou vzniká **přebytek** a prodávající cenu snižují;
 - při ceně **pod** rovnováhou vzniká **nedostatek** a cena roste.
 
 > **Výpočet: rovnováha a cenový strop.** Poptávka po jablkách je Q<sub>D</sub> = 100 − 2P a nabídka Q<sub>S</sub> = 10 + P (tuny, Kč za kg). Rovnost 100 − 2P = 10 + P platí při ceně 30 Kč a prodá se 40 tun. Kdyby stát nařídil nejvýš 20 Kč, lidé by chtěli 60 tun, ale sadaři by dodali jen 30. Chybělo by 30 tun jablek.
@@ -47,7 +47,7 @@ Když stát cenu omezí, trh se tedy nevyčistí. **Cenový strop** pod rovnová
 
 **V dlouhém období** se uplatní volný vstup. Ekonomický zisk láká **nové firmy**, tržní nabídka roste a cena klesá, dokud zisk nezmizí. Při ztrátě firmy odcházejí, nabídka klesá a cena roste. Výsledkem je dlouhodobá rovnováha:
 
-> P = MR = MC = min AC
+$$P = \text{MR} = \text{MC} = \text{min AC}$$
 
 Firmy mají **nulový ekonomický zisk**, tedy **normální zisk**. Pokryjí všechny náklady včetně ušlých příležitostí a jejich účetní zisk je přitom kladný. 
 
@@ -61,7 +61,7 @@ Firmy mají **nulový ekonomický zisk**, tedy **normální zisk**. Pokryjí vš
 
 Dokonalá konkurence přináší dva druhy efektivnosti:
 
-- **výrobní efektivnost**: statky se vyrábějí s **nejnižšími dlouhodobými průměrnými náklady** (P = min LAC); konkurence vytlačí firmy, které vyrábějí draze,
+- **výrobní efektivnost**: statky se vyrábějí s **nejnižšími dlouhodobými průměrnými náklady** (P = min LAC); konkurence vytlačí firmy, které vyrábějí draze;
 - **alokační efektivnost**: vyrábí se právě tolik, kolik si společnost cení (**P = MC**); cena, kterou spotřebitel zaplatí za poslední kus, se rovná nákladům na jeho výrobu a součet přebytků spotřebitelů a výrobců je maximální.
 
 Trh tak dosahuje **Paretovy efektivnosti**. Nikomu nelze přilepšit, aniž by se jinému přihoršilo. Praktický závěr zní: kdo chce efektivní trh, neměl by zbytečně bránit novým firmám ve vstupu a zákazníkům v přístupu k informacím.
@@ -88,10 +88,10 @@ Rovnováha není trvalý stav. V realitě se podmínky trhu neustále mění a r
 
 **Nedokonalá konkurence** nastává, když neplatí aspoň jeden předpoklad dokonalé konkurence. Řadí se proto k tržním selháním. Znaky:
 
-- produkt je **diferencovaný**,
-- firma má **tržní sílu** a cenu ovlivňuje, je **tvůrcem ceny**,
-- čelí klesající poptávce, a proto je mezní příjem nižší než cena,
-- vyrábí, kde MR = MC, ale účtuje cenu vyšší než mezní náklady a vyrábí méně než v dokonalé konkurenci; vzniká **ztráta mrtvé váhy**,
+- produkt je **diferencovaný**;
+- firma má **tržní sílu** a cenu ovlivňuje, je **tvůrcem ceny**;
+- čelí klesající poptávce, a proto je mezní příjem nižší než cena;
+- vyrábí, kde MR = MC, ale účtuje cenu vyšší než mezní náklady a vyrábí méně než v dokonalé konkurenci; vzniká **ztráta mrtvé váhy**;
 - může mít ekonomický zisk i v dlouhém období, když je vstup omezený.
 
 | Forma | Počet firem | Produkt | Bariéry vstupu | Příklad v ČR |
@@ -104,13 +104,13 @@ Monopolistická konkurence má k dokonalé konkurenci nejblíž. Modelová Truhl
 
 ## Hlavní příčiny vzniku nedokonalé konkurence
 
-1. **úspory z rozsahu**: když průměrné náklady klesají v celém rozsahu poptávky, je nejlevnější jediný výrobce, tedy **přirozený monopol** (sítě pro elektřinu, vodu, železnici),
-2. **kontrola vzácných zdrojů**: suroviny, výhodná lokalita,
-3. **právní bariéry a státní zásahy**: patenty, ochranné známky, licence, koncese, státní monopoly,
-4. **vysoké počáteční a utopené náklady**: letecký průmysl, telekomunikace,
-5. **diferenciace produktu**, značka a věrnost zákazníků, což je případ Applu,
-6. **síťové efekty**: produkt má větší hodnotu, čím víc lidí ho používá,
-7. **nedokonalé informace**: zákazník nezná všechny nabídky a jejich hledání ho stojí čas,
+1. **úspory z rozsahu**: když průměrné náklady klesají v celém rozsahu poptávky, je nejlevnější jediný výrobce, tedy **přirozený monopol** (sítě pro elektřinu, vodu, železnici);
+2. **kontrola vzácných zdrojů**: suroviny, výhodná lokalita;
+3. **právní bariéry a státní zásahy**: patenty, ochranné známky, licence, koncese, státní monopoly;
+4. **vysoké počáteční a utopené náklady**: letecký průmysl, telekomunikace;
+5. **diferenciace produktu**, značka a věrnost zákazníků, což je případ Applu;
+6. **síťové efekty**: produkt má větší hodnotu, čím víc lidí ho používá;
+7. **nedokonalé informace**: zákazník nezná všechny nabídky a jejich hledání ho stojí čas;
 8. **strategické chování**: fúze, kartely, exkluzivní smlouvy.
 
 Proti zneužívání tržní síly působí **Úřad pro ochranu hospodářské soutěže** a Evropská komise. Přirozené monopoly cenově reguluje **Energetický regulační úřad**.

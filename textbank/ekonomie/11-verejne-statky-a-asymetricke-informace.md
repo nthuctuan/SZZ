@@ -14,7 +14,7 @@ Petra z modelové obce u řeky má každých pár let vodu ve sklepě. Hráz by 
 
 **Soukromý statek**, například jablko, je **rivalitní** (co sním já, nesní nikdo jiný) a **vylučitelný** (kdo nezaplatí, nedostane). **Čistý veřejný statek** má oba znaky opačně:
 
-- **nerivalita (nezmenšitelnost)**: spotřeba jednoho nesnižuje spotřebu ostatních; mezní náklad na dalšího spotřebitele je **nulový**. Hráz chrání Petru stejně, ať v obci žije 3 000, nebo 3 001 domácností,
+- **nerivalita (nezmenšitelnost)**: spotřeba jednoho nesnižuje spotřebu ostatních; mezní náklad na dalšího spotřebitele je **nulový**. Hráz chrání Petru stejně, ať v obci žije 3 000, nebo 3 001 domácností;
 - **nevylučitelnost**: vyloučit neplatiče je nemožné nebo neúměrně drahé. Hráz nelze postavit tak, aby chránila jen ty, kdo přispěli.
 
 Podle kombinace obou znaků rozlišujeme čtyři druhy statků:
@@ -32,7 +32,7 @@ U **společných zdrojů** hrozí **tragédie obecní pastviny**: každý je vyu
 
 ## Teorém černého pasažéra: proč trh veřejný statek nevyrobí
 
-**Černý pasažér** (free rider) je ten, kdo statek užívá, ale nezaplatí. U veřejného statku je to **racionální** chování: pokud hráz postaví ostatní, ochrání i mě; pokud ji nepostaví, můj příspěvek nic nezmění. Každý proto **skrývá své skutečné preference** a tvrdí, že o statek nestojí.
+**Černý pasažér** (*free rider*) je ten, kdo statek užívá, ale nezaplatí. U veřejného statku je to **racionální** chování: pokud hráz postaví ostatní, ochrání i mě; pokud ji nepostaví, můj příspěvek nic nezmění. Každý proto **skrývá své skutečné preference** a tvrdí, že o statek nestojí.
 
 Důsledek je teorém černého pasažéra: **trh veřejný statek nevyrobí vůbec, nebo ho vyrobí méně, než je společensky žádoucí**, přestože by si ho všichni přáli.
 
@@ -44,7 +44,7 @@ Důsledek je teorém černého pasažéra: **trh veřejný statek nevyrobí vůb
 
 U soukromého statku každý kupuje jiné jablko, a tržní poptávku proto dostaneme **vodorovným součtem** individuálních poptávek (sčítáme množství při dané ceně). Veřejný statek ale spotřebují všichni **současně ve stejném množství**. Společenskou hodnotu proto dostaneme **svislým součtem**: sčítáme mezní užitky všech spotřebitelů při daném množství. Efektivní množství veřejného statku splňuje **Samuelsonovu podmínku**:
 
-> MU<sub>A</sub> + MU<sub>B</sub> + MU<sub>C</sub> + … = MC
+$${\text{MU}}_{A} + {\text{MU}}_{B} + {\text{MU}}_{C} + \dots = \text{MC}$$
 
 ![Svislý součet poptávek po veřejném statku](../../assets/grafy/Eko_11_verejny_statek.png)
 
@@ -52,8 +52,8 @@ U soukromého statku každý kupuje jiné jablko, a tržní poptávku proto dost
 
 Potíž je v tom, že stát skutečné mezní užitky nezná, protože je lidé kvůli problému černého pasažéra neprozradí. V praxi se proto o veřejných statcích rozhoduje:
 
-- **hlasováním** a přes zvolené zástupce; při většinovém hlasování často rozhoduje **mediánový volič**,
-- **analýzou nákladů a přínosů** (cost-benefit analysis), která převádí přínosy, třeba ušetřené škody z povodní, na peníze,
+- **hlasováním** a přes zvolené zástupce; při většinovém hlasování často rozhoduje **mediánový volič**;
+- **analýzou nákladů a přínosů** (*cost-benefit analysis*), která převádí přínosy, třeba ušetřené škody z povodní, na peníze;
 - veřejnými konzultacemi a **participativními rozpočty**.
 
 Ani politický proces není dokonalý: mohou převážit zájmové skupiny, výměna hlasů nebo krátkodobé volební zájmy. To je **selhání vlády** (otázka [12](12-pusobeni-statu-na-mikroekonomicke-subjekty.md)).
@@ -64,7 +64,7 @@ Ani politický proces není dokonalý: mohou převážit zájmové skupiny, vým
 
 ## Nepříznivý výběr: špatné vytlačuje dobré
 
-**Nepříznivý výběr** (adverse selection) vzniká **před uzavřením smlouvy** kvůli **skryté vlastnosti**: méně žádoucí subjekty se směny účastní víc než žádoucí. Akerlof ho popsal na **trhu „citronů“** (ojetin s vadou).
+**Nepříznivý výběr** (*adverse selection*) vzniká **před uzavřením smlouvy** kvůli **skryté vlastnosti**: méně žádoucí subjekty se směny účastní víc než žádoucí. Akerlof ho popsal na **trhu „citronů“** (ojetin s vadou).
 
 > **Výpočet: proč z bazaru zmizí dobré Octavie.** Polovina vozů je dobrých a má hodnotu 200 000 Kč, polovina vadných má hodnotu 100 000 Kč. Petra je nerozezná, a nabídne proto průměr 150 000 Kč. Majitelé dobrých aut za tolik neprodají a stáhnou se. Zbudou vadná, cena klesne ke 100 000 Kč a trh s dobrými ojetinami se rozpadne, i když by si je kupci rádi koupili.
 
@@ -72,9 +72,9 @@ Ani politický proces není dokonalý: mohou převážit zájmové skupiny, vým
 
 **Řešení** nepříznivého výběru:
 
-- **signalizace**: informovanější strana prokáže kvalitu, například **záruka**, značka, servisní knížka, certifikovaná ojetina; u práce **vzdělání** jako signál schopností (Spence),
-- **prověřování (screening)**: méně informovaná strana si informace zjistí, například nezávislá prohlídka auta, výpis z registru vozidel, zdravotní dotazník pojišťovny, prověrka bonity banky,
-- **reputace a recenze**: prodejce, který chce prodávat dlouhodobě, nemůže podvádět,
+- **signalizace**: informovanější strana prokáže kvalitu, například **záruka**, značka, servisní knížka, certifikovaná ojetina; u práce **vzdělání** jako signál schopností (Spence);
+- **prověřování (screening)**: méně informovaná strana si informace zjistí, například nezávislá prohlídka auta, výpis z registru vozidel, zdravotní dotazník pojišťovny, prověrka bonity banky;
+- **reputace a recenze**: prodejce, který chce prodávat dlouhodobě, nemůže podvádět;
 - **povinné pojištění a regulace**: povinné ručení nebo veřejné zdravotní pojištění, ve kterém nemohou zdraví odejít, a zákazy klamání (stáčení tachometru).
 
 ## Morální hazard: když riziko nese někdo jiný
@@ -87,9 +87,9 @@ Totéž platí ve vztahu **principála a agenta**: zaměstnanec může pracovat 
 
 **Řešení** morálního hazardu:
 
-- **spoluúčast** a **bonus-malus** v pojištění, aby část škody nesl pojištěný,
-- **kontrola a monitoring** (výkazy, kamery, audity),
-- **motivace výkonem**: odměny podle výsledků, podíly a akcie pro manažery,
+- **spoluúčast** a **bonus-malus** v pojištění, aby část škody nesl pojištěný;
+- **kontrola a monitoring** (výkazy, kamery, audity);
+- **motivace výkonem**: odměny podle výsledků, podíly a akcie pro manažery;
 - **regulace**: kapitálové požadavky na banky a dohled centrální banky.
 
 > **Příklad: prémie v modelové Truhlárně.** Když Tomáš Dub platil truhláře jen časovou mzdou, zakázky se protahovaly a on nemohl stát u každého ponku. Zavedl proto pevnou mzdu s prémií za zakázku hotovou včas a bez reklamace. Kontrolovat už musí jen výsledek.

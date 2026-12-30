@@ -106,7 +106,7 @@ Křivka je základem **ekonomie strany nabídky** (Reaganova daňová reforma v 
 
 **Lorenzova křivka** ukazuje, jaký kumulativní podíl důchodů připadá na kumulativní podíl obyvatel seřazených od nejchudších. Při dokonalé rovnosti je to úhlopříčka (20 % lidí má 20 % důchodů). Čím víc je křivka prohnutá, tím větší je nerovnost.
 
-- **Giniho koeficient** = A / (A + B), kde A je plocha mezi úhlopříčkou a Lorenzovou křivkou a B plocha pod křivkou. Nabývá hodnot **0** (všichni mají stejně) až **1** (vše má jeden člověk), často se uvádí v procentech.
+- **Giniho koeficient** $= \frac{A}{A + B}$, kde A je plocha mezi úhlopříčkou a Lorenzovou křivkou a B plocha pod křivkou. Nabývá hodnot **0** (všichni mají stejně) až **1** (vše má jeden člověk), často se uvádí v procentech.
 - **Hodnoty**: ČR **0,24** (EU-SILC 2025), tedy jedna z nejnižších nerovností v EU. Průměr EU byl 0,29, USA kolem 0,39, Jihoafrická republika přes 0,6.
 - **Další ukazatele**: **kvintilový poměr S80/S20** (kolikrát vyšší důchod má nejbohatší pětina proti nejchudší) a decilový poměr.
 - **Vliv fiskální politiky**: progresivní daně a transfery snižují Giniho koeficient. Porovnání nerovnosti před a po zdanění a transferech měří sílu redistribuce.

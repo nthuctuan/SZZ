@@ -14,9 +14,9 @@ V supermarketu stojí kukuřice na popcorn pár korun, v kině za porci popcornu
 
 Dokonalá konkurence (otázka [6](06-rovnovaha-na-dokonale-konkurencnim-trhu-a-nedokonala.md)) stojí na čtyřech předpokladech: mnoho firem, stejný produkt, volný vstup a dokonalé informace. Nedokonalá konkurence vzniká, jakmile se poruší kterýkoli z nich. Znaky lze proto číst jako zdroje tržní síly:
 
-- **málo prodávajících**: jeden, několik, nebo jeden velký mezi mnoha malými,
-- **diferencovaný produkt**: značka, kvalita, design, místo, služby; i tatranky se liší obalem a chutí; zákazník nepovažuje výrobky za dokonalé náhrady, takže firma o všechny nepřijde, když zdraží,
-- **bariéry vstupu**: úspory z rozsahu, vysoké počáteční investice, patenty, kontrola surovin, síťové efekty,
+- **málo prodávajících**: jeden, několik, nebo jeden velký mezi mnoha malými;
+- **diferencovaný produkt**: značka, kvalita, design, místo, služby; i tatranky se liší obalem a chutí; zákazník nepovažuje výrobky za dokonalé náhrady, takže firma o všechny nepřijde, když zdraží;
+- **bariéry vstupu**: úspory z rozsahu, vysoké počáteční investice, patenty, kontrola surovin, síťové efekty;
 - **nedokonalé informace**: zákazník nezná všechny ceny a hledání ho stojí čas.
 
 Důsledek je společný. Firma čelí **klesající poptávkové křivce** a může stanovit cenu svého produktu. Chce-li ale prodat víc, musí zlevnit všechny kusy, ne jen ten poslední.
@@ -29,7 +29,7 @@ Firma je v rovnováze, když vyrábí objem, při kterém maximalizuje zisk, ted
 
 Proto platí **MR < P** a křivka mezního příjmu klesá rychleji než křivka poptávky.
 
-Souvisí to s elasticitou. Je-li poptávka elastická, zlevnění zvýší prodej o víc procent, než klesla cena, a celkový příjem roste. Je-li neelastická, celkový příjem při zlevnění klesá. Firma s tržní silou proto vždy vyrábí v **elastické části poptávky**.
+Souvisí to s elasticitou (otázka [2](02-poptavka-a-jeji-elasticita.md)). Je-li poptávka elastická, zlevnění zvýší prodej o víc procent, než klesla cena, a celkový příjem roste. Je-li neelastická, celkový příjem při zlevnění klesá. Firma s tržní silou proto vždy vyrábí v **elastické části poptávky**.
 
 **Pravidlo rovnováhy** je pro všechny firmy stejné: vyrábět, dokud další kus přináší víc, než stojí. Firma v dokonalé konkurenci má P = MR, a končí proto na P = MC. Firma s tržní silou si v bodě MR = MC přečte z poptávkové křivky nejvyšší cenu, kterou za toto množství zákazníci zaplatí. Ta je vždy **vyšší než mezní náklady**.
 
@@ -37,14 +37,14 @@ Souvisí to s elasticitou. Je-li poptávka elastická, zlevnění zvýší prode
 
 **Monopol** je jediný prodávající produktu bez blízkých náhrad, chráněný vysokými bariérami vstupu. Monopoly mají čtyři typické zdroje:
 
-- **přirozený monopol**: úspory z rozsahu jsou tak velké, že trh nejlevněji obslouží jediná firma; dvě souběžné sítě vodovodů by byly plýtvání,
-- **zákonný monopol**: stát udělí výhradní právo (licence, koncese, patent),
-- **kontrola nenahraditelného zdroje**: suroviny, technologie, know-how,
+- **přirozený monopol**: úspory z rozsahu jsou tak velké, že trh nejlevněji obslouží jediná firma; dvě souběžné sítě vodovodů by byly plýtvání;
+- **zákonný monopol**: stát udělí výhradní právo (licence, koncese, patent);
+- **kontrola nenahraditelného zdroje**: suroviny, technologie, know-how;
 - **síťové efekty**: služba má tím větší hodnotu, čím víc lidí ji používá.
 
 **Rovnováha monopolu:** vyrábí množství Q<sub>m</sub>, kde MR = MC, a účtuje cenu P<sub>m</sub> z poptávkové křivky. Je-li cena nad průměrnými náklady, dosahuje **ekonomického zisku**. Protože bariéry brání vstupu konkurentů, může zisk trvat i v dlouhém období. Ohrozit ho mohou substituty nebo otevření trhu. Stát monopoly obvykle reguluje, aby omezil jejich neefektivnost.
 
-Monopol si ale nemůže účtovat jakoukoli cenu, protože je omezen poptávkou. Jeho sílu měří **Lernerův index** L = (P − MC) / P. U popcornu za 150 Kč, jehož výroba stojí řekněme 15 Kč, vychází 0,9. Čím méně náhrad, tím méně elastická poptávka a tím vyšší přirážka nad mezní náklady.
+Monopol si ale nemůže účtovat jakoukoli cenu, protože je omezen poptávkou. Jeho sílu měří **Lernerův index** $L = \frac{P - \text{MC}}{P}$. U popcornu za 150 Kč, jehož výroba stojí řekněme 15 Kč, vychází 0,9. Čím méně náhrad, tím méně elastická poptávka a tím vyšší přirážka nad mezní náklady.
 
 **Cenová diskriminace** je typické využití monopolní síly: různým skupinám různé ceny za tentýž produkt. Patří sem studentské vstupné nebo letenky dražší těsně před odletem. Funguje, když firma rozliší skupiny podle elasticity a zabrání přeprodeji.
 
@@ -58,9 +58,9 @@ Monopol si ale nemůže účtovat jakoukoli cenu, protože je omezen poptávkou.
 
 Modely chování oligopolu:
 
-- **smluvní oligopol a kartel**: firmy se tajně dohodnou na cenách, kvótách nebo rozdělení trhu a chovají se jako jeden monopol; dohoda je zakázaná a nestabilní, protože každý člen má motiv tajně zlevnit,
-- **oligopol s dominantní firmou**: silná firma přenechá část trhu slabším konkurentům a ve své části se chová jako monopol; menší firmy tvoří **konkurenční lem** a přebírají její ceny (**cenové vůdcovství**),
-- **zalomená poptávková křivka**: konkurenti zlevnění následují, zdražení ne; výsledkem jsou ceny, které se mění jen zřídka,
+- **smluvní oligopol a kartel**: firmy se tajně dohodnou na cenách, kvótách nebo rozdělení trhu a chovají se jako jeden monopol; dohoda je zakázaná a nestabilní, protože každý člen má motiv tajně zlevnit;
+- **oligopol s dominantní firmou**: silná firma přenechá část trhu slabším konkurentům a ve své části se chová jako monopol; menší firmy tvoří **konkurenční lem** a přebírají její ceny (**cenové vůdcovství**);
+- **zalomená poptávková křivka**: konkurenti zlevnění následují, zdražení ne; výsledkem jsou ceny, které se mění jen zřídka;
 - **teorie her**: vězňovo dilema vysvětluje, proč firmy skončí v cenové válce, i když by si spoluprací polepšily.
 
 > **Příklad: dvě pumpy u silnice.** Když obě drží vysokou cenu, vydělá každá 100 000 Kč měsíčně. Jedna v noci zlevní, přetáhne řidiče a vydělá 150 000 Kč, druhé zbude 40 000 Kč. Ta proto ráno zlevní také a obě skončí na 70 000 Kč. Každá se rozhodla rozumně, a přesto jsou na tom hůř, než kdyby zůstaly u původní ceny. To je vězňovo dilema.
@@ -75,7 +75,7 @@ Proto oligopolisté raději soupeří **necenově**: reklamou, inovacemi a věrn
 
 > **Poznámka: podobný název, jiný trh.** Monopol je jediná firma bez blízkých náhrad. Monopolistická konkurence má firem mnoho a každá je „monopolem“ jen na svou vlastní verzi výrobku. Jen jedna kavárna má tuhle kávu a tenhle výhled, ale vedle je pět dalších.
 
-- **v krátkém období** se firma chová jako malý monopolista (MR = MC) a může mít ekonomický zisk,
+- **v krátkém období** se firma chová jako malý monopolista (MR = MC) a může mít ekonomický zisk;
 - **v dlouhém období** zisk přiláká nové firmy; každá stávající přijde o část zákazníků a její poptávka se posouvá doleva, až se **dotkne křivky AC**; ekonomický zisk klesne na nulu, stále ale platí **P > MC** a firma vyrábí **vlevo od minima AC**, tedy s nevyužitou kapacitou.
 
 ## Výrobní a alokační neefektivnost
